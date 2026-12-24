@@ -704,7 +704,7 @@ window.ShiaVisuals = (function () {
     const projection =
       scope === "global"
         ? d3.geoNaturalEarth1().center([18, 32]).scale(225).translate([W / 2 + 15, H / 2 + 15])
-        : d3.geoMercator().center([53, 30.2]).scale(680).translate([W / 2, H / 2]);
+        : d3.geoMercator().center([57.5, 27.2]).scale(540).translate([W / 2, H / 2]);
 
     const path = d3.geoPath().projection(projection);
 
@@ -838,7 +838,7 @@ window.ShiaVisuals = (function () {
         !["kufa", "hilla", "rayy"].includes(h.hub_id);
 
       if (showLabel) {
-        const dy = h.hub_id === "karbala" ? -10 : h.hub_id === "najaf" ? 14 : -8;
+        const dy = h.hub_id === "karbala" ? -10 : h.hub_id === "najaf" ? 14 : h.hub_id === "hyderabad" ? -9 : -8;
         const dx = h.hub_id === "baghdad" ? -6 : 6;
         const anchor = h.hub_id === "baghdad" ? "end" : "start";
 
@@ -950,7 +950,7 @@ window.ShiaVisuals = (function () {
       if (["new_york", "london", "kuwait"].includes(b.primary_hub_id) || b.chronology_chapter_id === "chr_08") {
         return tracks[2];
       }
-      if (["awadh", "jabal_amil"].includes(b.primary_hub_id)) {
+      if (["awadh", "hyderabad", "jabal_amil"].includes(b.primary_hub_id)) {
         return tracks[1];
       }
       return tracks[0];

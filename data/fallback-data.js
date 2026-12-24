@@ -304,11 +304,11 @@ window.SHIA_FALLBACK_DATA = {
       "lens_name": "Geography",
       "chapter_order": 6,
       "chapter_id": "geo_06",
-      "chapter_title": "Awadh & South Asia: Patronage & Vernacular Ties",
+      "chapter_title": "Hyderabad, Awadh & South Asia: Deccan to Lucknow",
       "short_label": "6. South Asia",
       "date_span": "1500s–Present",
       "primary_visual_type": "map_south_asia",
-      "chapter_intro": "South Asian Shi‘i polities such as the principality of Awadh provided decisive financial endowments to the Iraqi shrine cities while sustaining vibrant regional scholarly and devotional traditions."
+      "chapter_intro": "From Qutb Shahi Golconda and Hyderabad in the Deccan (1518–1687) to the principality of Awadh in northern India, South Asian Shi‘i states patronized Persianate-Indic devotional culture, welcomed Iranian and Levantine scholars, and channelled decisive financial endowments to Iraq."
     },
     {
       "lens_id": "geography",
@@ -768,7 +768,7 @@ window.SHIA_FALLBACK_DATA = {
       "chronology_order": 4,
       "chronology_callout": "Captures the climax of Safavid clerical power and the subtle transition from Akhbari dominance back toward Usulism.",
       "epistemology_chapter_id": "epi_05",
-      "epistemology_order": 4,
+      "epistemology_order": 5,
       "epistemology_callout": "Shows how Akhbari polemics framed ijtihad as heresy even as Majlisi II’s pragmatic synthesis prepared the ground for rationalism.",
       "naql_weight": 65,
       "aql_weight": 25,
@@ -801,7 +801,7 @@ window.SHIA_FALLBACK_DATA = {
       "chronology_order": 1,
       "chronology_callout": "Bridges the 1722–1772 shock that forced Shi‘i leadership out of royal courts and into autonomous shrine cities.",
       "epistemology_chapter_id": "epi_05",
-      "epistemology_order": 5,
+      "epistemology_order": 6,
       "epistemology_callout": "Creates the disrupted institutional terrain in which Karbala’s seminaries became the decisive battleground between Akhbaris and Usulis.",
       "naql_weight": 55,
       "aql_weight": 35,
@@ -834,7 +834,7 @@ window.SHIA_FALLBACK_DATA = {
       "chronology_order": 2,
       "chronology_callout": "Establishes Usuli dominance as the permanent orthodoxy of modern Twelver Shi‘ism.",
       "epistemology_chapter_id": "epi_05",
-      "epistemology_order": 6,
+      "epistemology_order": 7,
       "epistemology_callout": "Reaffirms reason (‘aql) and perpetual ijtihad as indispensable for novel contingencies, ending Akhbari seminary rule.",
       "naql_weight": 25,
       "aql_weight": 65,
@@ -911,10 +911,10 @@ window.SHIA_FALLBACK_DATA = {
       "funding_sources": "Awadh royal endowments; Indian merchant remittances",
       "state_clergy_score": 5,
       "geography_chapter_id": "geo_06",
-      "geography_order": 1,
+      "geography_order": 2,
       "geography_callout": "Connects Awadh and wider South Asia directly to the Iraqi shrine-city economy.",
       "primary_hub_id": "awadh",
-      "secondary_hub_ids": "karbala;najaf",
+      "secondary_hub_ids": "karbala;najaf;hyderabad",
       "sources_cited": "Zachary Heern"
     },
     {
@@ -1213,6 +1213,39 @@ window.SHIA_FALLBACK_DATA = {
       "primary_hub_id": "new_york",
       "secondary_hub_ids": "najaf;qum;london",
       "sources_cited": "Hamid Manavi; Hossein Modarressi"
+    },
+    {
+      "beat_id": "hyderabad_deccan_qutb_shahi",
+      "title": "Golconda & Hyderabad: Qutb Shahi Deccani Shi‘ism",
+      "year_start": 1518,
+      "year_end": 1687,
+      "display_date": "1518–1687 CE",
+      "core_narrative": "Parallel to Safavid Iran, the Qutb Shahi dynasty of Golconda (1518–1687) established Twelver Shi‘ism as the state religion of the eastern Deccan. Founding Hyderabad in 1591 around the Charminar and erecting the Badshahi Ashurkhana (1593–95), Muhammad Quli Qutb Shah fused Persianate Shi‘i sovereignty with Indic cultural expression in Dakhni and Telugu. His successors made Hyderabad a magnet for Iranian and Levantine scholars—appointing Mir Muhammad Mu’min Astarabadi as grand vizier (peshwa) and patronizing Persian translations of Shi‘i classics.",
+      "primary_quote": "The Qutb Shahi sultans of Golconda-Hyderabad transformed Shi‘ism into an Indian religion with a specifically Deccani cultural imprint—simultaneously Persianate, Indic, and Islamic.",
+      "quote_attribution": "Historical scholarship on Qutb Shahi Deccan",
+      "marginal_note": "Intellectual exchange between Hyderabad, Iran, and Jabal ‘Amil ran remarkably deep: the Akhbari founder Muhammad Amin al-Astarabadi dedicated his sole Persian treatise, Danish-nama-yi Shahi, to Sultan Muhammad Qutb Shah (r. 1612–25), while the Levantine jurist Ibn Khatun al-‘Amili produced glossed hadith translations at court. Even after Mughal conquest in 1687, Hyderabad’s ashurkhanas and Muharram traditions endured through the Asaf Jahi era into the present.",
+      "key_figures": "Muhammad Quli Qutb Shah; Muhammad Qutb Shah; Mir Muhammad Mu’min Astarabadi; Ibn Khatun al-‘Amili; Muhammad Amin al-Astarabadi",
+      "key_concepts": "Qutb Shahi dynasty; Deccani Shi‘ism; Badshahi Ashurkhana; Indo-Persian patronage; Dakhni vernacular",
+      "chronology_chapter_id": "chr_05",
+      "chronology_order": 5,
+      "chronology_callout": "Demonstrates that early modern Shi‘i state-building unfolded simultaneously across Safavid Iran and the Deccan sultanates.",
+      "epistemology_chapter_id": "epi_05",
+      "epistemology_order": 4,
+      "epistemology_callout": "Links the Akhbari founder Astarabadi and Levantine hadith translators directly to Deccani royal patronage.",
+      "naql_weight": 50,
+      "aql_weight": 30,
+      "kashf_weight": 20,
+      "sociology_chapter_id": "soc_04",
+      "sociology_order": 5,
+      "sociology_callout": "Illustrates a parallel court-patronized Shi‘i hierocracy financing immigrant jurists, translation workshops, and public Muharram institutions.",
+      "funding_sources": "Qutb Shahi royal treasury; Deccani court endowments; ashurkhana patronage",
+      "state_clergy_score": -65,
+      "geography_chapter_id": "geo_06",
+      "geography_order": 1,
+      "geography_callout": "Establishes Hyderabad as the premier early modern South Asian nexus linking Safavid Iran and Jabal ‘Amil to the Deccan.",
+      "primary_hub_id": "hyderabad",
+      "secondary_hub_ids": "isfahan;jabal_amil;awadh",
+      "sources_cited": "Deccani Shi‘i historiography; Journal of the Royal Asiatic Society"
     }
   ],
   "Geography_Hubs": [
@@ -1395,6 +1428,18 @@ window.SHIA_FALLBACK_DATA = {
       "geography_chapter_id": "geo_07",
       "historical_role": "Key North American corridor for transnational khums remittances and academic historical-critical Shi‘i studies.",
       "key_institutions_figures": "North American khums hubs; Abdulaziz Sachedina; Hossein Modarressi; Mohsen Kadivar"
+    },
+    {
+      "hub_id": "hyderabad",
+      "hub_name": "Hyderabad (Deccan)",
+      "modern_country": "India",
+      "region_group": "South Asia",
+      "latitude": 17.385,
+      "longitude": 78.4867,
+      "peak_era": "1518–Present",
+      "geography_chapter_id": "geo_06",
+      "historical_role": "Qutb Shahi capital founded in 1591 that established Twelver Shi‘ism as a Deccani state creed, erected iconic ashurkhanas, and patronized Iranian and Levantine scholars alongside vernacular Dakhni and Telugu culture.",
+      "key_institutions_figures": "Qutb Shahi Sultans; Badshahi Ashurkhana; Mir Muhammad Mu’min Astarabadi; Ibn Khatun al-‘Amili"
     }
   ],
   "Migration_Arcs": [
@@ -1527,6 +1572,26 @@ window.SHIA_FALLBACK_DATA = {
       "arc_type": "khums_corridor",
       "linked_beat_id": "sistani_global_khums_2003",
       "description": "North American khums networks combine with London to generate over $100M/yr anecdotally for Sistani’s global offices."
+    },
+    {
+      "arc_id": "arc_14",
+      "from_hub_id": "isfahan",
+      "to_hub_id": "hyderabad",
+      "year_approx": 1591,
+      "era_label": "16th–17th C.",
+      "arc_type": "scholarly_migration",
+      "linked_beat_id": "hyderabad_deccan_qutb_shahi",
+      "description": "Iranian statesmen and scholars (including Mir Muhammad Mu’min Astarabadi and Muhammad Amin al-Astarabadi’s court dedications) linked Safavid Iran to Qutb Shahi Hyderabad."
+    },
+    {
+      "arc_id": "arc_15",
+      "from_hub_id": "jabal_amil",
+      "to_hub_id": "hyderabad",
+      "year_approx": 1615,
+      "era_label": "17th C.",
+      "arc_type": "scholarly_migration",
+      "linked_beat_id": "hyderabad_deccan_qutb_shahi",
+      "description": "Levantine ‘Amili scholars such as Ibn Khatun al-‘Amili served as premier court jurists and hadith translators in Qutb Shahi Hyderabad."
     }
   ],
   "Sociology_Flows": [
@@ -1749,6 +1814,96 @@ window.SHIA_FALLBACK_DATA = {
       "flow_status": "active",
       "weight": 75,
       "notes": "Supports schools, clinics, publishing, and clerical stipends worldwide."
+    },
+    {
+      "flow_id": "fl_23",
+      "sociology_chapter_id": "soc_03",
+      "era_label": "1325–1501",
+      "source_node": "Ilkhanid Court Backing",
+      "target_node": "Dispersed Twelver Jurists (Hilla & Levant)",
+      "flow_status": "severed",
+      "weight": 20,
+      "notes": "Imperial patronage collapsed after the Ilkhanid breakup and Mongol-era upheavals."
+    },
+    {
+      "flow_id": "fl_24",
+      "sociology_chapter_id": "soc_03",
+      "era_label": "1325–1501",
+      "source_node": "Levantine & Iraqi Local Endowments",
+      "target_node": "Dispersed Twelver Jurists (Hilla & Levant)",
+      "flow_status": "active",
+      "weight": 45,
+      "notes": "Localized trusts in Jabal ‘Amil and Hilla sustained core legal teaching circles."
+    },
+    {
+      "flow_id": "fl_25",
+      "sociology_chapter_id": "soc_03",
+      "era_label": "1325–1501",
+      "source_node": "Popular Messianic Devotion",
+      "target_node": "Rival Sufi Messianic Orders",
+      "flow_status": "active",
+      "weight": 45,
+      "notes": "Sufi-messianic movements competed aggressively for Shi‘i popular allegiance."
+    },
+    {
+      "flow_id": "fl_26",
+      "sociology_chapter_id": "soc_03",
+      "era_label": "1325–1501",
+      "source_node": "Dispersed Twelver Jurists (Hilla & Levant)",
+      "target_node": "Textual Preservation & Martyrs’ Legacy",
+      "flow_status": "active",
+      "weight": 45,
+      "notes": "Preserved Hilla legal works until sixteenth-century Safavid recruitment."
+    },
+    {
+      "flow_id": "fl_27",
+      "sociology_chapter_id": "soc_06",
+      "era_label": "1895–1979",
+      "source_node": "State-Managed Waqfs & Courts",
+      "target_node": "Centralizing Nation-State (‘Urf Judiciary)",
+      "flow_status": "active",
+      "weight": 50,
+      "notes": "Modernizing states absorbed former clerical judicial and educational endowments."
+    },
+    {
+      "flow_id": "fl_28",
+      "sociology_chapter_id": "soc_06",
+      "era_label": "1895–1979",
+      "source_node": "Voluntary Lay Khums & Bazaar Dues",
+      "target_node": "Clerical Seminaries (Qum & Najaf)",
+      "flow_status": "active",
+      "weight": 55,
+      "notes": "Kept seminaries independent of the state, though Motahhari warned of donor-driven conservatism."
+    },
+    {
+      "flow_id": "fl_29",
+      "sociology_chapter_id": "soc_06",
+      "era_label": "1895–1979",
+      "source_node": "Clerical Seminaries (Qum & Najaf)",
+      "target_node": "Traditionalist Hawza Networks",
+      "flow_status": "active",
+      "weight": 35,
+      "notes": "Maintained scholarly autonomy and classical legal training."
+    },
+    {
+      "flow_id": "fl_30",
+      "sociology_chapter_id": "soc_06",
+      "era_label": "1895–1979",
+      "source_node": "Clerical Seminaries (Qum & Najaf)",
+      "target_node": "Reformist & Revolutionary Vanguard",
+      "flow_status": "active",
+      "weight": 20,
+      "notes": "Advocated centralized clerical finance and active political engagement."
+    },
+    {
+      "flow_id": "fl_31",
+      "sociology_chapter_id": "soc_04",
+      "era_label": "1518–1687",
+      "source_node": "Qutb Shahi Deccan Court (Hyderabad)",
+      "target_node": "Court Clergy (Mulla-bashi & Friday Imams)",
+      "flow_status": "active",
+      "weight": 35,
+      "notes": "Parallel Deccani state patronage funding immigrant Iranian/Levantine scholars, Persian hadith translations, and public ashurkhanas."
     }
   ],
   "Mujaddids_Timeline": [
