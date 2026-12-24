@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>From Occultation to Authority — Multi-Lens Visual History of Twelver Shi‘i Thought</title>
+  <meta name="description" content="An interactive, four-lens scrollytelling history of Twelver Shi‘i intellectual, institutional, epistemological, and geographical transformations." />
+
+  <!-- Editorial Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+
+  <!-- Zero-Build CDN Libraries: SheetJS (live Excel parsing), D3 v7, TopoJSON -->
+  <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+</head>
+<body>
+  <!-- Persistent Two-Tier Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-top">
+      <div class="brand-block">
+        <a href="#top" class="brand-title" id="brandHomeLink">From Occultation to Authority</a>
+        <div class="brand-sub">
+          <span>A Multi-Lens Visual History of Twelver Shi‘i Thought</span>
+          <span class="data-badge" id="dataStatusBadge" title="Active dataset source">Loading dataset…</span>
+        </div>
+      </div>
+
+      <nav class="lens-switcher" aria-label="Primary analytical lens" role="tablist">
+        <button class="lens-pill" data-lens="chronology" role="tab" aria-selected="false">Chronology</button>
+        <button class="lens-pill" data-lens="epistemology" role="tab" aria-selected="false">Epistemology</button>
+        <button class="lens-pill active" data-lens="sociology" role="tab" aria-selected="true">Sociology</button>
+        <button class="lens-pill" data-lens="geography" role="tab" aria-selected="false">Geography</button>
+      </nav>
+
+      <div class="header-utils">
+        <button class="util-btn" id="openGlossaryBtn" title="Concepts & Historiography Glossary">Glossary</button>
+        <button class="util-btn" id="openMujaddidsBtn" title="Canonical List of 13 Shi‘i Mujaddids">Mujaddids</button>
+        <label class="util-btn upload-label" title="Preview local edits to shia.xlsx without uploading to a server">
+          Load .xlsx
+          <input type="file" id="xlsxFileInput" accept=".xlsx,.xls" hidden />
+        </label>
+      </div>
+    </div>
+
+    <!-- Tier 2: Dynamic Chapter Scrubber -->
+    <div class="header-scrubber">
+      <div class="scrubber-track-wrap">
+        <div class="scrubber-line"><div class="scrubber-progress" id="scrubberProgress"></div></div>
+        <div class="scrubber-steps" id="scrubberSteps" role="navigation" aria-label="Chapter progress"></div>
+      </div>
+      <div class="scrubber-meta" id="scrubberMeta">BEAT 1 OF 27</div>
+    </div>
+  </header>
+
+  <!-- Main Scrollytelling Workspace -->
+  <main class="scrolly-shell" id="top">
+    <!-- Left Column: Scrolling Narrative Stream -->
+    <section class="narrative-col" id="narrativeCol" aria-label="Narrative beats">
+      <div class="essay-intro-card" id="essayIntroCard">
+        <div class="eyebrow">INTERACTIVE MULTI-LENS ESSAY</div>
+        <h1>How Authority Evolved in the Absence of the Imam</h1>
+        <p class="lead-copy">
+          Twelver Shi‘i history can be read chronologically, epistemologically, sociologically, or geographically—and each lens highlights a different engine of transformation. Scroll through the cards below, or use the <strong>Lens Switcher</strong> above and the <strong>Pivot Ribbon</strong> inside any card to re-sort the story around that exact moment without losing your place.
+        </p>
+        <div class="intro-controls-hint">
+          <span><strong>Scroll</strong> to advance visuals</span>
+          <span>•</span>
+          <span><strong>Click cross-lens chips</strong> to pivot in place</span>
+          <span>•</span>
+          <span><strong>Keys 1–4</strong> switch lenses · <strong>↑ / ↓</strong> step beats</span>
+        </div>
+      </div>
+
+      <!-- Dynamically populated chapters and beat cards -->
+      <div id="narrativeStream"></div>
+
+      <footer class="narrative-footer">
+        <p>Powered directly by <code>data/shia.xlsx</code> via SheetJS, D3.js, and native scroll observers.</p>
+        <div class="footer-actions">
+          <button class="util-btn" id="backToTopBtn">Back to Top ↑</button>
+          <a class="util-btn" href="https://syedraza.com" target="_blank" rel="noopener">syedraza.com ↗</a>
+        </div>
+      </footer>
+    </section>
+
+    <!-- Right Column: Sticky Interactive Visual Stage -->
+    <aside class="stage-col" id="stageCol" aria-label="Synchronized visual stage">
+      <div class="stage-card" id="stageCard">
+        <div class="stage-toolbar">
+          <div class="stage-tabs" role="tablist" aria-label="Visual layer override">
+            <button class="stage-tab" data-stage="timeline" role="tab">Timeline</button>
+            <button class="stage-tab" data-stage="epistemic" role="tab">Epistemic</button>
+            <button class="stage-tab active" data-stage="sociology" role="tab">Sociology</button>
+            <button class="stage-tab" data-stage="map" role="tab">Map</button>
+          </div>
+          <div class="stage-toolbar-right">
+            <span class="sync-pill" id="syncPill">Synced with lens</span>
+            <button class="icon-btn" id="fullscreenBtn" title="Toggle full-screen visual stage" aria-label="Toggle full-screen visual stage">
+              <svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M3 7V3h4M13 3h4v4M17 13v4h-4M7 17H3v-4" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Dynamic Visual Stage Body -->
+        <div class="stage-body" id="stageBody">
+          <div class="stage-primary" id="stagePrimary"></div>
+          <div class="stage-secondary" id="stageSecondary"></div>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <!-- Floating SVG Tooltip -->
+  <div class="viz-tooltip" id="vizTooltip" role="tooltip" aria-hidden="true"></div>
+
+  <!-- Glossary Modal -->
+  <div class="modal-backdrop" id="glossaryModal" aria-hidden="true">
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="glossaryTitle">
+      <div class="modal-header">
+        <div>
+          <div class="eyebrow">REFERENCE GLOSSARY</div>
+          <h2 id="glossaryTitle">Key Concepts, Doctrines &amp; Historiography</h2>
+        </div>
+        <button class="close-modal-btn" data-close="glossaryModal" aria-label="Close glossary">&times;</button>
+      </div>
+      <div class="modal-search-bar">
+        <input type="search" id="glossarySearchInput" placeholder="Filter terms, Arabic transliteration, or concepts (e.g., ijtihad, kashf, kalam)..." />
+      </div>
+      <div class="modal-content" id="glossaryList"></div>
+    </div>
+  </div>
+
+  <!-- Mujaddids Modal -->
+  <div class="modal-backdrop" id="mujaddidsModal" aria-hidden="true">
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="mujaddidsTitle">
+      <div class="modal-header">
+        <div>
+          <div class="eyebrow">RENEWAL (TAJDID) LINEAGE</div>
+          <h2 id="mujaddidsTitle">The 13 Canonical Shi‘i Mujaddids &amp; Modern Extensions</h2>
+        </div>
+        <button class="close-modal-btn" data-close="mujaddidsModal" aria-label="Close mujaddids">&times;</button>
+      </div>
+      <div class="modal-content" id="mujaddidsList"></div>
+    </div>
+  </div>
+
+  <!-- Fallback Data + App Scripts -->
+  <script src="data/fallback-data.js"></script>
+  <script src="js/visuals.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
