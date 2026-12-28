@@ -11,7 +11,17 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet" />
 
-  <link rel="stylesheet" href="css/styles.css" />
+  <link id="narrativeStyles" rel="stylesheet" href="css/styles.css" />
+  <link id="networkStyles" rel="stylesheet" href="atlas/atlas.css" media="not all" />
+  <script>
+    // Both sections live at the root URL; the query selects the application.
+    if (new URLSearchParams(location.search).get("section") === "network") {
+      document.documentElement.classList.add("network-mode");
+      document.getElementById("narrativeStyles").media = "not all";
+      document.getElementById("networkStyles").media = "all";
+      document.title = "Imam’s Network — From Occultation to Authority";
+    }
+  </script>
 
   <!-- Zero-Build CDN Libraries: SheetJS (live Excel parsing), D3 v7, TopoJSON -->
   <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
@@ -20,6 +30,21 @@
 
   <!-- Mobile-only upper visualization panel; desktop layout remains unchanged. -->
   <style>
+    #networkApp { display: none; }
+    html.network-mode #narrativeApp { display: none; }
+    html.network-mode #networkApp { display: block; }
+    .section-switcher {
+      display: inline-flex; align-items: center; align-self: flex-start; gap: 3px;
+      background: var(--bg-pill); border: 1px solid var(--border); border-radius: 9px;
+      padding: 3px; margin-top: 3px; max-width: 100%;
+    }
+    .section-switcher a {
+      text-decoration: none; color: var(--text-muted); font-size: .76rem;
+      font-weight: 600; border-radius: 6px; padding: 5px 10px; white-space: nowrap;
+      text-align: center;
+    }
+    .section-switcher a.current { background:#1A5E63; color:#fff; }
+    .section-switcher a:not(.current):hover { color: var(--teal); }
     .mobile-stage-toggle { display: none; }
     .atlas-entry { text-decoration: none; border: 1px solid var(--teal); white-space: nowrap; }
     .atlas-entry:hover { background: var(--teal); color: #fff; }
@@ -32,6 +57,7 @@
       .brand-block, .brand-sub, .scrubber-track-wrap { min-width: 0; }
       .brand-block { max-width: 100%; }
       .brand-sub { flex-wrap: wrap; }
+      .section-switcher { max-width: 100%; }
       .lens-switcher { max-width: 100%; min-width: 0; overflow-x: auto; }
       .lens-pill { flex-shrink: 0; white-space: nowrap; }
       .scrubber-meta { flex-shrink: 0; }
@@ -126,6 +152,10 @@
       body.mobile-stage-open .brand-sub { display: none; }
       body.mobile-stage-open .brand-title { font-size: .94rem; }
       .header-scrubber { gap: 8px; }
+      .brand-block { width: 100%; }
+      .brand-sub .data-badge { display: none; }
+      .section-switcher { align-self: stretch; width: 100%; }
+      .section-switcher a { flex: 1; padding: 5px 4px; }
       .scrubber-meta { font-size: .65rem; }
       .scrolly-shell { padding-inline: 12px; }
     }
@@ -133,6 +163,7 @@
 
 </head>
 <body>
+<div id="narrativeApp">
   <!-- Persistent Two-Tier Header -->
   <header class="site-header" id="siteHeader">
     <div class="header-top">
@@ -141,8 +172,11 @@
         <div class="brand-sub">
           <span>A Multi-Lens Visual History of Twelver Shi‘i Thought</span>
           <span class="data-badge" id="dataStatusBadge" title="Active dataset source">Loading dataset…</span>
-          <a class="data-badge atlas-entry" href="./atlas/">Reference Atlas ↗</a>
         </div>
+        <nav class="section-switcher" aria-label="Main website">
+          <a href="./" class="current" aria-current="page">Historical Narrative</a>
+          <a href="./?section=network">Imam’s Network</a>
+        </nav>
       </div>
 
       <nav class="lens-switcher" aria-label="Primary analytical lens" role="tablist">
@@ -182,7 +216,6 @@
         <p class="lead-copy">
           Twelver Shi‘i history can be read chronologically, epistemologically, sociologically, or geographically—and each lens highlights a different engine of transformation. Scroll through the cards below, or use the <strong>Lens Switcher</strong> above and the <strong>Pivot Ribbon</strong> inside any card to re-sort the story around that exact moment without losing your place.
         </p>
-        <p><a class="util-btn atlas-entry" href="./atlas/">Explore the Imams &amp; family tree ↗</a></p>
         <div class="intro-controls-hint">
           <span><strong>Scroll</strong> to advance visuals</span>
           <span>•</span>
@@ -280,6 +313,19 @@
     </div>
   </div>
 
+</div><!-- narrativeApp -->
+<div id="networkApp">
+
+<header class="top"><div class="head-inner"><a class="brand" href="./">From Occultation to Authority</a><nav class="main-nav" aria-label="Main website"><a href="./">Historical Narrative</a><a href="./?section=network" class="current" aria-current="page">Imam’s Network</a></nav></div></header>
+<main class="container">
+<section class="hero"><div><div class="kicker">IMAM’S NETWORK</div><h1>Household, lineage &amp; authority</h1><p>Explore the families of the Twelve Imams, their historical contexts and the competing traditions of succession.</p></div><div class="metrics" id="metrics"></div></section>
+<section class="atlas-control"><nav id="tabs" class="tabs" aria-label="Atlas views"><button data-view="tree">Family tree</button><button data-view="imams">Twelve Imams</button><button data-view="people">People</button><button data-view="table">Overview</button><button data-view="mujaddids">Mujaddids</button><button data-view="glossary">Glossary</button><button data-view="sources">Sources</button></nav>
+<div class="search-wrap"><label class="sr-only" for="search">Search atlas people</label><input id="search" type="search" placeholder="Find a person by name or title…" autocomplete="off"><div id="suggestions" class="suggestions" hidden></div></div></section>
+<section id="content" tabindex="-1" aria-live="off"><p class="loading">Loading reference atlas…</p></section>
+<footer><span>Imam’s Network · Historical and traditional sources are distinguished throughout.</span><a href="./">Return to the historical narrative →</a></footer>
+</main>
+</div><!-- networkApp -->
+
   <!-- Fallback Data + App Scripts -->
   <script src="data/fallback-data.js"></script>
   <script src="js/visuals.js"></script>
@@ -288,6 +334,7 @@
   <script>
     // The visual engine continues updating its existing DOM while the drawer is hidden.
     (() => {
+      if (document.documentElement.classList.contains("network-mode")) return;
       const mobile = window.matchMedia("(max-width: 980px)");
       const toggle = document.getElementById("mobileStageToggle");
       const label = document.getElementById("mobileStageToggleLabel");
@@ -308,11 +355,7 @@
       }
 
       function updateHeaderHeight() {
-        if (mobile.matches) {
-          document.documentElement.style.setProperty("--header-h", header.offsetHeight + "px");
-        } else {
-          document.documentElement.style.removeProperty("--header-h");
-        }
+        document.documentElement.style.setProperty("--header-h", header.offsetHeight + "px");
       }
 
       toggle.addEventListener("click", () => {
@@ -342,6 +385,7 @@
   <script>
     // Reference links are added to selected narrative beats after each lens render.
     (() => {
+      if (document.documentElement.classList.contains("network-mode")) return;
       const links = {"farewell_legitimists_632":[{"id":"ali","name":"ʿAlī ibn Abī Ṭālib"},{"id":"hasan","name":"Ḥasan ibn ʿAlī"},{"id":"husayn","name":"Ḥusayn ibn ʿAlī"},{"id":"sajjad","name":"ʿAlī Zayn al-ʿĀbidīn"},{"id":"muhammad","name":"Prophet Muḥammad"},{"id":"fatima","name":"Fāṭima al-Zahrāʾ"},{"id":"zaynab","name":"Zaynab al-Kubrā"},{"id":"ibn-hanafiya","name":"Muḥammad ibn al-Ḥanafiyya"},{"id":"abbas","name":"ʿAbbās ibn ʿAlī"}],"sadiq_quietist_turn_765":[{"id":"sajjad","name":"ʿAlī Zayn al-ʿĀbidīn"},{"id":"baqir","name":"Muḥammad al-Bāqir"},{"id":"sadiq","name":"Jaʿfar al-Ṣādiq"},{"id":"zayd","name":"Zayd ibn ʿAlī"},{"id":"hisham","name":"Hishām ibn al-Ḥakam"}],"esoteric_imamology_four_ilm":[{"id":"baqir","name":"Muḥammad al-Bāqir"},{"id":"sadiq","name":"Jaʿfar al-Ṣādiq"},{"id":"hisham","name":"Hishām ibn al-Ḥakam"}],"multiple_communities_waqifa_799":[{"id":"sadiq","name":"Jaʿfar al-Ṣādiq"},{"id":"kazim","name":"Mūsā al-Kāẓim"},{"id":"rida","name":"ʿAlī al-Riḍā"},{"id":"jawad","name":"Muḥammad al-Jawād"},{"id":"hadi","name":"ʿAlī al-Hādī"},{"id":"askari","name":"Ḥasan al-ʿAskarī"},{"id":"ibn-hanafiya","name":"Muḥammad ibn al-Ḥanafiyya"},{"id":"zayd","name":"Zayd ibn ʿAlī"},{"id":"ismail","name":"Ismāʿīl ibn Jaʿfar"},{"id":"aftah","name":"ʿAbd Allāh al-Afṭaḥ"},{"id":"muhammad-ismail","name":"Muḥammad ibn Ismāʿīl"},{"id":"uthman-said","name":"ʿUthmān ibn Saʿīd al-ʿAmrī"},{"id":"muhammad-uthman","name":"Muḥammad ibn ʿUthmān al-ʿAmrī"},{"id":"husayn-ruh","name":"Ḥusayn ibn Rūḥ al-Nawbakhtī"},{"id":"samari","name":"ʿAlī ibn Muḥammad al-Samarrī"}],"occultation_hayra_874":[{"id":"hadi","name":"ʿAlī al-Hādī"},{"id":"askari","name":"Ḥasan al-ʿAskarī"},{"id":"mahdi","name":"Muḥammad al-Mahdī"},{"id":"uthman-said","name":"ʿUthmān ibn Saʿīd al-ʿAmrī"},{"id":"muhammad-uthman","name":"Muḥammad ibn ʿUthmān al-ʿAmrī"},{"id":"husayn-ruh","name":"Ḥusayn ibn Rūḥ al-Nawbakhtī"},{"id":"samari","name":"ʿAlī ibn Muḥammad al-Samarrī"}],"qum_traditionalists_silencing":[{"id":"masuma","name":"Fāṭima al-Maʿṣūma"}],"buyid_baghdad_rationalists":[{"id":"mufid","name":"Shaykh al-Mufīd"}]};
       const stream = document.getElementById("narrativeStream");
       function addAtlasLinks() {
@@ -351,11 +395,11 @@
           const row = document.createElement("div");
           row.className = "atlas-beat-links";
           const label = document.createElement("strong");
-          label.textContent = "Reference Atlas:";
+          label.textContent = "Imam’s Network:";
           row.append(label);
           for (const person of people) {
             const a = document.createElement("a");
-            a.href = "./atlas/#view=profile&person=" + encodeURIComponent(person.id);
+            a.href = "./?section=network#view=profile&person=" + encodeURIComponent(person.id);
             a.textContent = person.name + " ↗";
             row.append(a);
           }
@@ -368,5 +412,21 @@
     })();
   </script>
 
+  <script>
+    // Load network code only for the network route, after the shared fallback data.
+    if (document.documentElement.classList.contains("network-mode")) {
+      const dataScript = document.createElement("script");
+      dataScript.src = "atlas/atlas-data.js";
+      dataScript.onload = () => {
+        const appScript = document.createElement("script");
+        appScript.src = "atlas/atlas.js";
+        document.head.append(appScript);
+      };
+      dataScript.onerror = () => {
+        document.getElementById("content").textContent = "The network dataset could not be loaded. Please refresh.";
+      };
+      document.head.append(dataScript);
+    }
+  </script>
 </body>
 </html>
