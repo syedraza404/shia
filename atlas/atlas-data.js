@@ -1,5 +1,5 @@
 window.SHIA_ATLAS_DATA = {
-  "edition": "Expanded network reference edition • December 2026",
+  "edition": "Geographic network reference edition • December 2026",
   "people": [
     {
       "id": "ali",
@@ -7281,6 +7281,48 @@ window.SHIA_ATLAS_DATA = {
       "url": "https://al-islam.org/probe-history-hadith-sayyid-murtadha-al-askari/appendix",
       "kind": "Hadith study",
       "note": "Discusses reports attributed to Umm Salama in both Sunni and Shiʿi traditions."
+    },
+    {
+      "id": "geo-kufa",
+      "title": "Encyclopaedia Iranica — Kufa",
+      "url": "https://www.iranicaonline.org/articles/kufa/",
+      "kind": "Academic encyclopedia",
+      "note": "Historical geographic context and selected person-place associations."
+    },
+    {
+      "id": "geo-arabia",
+      "title": "Encyclopaedia Iranica — Shiʿites in Arabia",
+      "url": "https://www.iranicaonline.org/articles/shiites-in-arabia/",
+      "kind": "Academic encyclopedia",
+      "note": "Historical geographic context and selected person-place associations."
+    },
+    {
+      "id": "geo-kotba",
+      "title": "Encyclopaedia Iranica — Ḵoṭba (sermon)",
+      "url": "https://www.iranicaonline.org/articles/kotba-sermon/",
+      "kind": "Academic encyclopedia",
+      "note": "Historical geographic context and selected person-place associations."
+    },
+    {
+      "id": "geo-jurists",
+      "title": "Afzal Sumar — Formation of the Jaʿfari Shiʿa Islamic School of Law",
+      "url": "https://al-islam.org/articles/formation-ja%CA%BFfari-shi%CA%BFa-islamic-school-law-its-inception-occultation-afzal-sumar",
+      "kind": "Historical study",
+      "note": "Historical geographic context and selected person-place associations."
+    },
+    {
+      "id": "geo-samarra",
+      "title": "UNESCO — Samarra Archaeological City",
+      "url": "https://whc.unesco.org/en/list/276/",
+      "kind": "Geographic reference",
+      "note": "Historical geographic context and selected person-place associations."
+    },
+    {
+      "id": "geo-merv",
+      "title": "UNESCO — Ancient Merv maps",
+      "url": "https://whc.unesco.org/en/list/886/maps/",
+      "kind": "Geographic reference",
+      "note": "Historical geographic context and selected person-place associations."
     }
   ],
   "claims": [
@@ -9465,6 +9507,1297 @@ window.SHIA_ATLAS_DATA = {
       "group": "",
       "sources": [
         "umm-salama-study"
+      ]
+    }
+  ],
+  "places": [
+    {
+      "id": "mecca",
+      "name": "Mecca",
+      "country": "Saudi Arabia",
+      "lat": 21.423,
+      "lon": 39.826
+    },
+    {
+      "id": "medina",
+      "name": "Medina",
+      "country": "Saudi Arabia",
+      "lat": 24.4672,
+      "lon": 39.6112
+    },
+    {
+      "id": "kufa",
+      "name": "Kufa",
+      "country": "Iraq",
+      "lat": 32.0315,
+      "lon": 44.4008
+    },
+    {
+      "id": "najaf",
+      "name": "Najaf",
+      "country": "Iraq",
+      "lat": 32,
+      "lon": 44.336
+    },
+    {
+      "id": "karbala",
+      "name": "Karbala",
+      "country": "Iraq",
+      "lat": 32.616,
+      "lon": 44.0249
+    },
+    {
+      "id": "baghdad",
+      "name": "Baghdad / Kāẓimayn",
+      "country": "Iraq",
+      "lat": 33.3152,
+      "lon": 44.3661
+    },
+    {
+      "id": "samarra",
+      "name": "Samarra",
+      "country": "Iraq",
+      "lat": 34.198,
+      "lon": 43.874
+    },
+    {
+      "id": "basra",
+      "name": "Basra",
+      "country": "Iraq",
+      "lat": 30.508,
+      "lon": 47.783
+    },
+    {
+      "id": "qum",
+      "name": "Qom",
+      "country": "Iran",
+      "lat": 34.6416,
+      "lon": 50.8746
+    },
+    {
+      "id": "rayy",
+      "name": "Rayy",
+      "country": "Iran",
+      "lat": 35.5975,
+      "lon": 51.4344
+    },
+    {
+      "id": "mashhad",
+      "name": "Mashhad / Tus region",
+      "country": "Iran",
+      "lat": 36.298,
+      "lon": 59.606
+    },
+    {
+      "id": "merv",
+      "name": "Ancient Merv",
+      "country": "Turkmenistan",
+      "lat": 37.665,
+      "lon": 62.175
+    },
+    {
+      "id": "ahwaz",
+      "name": "Ahvaz",
+      "country": "Iran",
+      "lat": 31.318,
+      "lon": 48.67
+    },
+    {
+      "id": "hamadan",
+      "name": "Hamadan",
+      "country": "Iran",
+      "lat": 34.799,
+      "lon": 48.515
+    },
+    {
+      "id": "damascus",
+      "name": "Damascus",
+      "country": "Syria",
+      "lat": 33.513,
+      "lon": 36.277
+    },
+    {
+      "id": "hilla",
+      "name": "Hilla",
+      "country": "Iraq",
+      "lat": 32.4637,
+      "lon": 44.4196
+    },
+    {
+      "id": "jabal_amil",
+      "name": "Jabal ʿAmil (region)",
+      "country": "Lebanon",
+      "lat": 33.2705,
+      "lon": 35.4
+    },
+    {
+      "id": "isfahan",
+      "name": "Isfahan",
+      "country": "Iran",
+      "lat": 32.6546,
+      "lon": 51.668
+    },
+    {
+      "id": "tehran",
+      "name": "Tehran",
+      "country": "Iran",
+      "lat": 35.6892,
+      "lon": 51.389
+    }
+  ],
+  "personPlaces": [
+    {
+      "person": "ali",
+      "place": "mecca",
+      "kind": "Life / activity",
+      "note": "Early life",
+      "status": "Well attested",
+      "sources": [
+        "e-ali"
+      ]
+    },
+    {
+      "person": "ali",
+      "place": "medina",
+      "kind": "Life / activity",
+      "note": "Prophetic community and early caliphate",
+      "status": "Well attested",
+      "sources": [
+        "e-ali"
+      ]
+    },
+    {
+      "person": "ali",
+      "place": "kufa",
+      "kind": "Life / activity",
+      "note": "Caliphal seat",
+      "status": "Well attested",
+      "sources": [
+        "e-ali"
+      ]
+    },
+    {
+      "person": "ali",
+      "place": "najaf",
+      "kind": "Burial / shrine",
+      "note": "Traditional shrine identification",
+      "status": "Traditional report",
+      "sources": [
+        "e-ali"
+      ]
+    },
+    {
+      "person": "hasan",
+      "place": "medina",
+      "kind": "Life / activity",
+      "note": "Life and later residence",
+      "status": "Well attested",
+      "sources": [
+        "e-hasan"
+      ]
+    },
+    {
+      "person": "hasan",
+      "place": "kufa",
+      "kind": "Life / activity",
+      "note": "Caliphate and political activity",
+      "status": "Well attested",
+      "sources": [
+        "e-hasan"
+      ]
+    },
+    {
+      "person": "hasan",
+      "place": "medina",
+      "kind": "Burial / shrine",
+      "note": "Al-Baqīʿ",
+      "status": "Well attested",
+      "sources": [
+        "e-hasan"
+      ]
+    },
+    {
+      "person": "husayn",
+      "place": "medina",
+      "kind": "Life / activity",
+      "note": "Home and early life",
+      "status": "Well attested",
+      "sources": [
+        "e-husayn"
+      ]
+    },
+    {
+      "person": "husayn",
+      "place": "mecca",
+      "kind": "Life / activity",
+      "note": "Residence before departure for Iraq",
+      "status": "Well attested",
+      "sources": [
+        "e-husayn"
+      ]
+    },
+    {
+      "person": "husayn",
+      "place": "karbala",
+      "kind": "Burial / shrine",
+      "note": "Shrine of Imam Ḥusayn",
+      "status": "Well attested",
+      "sources": [
+        "e-husayn"
+      ]
+    },
+    {
+      "person": "sajjad",
+      "place": "medina",
+      "kind": "Life / activity",
+      "note": "Life and teaching",
+      "status": "Well attested",
+      "sources": [
+        "e-sajjad"
+      ]
+    },
+    {
+      "person": "sajjad",
+      "place": "medina",
+      "kind": "Burial / shrine",
+      "note": "Al-Baqīʿ",
+      "status": "Well attested",
+      "sources": [
+        "e-sajjad"
+      ]
+    },
+    {
+      "person": "baqir",
+      "place": "medina",
+      "kind": "Life / activity",
+      "note": "Teaching and residence",
+      "status": "Well attested",
+      "sources": [
+        "e-baqir"
+      ]
+    },
+    {
+      "person": "baqir",
+      "place": "medina",
+      "kind": "Burial / shrine",
+      "note": "Al-Baqīʿ",
+      "status": "Well attested",
+      "sources": [
+        "e-baqir"
+      ]
+    },
+    {
+      "person": "sadiq",
+      "place": "medina",
+      "kind": "Life / activity",
+      "note": "Teaching and residence",
+      "status": "Well attested",
+      "sources": [
+        "e-sadiq"
+      ]
+    },
+    {
+      "person": "sadiq",
+      "place": "medina",
+      "kind": "Burial / shrine",
+      "note": "Al-Baqīʿ",
+      "status": "Well attested",
+      "sources": [
+        "e-sadiq"
+      ]
+    },
+    {
+      "person": "kazim",
+      "place": "medina",
+      "kind": "Life / activity",
+      "note": "Life and teaching",
+      "status": "Traditional report",
+      "sources": [
+        "irshad"
+      ]
+    },
+    {
+      "person": "kazim",
+      "place": "baghdad",
+      "kind": "Life / activity",
+      "note": "Abbasid imprisonment and death",
+      "status": "Traditional report",
+      "sources": [
+        "irshad"
+      ]
+    },
+    {
+      "person": "kazim",
+      "place": "baghdad",
+      "kind": "Burial / shrine",
+      "note": "Kāẓimayn shrine",
+      "status": "Well attested",
+      "sources": [
+        "irshad"
+      ]
+    },
+    {
+      "person": "rida",
+      "place": "medina",
+      "kind": "Life / activity",
+      "note": "Birth, residence and teaching",
+      "status": "Well attested",
+      "sources": [
+        "e-rida"
+      ]
+    },
+    {
+      "person": "rida",
+      "place": "merv",
+      "kind": "Life / activity",
+      "note": "Abbasid court and designation as heir",
+      "status": "Well attested",
+      "sources": [
+        "e-rida"
+      ]
+    },
+    {
+      "person": "rida",
+      "place": "mashhad",
+      "kind": "Life / activity",
+      "note": "Died in the Tus region",
+      "status": "Well attested",
+      "sources": [
+        "e-rida"
+      ]
+    },
+    {
+      "person": "rida",
+      "place": "mashhad",
+      "kind": "Burial / shrine",
+      "note": "Shrine of Imam al-Riḍā",
+      "status": "Well attested",
+      "sources": [
+        "e-rida"
+      ]
+    },
+    {
+      "person": "jawad",
+      "place": "medina",
+      "kind": "Life / activity",
+      "note": "Residence and teaching",
+      "status": "Well attested",
+      "sources": [
+        "e-jawad"
+      ]
+    },
+    {
+      "person": "jawad",
+      "place": "baghdad",
+      "kind": "Life / activity",
+      "note": "Abbasid court and death",
+      "status": "Well attested",
+      "sources": [
+        "e-jawad"
+      ]
+    },
+    {
+      "person": "jawad",
+      "place": "baghdad",
+      "kind": "Burial / shrine",
+      "note": "Kāẓimayn shrine",
+      "status": "Well attested",
+      "sources": [
+        "e-jawad"
+      ]
+    },
+    {
+      "person": "hadi",
+      "place": "medina",
+      "kind": "Life / activity",
+      "note": "Early life",
+      "status": "Well attested",
+      "sources": [
+        "e-hadi"
+      ]
+    },
+    {
+      "person": "hadi",
+      "place": "samarra",
+      "kind": "Life / activity",
+      "note": "Residence under Abbasid oversight",
+      "status": "Well attested",
+      "sources": [
+        "e-hadi"
+      ]
+    },
+    {
+      "person": "hadi",
+      "place": "samarra",
+      "kind": "Burial / shrine",
+      "note": "Al-ʿAskarī shrine",
+      "status": "Well attested",
+      "sources": [
+        "e-hadi"
+      ]
+    },
+    {
+      "person": "askari",
+      "place": "medina",
+      "kind": "Life / activity",
+      "note": "Early life (birthplace reported in biographical sources)",
+      "status": "Traditional report",
+      "sources": [
+        "e-askari"
+      ]
+    },
+    {
+      "person": "askari",
+      "place": "samarra",
+      "kind": "Life / activity",
+      "note": "Residence and death",
+      "status": "Well attested",
+      "sources": [
+        "e-askari"
+      ]
+    },
+    {
+      "person": "askari",
+      "place": "samarra",
+      "kind": "Burial / shrine",
+      "note": "Al-ʿAskarī shrine",
+      "status": "Well attested",
+      "sources": [
+        "e-askari"
+      ]
+    },
+    {
+      "person": "mahdi",
+      "place": "samarra",
+      "kind": "Traditional association",
+      "note": "Birth and household association in Twelver tradition; historical evidence is debated.",
+      "status": "Disputed",
+      "sources": [
+        "e-askari",
+        "hussain"
+      ]
+    },
+    {
+      "person": "muhammad",
+      "place": "mecca",
+      "kind": "Life / activity",
+      "note": "Early life and preaching",
+      "status": "Well attested",
+      "sources": [
+        "e-ali",
+        "e-fatima"
+      ]
+    },
+    {
+      "person": "muhammad",
+      "place": "medina",
+      "kind": "Life / activity",
+      "note": "Prophetic community",
+      "status": "Well attested",
+      "sources": [
+        "e-ali",
+        "e-fatima"
+      ]
+    },
+    {
+      "person": "muhammad",
+      "place": "medina",
+      "kind": "Burial / shrine",
+      "note": "Burial in Medina",
+      "status": "Well attested",
+      "sources": [
+        "geo-arabia"
+      ]
+    },
+    {
+      "person": "fatima",
+      "place": "mecca",
+      "kind": "Life / activity",
+      "note": "Early life",
+      "status": "Well attested",
+      "sources": [
+        "e-fatima"
+      ]
+    },
+    {
+      "person": "fatima",
+      "place": "medina",
+      "kind": "Life / activity",
+      "note": "Household and later life",
+      "status": "Well attested",
+      "sources": [
+        "e-fatima"
+      ]
+    },
+    {
+      "person": "fatima",
+      "place": "medina",
+      "kind": "Burial / shrine",
+      "note": "Exact burial place uncertain",
+      "status": "Disputed",
+      "sources": [
+        "geo-arabia"
+      ]
+    },
+    {
+      "person": "khadija",
+      "place": "mecca",
+      "kind": "Life / activity",
+      "note": "Early Muslim community and household",
+      "status": "Well attested",
+      "sources": [
+        "e-fatima"
+      ]
+    },
+    {
+      "person": "abu-talib",
+      "place": "mecca",
+      "kind": "Life / activity",
+      "note": "Banū Hāshim and guardianship of the Prophet",
+      "status": "Well attested",
+      "sources": [
+        "e-ali"
+      ]
+    },
+    {
+      "person": "umm-salama-prophet",
+      "place": "medina",
+      "kind": "Life / activity",
+      "note": "Prophetic household and hadith transmission",
+      "status": "Traditional report",
+      "sources": [
+        "umm-salama-study"
+      ]
+    },
+    {
+      "person": "zayd",
+      "place": "kufa",
+      "kind": "Life / activity",
+      "note": "Political activity and death",
+      "status": "Well attested",
+      "sources": [
+        "geo-kufa"
+      ]
+    },
+    {
+      "person": "masuma",
+      "place": "qum",
+      "kind": "Life / activity",
+      "note": "Revered shrine city",
+      "status": "Traditional report",
+      "sources": [
+        "irshad",
+        "roster"
+      ]
+    },
+    {
+      "person": "masuma",
+      "place": "qum",
+      "kind": "Burial / shrine",
+      "note": "Shrine of Fāṭima al-Maʿṣūma",
+      "status": "Traditional report",
+      "sources": [
+        "irshad",
+        "roster"
+      ]
+    },
+    {
+      "person": "hakima-jawad",
+      "place": "samarra",
+      "kind": "Traditional association",
+      "note": "Associated with the household and birth traditions of al-Mahdī.",
+      "status": "Traditional report",
+      "sources": [
+        "hakima-tradition",
+        "hussain"
+      ]
+    },
+    {
+      "person": "narjis",
+      "place": "samarra",
+      "kind": "Traditional association",
+      "note": "Associated with the household and birth traditions of al-Mahdī.",
+      "status": "Disputed",
+      "sources": [
+        "hussain",
+        "e-askari"
+      ]
+    },
+    {
+      "person": "zaynab",
+      "place": "kufa",
+      "kind": "Historical event",
+      "note": "Public witness after Karbala",
+      "status": "Traditional report",
+      "sources": [
+        "geo-kotba"
+      ]
+    },
+    {
+      "person": "zaynab",
+      "place": "damascus",
+      "kind": "Historical event",
+      "note": "Public witness in Syria after Karbala",
+      "status": "Traditional report",
+      "sources": [
+        "geo-kotba"
+      ]
+    },
+    {
+      "person": "husayn",
+      "place": "karbala",
+      "kind": "Historical event",
+      "note": "Death at Karbala in 680 CE",
+      "status": "Well attested",
+      "sources": [
+        "e-husayn",
+        "karbala-history"
+      ]
+    },
+    {
+      "person": "abbas",
+      "place": "karbala",
+      "kind": "Historical event",
+      "note": "Named among those associated with Karbala in 680 CE",
+      "status": "Traditional report",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-roster"
+      ]
+    },
+    {
+      "person": "ali-karbala",
+      "place": "karbala",
+      "kind": "Historical event",
+      "note": "Named among those associated with Karbala in 680 CE",
+      "status": "Traditional report",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-roster"
+      ]
+    },
+    {
+      "person": "abdallah-infant",
+      "place": "karbala",
+      "kind": "Historical event",
+      "note": "Named among those associated with Karbala in 680 CE",
+      "status": "Traditional report",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-roster"
+      ]
+    },
+    {
+      "person": "ali-jafar",
+      "place": "karbala",
+      "kind": "Historical event",
+      "note": "Named among those associated with Karbala in 680 CE",
+      "status": "Traditional report",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-roster"
+      ]
+    },
+    {
+      "person": "ali-uthman",
+      "place": "karbala",
+      "kind": "Historical event",
+      "note": "Named among those associated with Karbala in 680 CE",
+      "status": "Traditional report",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-roster"
+      ]
+    },
+    {
+      "person": "ali-abdallah",
+      "place": "karbala",
+      "kind": "Historical event",
+      "note": "Named among those associated with Karbala in 680 CE",
+      "status": "Traditional report",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-roster"
+      ]
+    },
+    {
+      "person": "hasan-qasim",
+      "place": "karbala",
+      "kind": "Historical event",
+      "note": "Named among those associated with Karbala in 680 CE",
+      "status": "Traditional report",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-roster"
+      ]
+    },
+    {
+      "person": "hasan-abdallah",
+      "place": "karbala",
+      "kind": "Historical event",
+      "note": "Named among those associated with Karbala in 680 CE",
+      "status": "Traditional report",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-roster"
+      ]
+    },
+    {
+      "person": "hasan-hasan",
+      "place": "karbala",
+      "kind": "Historical event",
+      "note": "Presence or survival reported in accounts of Karbala",
+      "status": "Traditional report",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-roster"
+      ]
+    },
+    {
+      "person": "awn-jafar",
+      "place": "karbala",
+      "kind": "Historical event",
+      "note": "Named among those associated with Karbala in 680 CE",
+      "status": "Traditional report",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-roster"
+      ]
+    },
+    {
+      "person": "muhammad-jafar",
+      "place": "karbala",
+      "kind": "Historical event",
+      "note": "Named among those associated with Karbala in 680 CE",
+      "status": "Traditional report",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-roster"
+      ]
+    },
+    {
+      "person": "habib",
+      "place": "karbala",
+      "kind": "Historical event",
+      "note": "Named among those associated with Karbala in 680 CE",
+      "status": "Traditional report",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-roster"
+      ]
+    },
+    {
+      "person": "muslim-awsaja",
+      "place": "karbala",
+      "kind": "Historical event",
+      "note": "Named among those associated with Karbala in 680 CE",
+      "status": "Traditional report",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-roster"
+      ]
+    },
+    {
+      "person": "zuhayr",
+      "place": "karbala",
+      "kind": "Historical event",
+      "note": "Named among those associated with Karbala in 680 CE",
+      "status": "Traditional report",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-roster"
+      ]
+    },
+    {
+      "person": "hurr",
+      "place": "karbala",
+      "kind": "Historical event",
+      "note": "Named among those associated with Karbala in 680 CE",
+      "status": "Traditional report",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-roster"
+      ]
+    },
+    {
+      "person": "burayr",
+      "place": "karbala",
+      "kind": "Historical event",
+      "note": "Named among those associated with Karbala in 680 CE",
+      "status": "Traditional report",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-roster"
+      ]
+    },
+    {
+      "person": "nafi",
+      "place": "karbala",
+      "kind": "Historical event",
+      "note": "Named among those associated with Karbala in 680 CE",
+      "status": "Traditional report",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-roster"
+      ]
+    },
+    {
+      "person": "abis",
+      "place": "karbala",
+      "kind": "Historical event",
+      "note": "Named among those associated with Karbala in 680 CE",
+      "status": "Traditional report",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-roster"
+      ]
+    },
+    {
+      "person": "jawn",
+      "place": "karbala",
+      "kind": "Historical event",
+      "note": "Named among those associated with Karbala in 680 CE",
+      "status": "Traditional report",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-roster"
+      ]
+    },
+    {
+      "person": "abu-thumama",
+      "place": "karbala",
+      "kind": "Historical event",
+      "note": "Named among those associated with Karbala in 680 CE",
+      "status": "Traditional report",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-roster"
+      ]
+    },
+    {
+      "person": "saad-hanafi",
+      "place": "karbala",
+      "kind": "Historical event",
+      "note": "Named among those associated with Karbala in 680 CE",
+      "status": "Traditional report",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-roster"
+      ]
+    },
+    {
+      "person": "hajjaj-masruq",
+      "place": "karbala",
+      "kind": "Historical event",
+      "note": "Named among those associated with Karbala in 680 CE",
+      "status": "Traditional report",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-roster"
+      ]
+    },
+    {
+      "person": "abdallah-umayr",
+      "place": "karbala",
+      "kind": "Historical event",
+      "note": "Named among those associated with Karbala in 680 CE",
+      "status": "Traditional report",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-roster"
+      ]
+    },
+    {
+      "person": "zaynab",
+      "place": "karbala",
+      "kind": "Historical event",
+      "note": "Presence or survival reported in accounts of Karbala",
+      "status": "Traditional report",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-roster"
+      ]
+    },
+    {
+      "person": "rabab",
+      "place": "karbala",
+      "kind": "Historical event",
+      "note": "Presence or survival reported in accounts of Karbala",
+      "status": "Traditional report",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-roster"
+      ]
+    },
+    {
+      "person": "sukayna",
+      "place": "karbala",
+      "kind": "Historical event",
+      "note": "Presence or survival reported in accounts of Karbala",
+      "status": "Traditional report",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-roster"
+      ]
+    },
+    {
+      "person": "husayn-fatima",
+      "place": "karbala",
+      "kind": "Historical event",
+      "note": "Presence or survival reported in accounts of Karbala",
+      "status": "Traditional report",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-roster"
+      ]
+    },
+    {
+      "person": "sajjad",
+      "place": "karbala",
+      "kind": "Historical event",
+      "note": "Presence or survival reported in accounts of Karbala",
+      "status": "Well attested",
+      "sources": [
+        "e-sajjad",
+        "ashura-history"
+      ]
+    },
+    {
+      "person": "baqir",
+      "place": "karbala",
+      "kind": "Historical event",
+      "note": "Presence or survival reported in accounts of Karbala",
+      "status": "Traditional report",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-roster"
+      ]
+    },
+    {
+      "person": "umm-wahb",
+      "place": "karbala",
+      "kind": "Historical event",
+      "note": "Presence or survival reported in accounts of Karbala",
+      "status": "Traditional report",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-roster"
+      ]
+    },
+    {
+      "person": "abbas",
+      "place": "karbala",
+      "kind": "Burial / shrine",
+      "note": "Shrine of ʿAbbās ibn ʿAlī",
+      "status": "Well attested",
+      "sources": [
+        "karbala-history"
+      ]
+    },
+    {
+      "person": "muslim-aqil",
+      "place": "kufa",
+      "kind": "Historical event",
+      "note": "Support for Ḥusayn before Karbala",
+      "status": "Well attested",
+      "sources": [
+        "e-husayn",
+        "karbala-chronicles"
+      ]
+    },
+    {
+      "person": "hani",
+      "place": "kufa",
+      "kind": "Historical event",
+      "note": "Support for Ḥusayn before Karbala",
+      "status": "Well attested",
+      "sources": [
+        "e-husayn",
+        "karbala-chronicles"
+      ]
+    },
+    {
+      "person": "malik-ashtar",
+      "place": "kufa",
+      "kind": "Life / activity",
+      "note": "Kufan association",
+      "status": "Traditional report",
+      "sources": [
+        "early-allies",
+        "ali-companions"
+      ]
+    },
+    {
+      "person": "hujr",
+      "place": "kufa",
+      "kind": "Life / activity",
+      "note": "Kufan association",
+      "status": "Traditional report",
+      "sources": [
+        "early-allies",
+        "ali-companions"
+      ]
+    },
+    {
+      "person": "abu-hamza",
+      "place": "kufa",
+      "kind": "Life / activity",
+      "note": "Kufan scholarly and transmission network",
+      "status": "Traditional report",
+      "sources": [
+        "sajjad-students",
+        "jurists"
+      ]
+    },
+    {
+      "person": "zurara",
+      "place": "kufa",
+      "kind": "Life / activity",
+      "note": "Kufan scholarly and transmission network",
+      "status": "Traditional report",
+      "sources": [
+        "geo-jurists"
+      ]
+    },
+    {
+      "person": "muhammad-muslim",
+      "place": "kufa",
+      "kind": "Life / activity",
+      "note": "Kufan scholarly and transmission network",
+      "status": "Traditional report",
+      "sources": [
+        "geo-jurists"
+      ]
+    },
+    {
+      "person": "burayd",
+      "place": "kufa",
+      "kind": "Life / activity",
+      "note": "Kufan scholarly and transmission network",
+      "status": "Traditional report",
+      "sources": [
+        "geo-jurists"
+      ]
+    },
+    {
+      "person": "abu-basir",
+      "place": "kufa",
+      "kind": "Life / activity",
+      "note": "Kufan scholarly and transmission network",
+      "status": "Traditional report",
+      "sources": [
+        "geo-jurists"
+      ]
+    },
+    {
+      "person": "jabir-jufi",
+      "place": "kufa",
+      "kind": "Life / activity",
+      "note": "Kufan scholarly and transmission network",
+      "status": "Traditional report",
+      "sources": [
+        "e-baqir",
+        "jurists"
+      ]
+    },
+    {
+      "person": "habib",
+      "place": "kufa",
+      "kind": "Life / activity",
+      "note": "Kufan association",
+      "status": "Traditional report",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-history"
+      ]
+    },
+    {
+      "person": "muslim-awsaja",
+      "place": "kufa",
+      "kind": "Life / activity",
+      "note": "Kufan association",
+      "status": "Traditional report",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-history"
+      ]
+    },
+    {
+      "person": "abis",
+      "place": "kufa",
+      "kind": "Life / activity",
+      "note": "Kufan association",
+      "status": "Traditional report",
+      "sources": [
+        "karbala-roster",
+        "karbala-history"
+      ]
+    },
+    {
+      "person": "abu-thumama",
+      "place": "kufa",
+      "kind": "Life / activity",
+      "note": "Kufan association",
+      "status": "Traditional report",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-history"
+      ]
+    },
+    {
+      "person": "maytham",
+      "place": "kufa",
+      "kind": "Life / activity",
+      "note": "Kufan association",
+      "status": "Traditional report",
+      "sources": [
+        "maytham-study"
+      ]
+    },
+    {
+      "person": "utman-hunayf",
+      "place": "basra",
+      "kind": "Life / activity",
+      "note": "Governorship in ʿAlī’s administration",
+      "status": "Traditional report",
+      "sources": [
+        "ali-companions",
+        "early-allies"
+      ]
+    },
+    {
+      "person": "uthman-said",
+      "place": "baghdad",
+      "kind": "Life / activity",
+      "note": "Agency and special deputyship network in Twelver tradition",
+      "status": "Traditional report",
+      "sources": [
+        "iranica-deputies",
+        "deputies"
+      ]
+    },
+    {
+      "person": "muhammad-uthman",
+      "place": "baghdad",
+      "kind": "Life / activity",
+      "note": "Agency and special deputyship network in Twelver tradition",
+      "status": "Traditional report",
+      "sources": [
+        "iranica-deputies",
+        "deputies"
+      ]
+    },
+    {
+      "person": "husayn-ruh",
+      "place": "baghdad",
+      "kind": "Life / activity",
+      "note": "Agency and special deputyship network in Twelver tradition",
+      "status": "Traditional report",
+      "sources": [
+        "iranica-deputies",
+        "deputies"
+      ]
+    },
+    {
+      "person": "samari",
+      "place": "baghdad",
+      "kind": "Life / activity",
+      "note": "Agency and special deputyship network in Twelver tradition",
+      "status": "Traditional report",
+      "sources": [
+        "iranica-deputies",
+        "deputies"
+      ]
+    },
+    {
+      "person": "uthman-said",
+      "place": "samarra",
+      "kind": "Life / activity",
+      "note": "Association with the later Imams and their agency network",
+      "status": "Traditional report",
+      "sources": [
+        "iranica-deputies"
+      ]
+    },
+    {
+      "person": "husayn-ruh",
+      "place": "qum",
+      "kind": "Life / activity",
+      "note": "Links to Qom’s Imāmī community",
+      "status": "Well attested",
+      "sources": [
+        "ruh"
+      ]
+    },
+    {
+      "person": "mufid",
+      "place": "baghdad",
+      "kind": "Life / activity",
+      "note": "Theological and scholarly activity",
+      "status": "Well attested",
+      "sources": [
+        "mufid-study"
+      ]
+    },
+    {
+      "person": "zakariyya",
+      "place": "qum",
+      "kind": "Life / activity",
+      "note": "Qummi scholarly and representative network",
+      "status": "Traditional report",
+      "sources": [
+        "jawad-agents"
+      ]
+    },
+    {
+      "person": "ahmad-ishaq",
+      "place": "qum",
+      "kind": "Life / activity",
+      "note": "Qummi scholarly and representative network",
+      "status": "Traditional report",
+      "sources": [
+        "jawad-agents"
+      ]
+    },
+    {
+      "person": "mahziyar",
+      "place": "ahwaz",
+      "kind": "Life / activity",
+      "note": "Ahwazi regional association",
+      "status": "Traditional report",
+      "sources": [
+        "jawad-agents"
+      ]
+    },
+    {
+      "person": "hamadani",
+      "place": "hamadan",
+      "kind": "Life / activity",
+      "note": "Regional agency network",
+      "status": "Traditional report",
+      "sources": [
+        "deputies"
+      ]
+    },
+    {
+      "person": "abd-azim",
+      "place": "rayy",
+      "kind": "Life / activity",
+      "note": "Residence in Rayy",
+      "status": "Traditional report",
+      "sources": [
+        "abd-azim-study",
+        "hadi-companions"
+      ]
+    },
+    {
+      "person": "abd-azim",
+      "place": "rayy",
+      "kind": "Burial / shrine",
+      "note": "Shrine of ʿAbd al-ʿAẓīm",
+      "status": "Traditional report",
+      "sources": [
+        "abd-azim-study"
       ]
     }
   ]
