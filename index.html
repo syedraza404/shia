@@ -18,7 +18,7 @@
   <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
 
-  <!-- Mobile-only visual drawer; desktop layout remains unchanged. -->
+  <!-- Mobile-only upper visualization panel; desktop layout remains unchanged. -->
   <style>
     .mobile-stage-toggle { display: none; }
 
@@ -36,17 +36,17 @@
       .stage-col {
         display: none;
         position: fixed;
-        top: auto;
+        top: calc(var(--header-h) + 4px);
         left: 12px;
         right: 12px;
-        bottom: calc(66px + env(safe-area-inset-bottom, 0px));
+        bottom: auto;
         z-index: 95;
         min-width: 0;
       }
       body.mobile-stage-open .stage-col { display: block; }
       .stage-card {
-        height: min(400px, 60vh);
-        height: min(400px, 60dvh);
+        height: min(300px, 37vh, max(175px, calc(58vh - var(--header-h))));
+        height: min(300px, 37dvh, max(175px, calc(58dvh - var(--header-h))));
         min-height: 0;
         max-height: none;
       }
@@ -56,23 +56,26 @@
         height: auto;
         min-height: 0;
       }
+      /* The primary lens switcher already controls the visual layer on mobile. */
       .stage-toolbar {
-        flex-wrap: wrap;
-        gap: 5px;
-        padding: 7px 9px;
+        position: absolute;
+        top: 6px;
+        right: 6px;
+        z-index: 2;
+        padding: 0;
+        gap: 4px;
+        background: transparent;
+        border: 0;
       }
-      .stage-tabs {
-        max-width: 100%;
-        min-width: 0;
-        flex: 1 1 auto;
-        justify-content: space-between;
-        overflow-x: auto;
-      }
-      .stage-tab { flex-shrink: 0; padding: 5px 8px; white-space: nowrap; }
+      .stage-card { position: relative; }
+      .stage-tabs { display: none; }
       .stage-toolbar-right { margin-left: auto; }
       .sync-pill { overflow-wrap: anywhere; }
+      .sync-pill:not(.is-override) { display: none; }
       .stage-body { min-width: 0; padding: 8px; overflow-y: auto; }
-      .stage-primary { min-width: 0; min-height: 165px; padding: 8px; }
+      .stage-primary { min-width: 0; min-height: 145px; padding: 8px; }
+      .stage-primary .viz-header { padding-right: 36px; }
+      .stage-primary .viz-header .viz-title { min-width: 0; }
       .stage-secondary { min-width: 0; }
       .viz-header { flex-wrap: wrap; }
       .map-scope-btns { flex-wrap: wrap; }
@@ -101,8 +104,22 @@
       .mobile-stage-toggle[aria-expanded="true"] .stage-toggle-chevron { transform: rotate(180deg); }
     }
     @media (max-width: 600px) {
-      .lens-switcher { flex: 1 1 100%; justify-content: space-between; }
-      .lens-pill { padding-inline: 6px; }
+      .lens-switcher {
+        flex: 1 1 100%;
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 2px;
+        overflow: visible;
+      }
+      .lens-pill {
+        min-width: 0;
+        padding-inline: 2px;
+        font-size: clamp(.65rem, 3vw, .76rem);
+      }
+      /* Make room for the upper visual panel without removing navigation. */
+      body.mobile-stage-open .header-top { gap: 6px; padding-block: 6px; }
+      body.mobile-stage-open .brand-sub { display: none; }
+      body.mobile-stage-open .brand-title { font-size: .94rem; }
       .header-scrubber { gap: 8px; }
       .scrubber-meta { font-size: .65rem; }
       .scrolly-shell { padding-inline: 12px; }
@@ -275,6 +292,7 @@
         document.body.classList.toggle("mobile-stage-open", open);
         toggle.setAttribute("aria-expanded", String(open));
         label.textContent = open ? "Hide visualizations" : "Show visualizations";
+        updateHeaderHeight();
         if (!open) {
           card.classList.remove("is-fullscreen");
           tooltip.classList.remove("visible");
