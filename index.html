@@ -187,14 +187,25 @@
   #networkApp .head-inner>.portfolio-title-row{flex:1 1 auto}
   @media(max-width:850px){#networkApp .head-inner>.portfolio-title-row{flex:1 1 100%;width:100%}}
 </style>
+<style id="sr-portfolio-bar-styles">
+.sr-portfolio-bar{box-sizing:border-box;flex:0 0 auto;width:100%;margin:0;padding:12px max(24px,calc((100vw - 1350px)/2));display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;background:#182a2e;color:#fff;font:400 15px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;text-align:left;position:relative}
+.sr-portfolio-bar .sr-portfolio-wordmark{display:block;flex:0 0 auto;font:400 21px/1.4 Georgia,"Times New Roman",serif;color:#fff;text-decoration:none;white-space:nowrap}
+.sr-portfolio-bar .sr-portfolio-nav{display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:8px 19px;margin:0;padding:0;font:400 12px/1.6 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;min-width:0}
+.sr-portfolio-bar .sr-portfolio-nav a{display:block;margin:0;padding:0;border:0;background:transparent;color:#cddad5;text-decoration:none;white-space:nowrap;font:inherit}
+.sr-portfolio-bar .sr-portfolio-nav a[aria-current="page"]{font-weight:700;color:#f2f6df}
+.sr-portfolio-bar a:hover{text-decoration:underline;color:#fff}
+.sr-portfolio-bar a:focus-visible{outline:2px solid #d9e7b7;outline-offset:4px}
+@media(max-width:640px){.sr-portfolio-bar{padding:12px 16px;gap:8px 12px}.sr-portfolio-bar .sr-portfolio-nav{justify-content:flex-start;gap:6px 11px}.sr-portfolio-bar .sr-portfolio-nav a{white-space:normal}}
+</style>
 </head>
 <body>
+<div class="sr-portfolio-bar" aria-label="Syed Raza website network"><a class="sr-portfolio-wordmark" href="https://syedraza.com/">Syed Raza</a><nav class="sr-portfolio-nav" aria-label="Public sociology projects"><a href="https://syedraza.com/public-sociology.html">Public Sociology</a><a href="https://st.syedraza.com/">Sociological Theory</a><a href="https://atlas.syedraza.com/">Networks of Knowledge</a><a href="https://islam.syedraza.com/">Constellations of Islam</a><a href="https://shia.syedraza.com/" aria-current="page">Shia Islam</a></nav></div>
 <div id="narrativeApp">
   <!-- Persistent Two-Tier Header -->
   <header class="site-header" id="siteHeader">
     <div class="header-top">
       <div class="brand-block">
-        <div class="portfolio-title-row"><a href="#top" class="brand-title" id="brandHomeLink">Shia Islam: From Occultation to Authority</a><details class="portfolio-menu"><summary>Menu <span aria-hidden="true">▾</span></summary><div class="portfolio-menu-panel" role="navigation" aria-label="Related websites"><a href="https://atlas.syedraza.com/" target="_blank" rel="noopener noreferrer">Networks of Knowledge <span aria-hidden="true">↗</span></a><a href="https://islam.syedraza.com/" target="_blank" rel="noopener noreferrer">The Constellations of Islam <span aria-hidden="true">↗</span></a><a href="https://st.syedraza.com/" target="_blank" rel="noopener noreferrer">Sociological Theory <span aria-hidden="true">↗</span></a><a href="https://syedraza.com/" target="_blank" rel="noopener noreferrer">Syed Raza <span aria-hidden="true">↗</span></a></div></details></div>
+        <div class="portfolio-title-row"><a href="#top" class="brand-title" id="brandHomeLink">Shia Islam: From Occultation to Authority</a></div>
         <div class="brand-sub">
           <span>A Multi-Lens Visual History of Twelver Shi‘i Thought</span>
           <span class="data-badge" id="dataStatusBadge" title="Active dataset source">Loading dataset…</span>
@@ -342,7 +353,7 @@
 </div><!-- narrativeApp -->
 <div id="networkApp">
 
-<header class="top"><div class="head-inner"><div class="portfolio-title-row"><a class="brand" href="./">Shia Islam: From Occultation to Authority</a><details class="portfolio-menu"><summary>Menu <span aria-hidden="true">▾</span></summary><div class="portfolio-menu-panel" role="navigation" aria-label="Related websites"><a href="https://atlas.syedraza.com/" target="_blank" rel="noopener noreferrer">Networks of Knowledge <span aria-hidden="true">↗</span></a><a href="https://islam.syedraza.com/" target="_blank" rel="noopener noreferrer">The Constellations of Islam <span aria-hidden="true">↗</span></a><a href="https://st.syedraza.com/" target="_blank" rel="noopener noreferrer">Sociological Theory <span aria-hidden="true">↗</span></a><a href="https://syedraza.com/" target="_blank" rel="noopener noreferrer">Syed Raza <span aria-hidden="true">↗</span></a></div></details></div><nav class="main-nav" aria-label="Main website"><a href="./?section=narrative">Historical Narrative</a><a href="./?section=network" class="current" aria-current="page">Imam’s Network</a></nav></div></header>
+<header class="top"><div class="head-inner"><div class="portfolio-title-row"><a class="brand" href="./">Shia Islam: From Occultation to Authority</a></div><nav class="main-nav" aria-label="Main website"><a href="./?section=narrative">Historical Narrative</a><a href="./?section=network" class="current" aria-current="page">Imam’s Network</a></nav></div></header>
 <main class="container">
 <section class="hero"><div><div class="kicker">IMAM’S NETWORK</div><h1>Household, lineage &amp; authority</h1><p>Explore the families, companions, women and scholarly networks of the Twelve Imams, including Karbala and the traditions of succession.</p></div><div class="metrics" id="metrics"></div></section>
 <section class="atlas-control"><nav id="tabs" class="tabs" aria-label="Atlas views"><button data-view="tree">Family tree</button><button data-view="imams">Twelve Imams</button><button data-view="people">People</button><button data-view="companions">Companions</button><button data-view="women">Women</button><button data-view="karbala">Karbala</button><button data-view="table">Overview</button><button data-view="scholars">Scholars</button><button data-view="mujaddids">Mujaddids</button><button data-view="map">Map</button><button data-view="glossary">Glossary</button><button data-view="sources">Sources</button></nav>
@@ -454,23 +465,6 @@
       document.head.append(dataScript);
     }
   </script>
-<script id="portfolio-menu-behavior">
-  (()=> {
-    const menus = [...document.querySelectorAll('.portfolio-menu')];
-    document.addEventListener('click', event => {
-      menus.forEach(menu => {
-        if (menu.open && (!menu.contains(event.target) || event.target.closest('.portfolio-menu-panel a'))) menu.open=false;
-      });
-    });
-    document.addEventListener('keydown', event => {
-      if(event.key !== 'Escape') return;
-      const open = menus.find(menu => menu.open);
-      if(open){open.open=false;open.querySelector('summary').focus();}
-    });
-    menus.forEach(menu => menu.addEventListener('toggle', () => {
-      if(menu.open) menus.filter(other => other!==menu).forEach(other=>other.open=false);
-    }));
-  })();
-</script>
+
 </body>
 </html>
