@@ -31,6 +31,12 @@
   <!-- Mobile-only upper visualization panel; desktop layout remains unchanged. -->
   <style>
     #networkApp { display: none; }
+    #networkApp .network-group h3 { display:flex;align-items:center;flex-wrap:wrap;gap:6px; }
+    #networkApp .network-group h3 button { font:inherit;color:var(--teal);text-align:left; }
+    #networkApp #networkFilter { max-width:100%; }
+    #networkApp #networkSearch { min-width:0; }
+    #networkApp .network-group .person-card { overflow-wrap:anywhere; }
+    @media(max-width:850px){#networkApp .network-group .cards{grid-template-columns:1fr;}}
     html.network-mode #narrativeApp { display: none; }
     html.network-mode #networkApp { display: block; }
     .section-switcher {
@@ -318,8 +324,8 @@
 
 <header class="top"><div class="head-inner"><a class="brand" href="./">From Occultation to Authority</a><nav class="main-nav" aria-label="Main website"><a href="./?section=narrative">Historical Narrative</a><a href="./?section=network" class="current" aria-current="page">Imam’s Network</a></nav></div></header>
 <main class="container">
-<section class="hero"><div><div class="kicker">IMAM’S NETWORK</div><h1>Household, lineage &amp; authority</h1><p>Explore the families of the Twelve Imams, their historical contexts and the competing traditions of succession.</p></div><div class="metrics" id="metrics"></div></section>
-<section class="atlas-control"><nav id="tabs" class="tabs" aria-label="Atlas views"><button data-view="tree">Family tree</button><button data-view="imams">Twelve Imams</button><button data-view="people">People</button><button data-view="table">Overview</button><button data-view="mujaddids">Mujaddids</button><button data-view="glossary">Glossary</button><button data-view="sources">Sources</button></nav>
+<section class="hero"><div><div class="kicker">IMAM’S NETWORK</div><h1>Household, lineage &amp; authority</h1><p>Explore the families, companions, women and networks of the Twelve Imams, including Karbala and the traditions of succession.</p></div><div class="metrics" id="metrics"></div></section>
+<section class="atlas-control"><nav id="tabs" class="tabs" aria-label="Atlas views"><button data-view="tree">Family tree</button><button data-view="imams">Twelve Imams</button><button data-view="people">People</button><button data-view="companions">Companions</button><button data-view="women">Women</button><button data-view="karbala">Karbala</button><button data-view="table">Overview</button><button data-view="mujaddids">Mujaddids</button><button data-view="glossary">Glossary</button><button data-view="sources">Sources</button></nav>
 <div class="search-wrap"><label class="sr-only" for="search">Search atlas people</label><input id="search" type="search" placeholder="Find a person by name or title…" autocomplete="off"><div id="suggestions" class="suggestions" hidden></div></div></section>
 <section id="content" tabindex="-1" aria-live="off"><p class="loading">Loading reference atlas…</p></section>
 <footer><span>Imam’s Network · Historical and traditional sources are distinguished throughout.</span><a href="./">Return to the historical narrative →</a></footer>
@@ -416,10 +422,10 @@
     // Load network code only for the network route, after the shared fallback data.
     if (document.documentElement.classList.contains("network-mode")) {
       const dataScript = document.createElement("script");
-      dataScript.src = "atlas/atlas-data.js";
+      dataScript.src = "atlas/atlas-data.js?v=network2";
       dataScript.onload = () => {
         const appScript = document.createElement("script");
-        appScript.src = "atlas/atlas.js";
+        appScript.src = "atlas/atlas.js?v=network2";
         document.head.append(appScript);
       };
       dataScript.onerror = () => {
