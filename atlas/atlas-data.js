@@ -1,5 +1,5 @@
 window.SHIA_ATLAS_DATA = {
-  "edition": "Initial reference edition • December 2026",
+  "edition": "Expanded network reference edition • December 2026",
   "people": [
     {
       "id": "ali",
@@ -3605,6 +3605,859 @@ window.SHIA_ATLAS_DATA = {
       "relatedBeats": [
         "buyid_baghdad_rationalists"
       ]
+    },
+    {
+      "id": "salman",
+      "name": "Salmān al-Fārisī",
+      "aliases": "Salman Farsi",
+      "role": "Companion / associate",
+      "bio": "Early supporter of ʿAlī in Shiʿi accounts; a Persian companion of Muhammad.",
+      "sources": [
+        "early-allies",
+        "ali-companions"
+      ],
+      "datesCE": "",
+      "status": "Traditional report",
+      "relatedBeats": []
+    },
+    {
+      "id": "abu-dharr",
+      "name": "Abū Dharr al-Ghifārī",
+      "aliases": "Abu Zar; Abu Dharr",
+      "role": "Companion / associate",
+      "bio": "Early companion of Muhammad remembered for asceticism and support for ʿAlī.",
+      "sources": [
+        "early-allies",
+        "ali-companions"
+      ],
+      "datesCE": "",
+      "status": "Traditional report",
+      "relatedBeats": []
+    },
+    {
+      "id": "miqdad",
+      "name": "Miqdād ibn ʿAmr",
+      "aliases": "Miqdad; al-Aswad",
+      "role": "Companion / associate",
+      "bio": "Early Muslim and companion remembered in Shiʿi accounts for loyalty to ʿAlī.",
+      "sources": [
+        "early-allies",
+        "ali-companions"
+      ],
+      "datesCE": "",
+      "status": "Traditional report",
+      "relatedBeats": []
+    },
+    {
+      "id": "ammar",
+      "name": "ʿAmmār ibn Yāsir",
+      "aliases": "Ammar Yasir",
+      "role": "Companion / associate",
+      "bio": "Early Muslim and prominent supporter of ʿAlī during his caliphate.",
+      "sources": [
+        "early-allies",
+        "ali-companions"
+      ],
+      "datesCE": "",
+      "status": "Traditional report",
+      "relatedBeats": []
+    },
+    {
+      "id": "malik-ashtar",
+      "name": "Mālik al-Ashtar",
+      "aliases": "Malik Ashtar",
+      "role": "Companion / associate",
+      "bio": "Kufan supporter and prominent appointee of ʿAlī.",
+      "sources": [
+        "early-allies",
+        "ali-companions"
+      ],
+      "datesCE": "",
+      "status": "Traditional report",
+      "relatedBeats": []
+    },
+    {
+      "id": "qays",
+      "name": "Qays ibn Saʿd",
+      "aliases": "Qais ibn Sad",
+      "role": "Companion / associate",
+      "bio": "Anṣārī leader who served ʿAlī and supported al-Ḥasan.",
+      "sources": [
+        "early-allies",
+        "ali-companions",
+        "hasan-allies"
+      ],
+      "datesCE": "",
+      "status": "Traditional report",
+      "relatedBeats": []
+    },
+    {
+      "id": "hujr",
+      "name": "Ḥujr ibn ʿAdī",
+      "aliases": "Hujr ibn Adi",
+      "role": "Companion / associate",
+      "bio": "Kufan figure remembered for loyalty to ʿAlī and al-Ḥasan.",
+      "sources": [
+        "early-allies",
+        "ali-companions",
+        "hasan-allies"
+      ],
+      "datesCE": "",
+      "status": "Traditional report",
+      "relatedBeats": []
+    },
+    {
+      "id": "ibn-abbas",
+      "name": "ʿAbd Allāh ibn ʿAbbās",
+      "aliases": "Ibn Abbas",
+      "role": "Companion / associate",
+      "bio": "Cousin of the Prophet, Qurʾan transmitter and associate of ʿAlī.",
+      "sources": [
+        "early-allies",
+        "ali-companions"
+      ],
+      "datesCE": "",
+      "status": "Traditional report",
+      "relatedBeats": []
+    },
+    {
+      "id": "sahl-hunayf",
+      "name": "Sahl ibn Ḥunayf",
+      "aliases": "Sahl ibn Hunayf",
+      "role": "Companion / associate",
+      "bio": "Anṣārī companion and appointee of ʿAlī.",
+      "sources": [
+        "early-allies",
+        "ali-companions"
+      ],
+      "datesCE": "",
+      "status": "Traditional report",
+      "relatedBeats": []
+    },
+    {
+      "id": "utman-hunayf",
+      "name": "ʿUthmān ibn Ḥunayf",
+      "aliases": "Uthman ibn Hunayf",
+      "role": "Companion / associate",
+      "bio": "Anṣārī companion who served as ʿAlī’s governor in Basra.",
+      "sources": [
+        "early-allies",
+        "ali-companions"
+      ],
+      "datesCE": "",
+      "status": "Traditional report",
+      "relatedBeats": []
+    },
+    {
+      "id": "amr-hamq",
+      "name": "ʿAmr ibn al-Ḥamiq",
+      "aliases": "Amr ibn al Hamq",
+      "role": "Companion / associate",
+      "bio": "Early supporter of ʿAlī, also remembered in accounts of al-Ḥasan’s followers.",
+      "sources": [
+        "early-allies",
+        "ali-companions",
+        "hasan-allies"
+      ],
+      "datesCE": "",
+      "status": "Traditional report",
+      "relatedBeats": []
+    },
+    {
+      "id": "abu-hamza",
+      "name": "Abū Ḥamza al-Thumālī",
+      "aliases": "Abu Hamza Thumali",
+      "role": "Companion / associate",
+      "bio": "Kufan transmitter associated with Zayn al-ʿĀbidīn and the early Imāmī teaching circles.",
+      "sources": [
+        "sajjad-students",
+        "jurists"
+      ],
+      "datesCE": "",
+      "status": "Traditional report",
+      "relatedBeats": []
+    },
+    {
+      "id": "abu-khalid",
+      "name": "Abū Khālid al-Kābulī",
+      "aliases": "Abu Khalid Kabuli",
+      "role": "Companion / associate",
+      "bio": "In Imāmī tradition, an early adherent of Zayn al-ʿĀbidīn.",
+      "sources": [
+        "sajjad-students"
+      ],
+      "datesCE": "",
+      "status": "Traditional report",
+      "relatedBeats": []
+    },
+    {
+      "id": "said-jubayr",
+      "name": "Saʿīd ibn Jubayr",
+      "aliases": "Said ibn Jubayr",
+      "role": "Companion / associate",
+      "bio": "Early Qurʾan scholar included in accounts of Zayn al-ʿĀbidīn’s companions.",
+      "sources": [
+        "sajjad-students"
+      ],
+      "datesCE": "",
+      "status": "Traditional report",
+      "relatedBeats": []
+    },
+    {
+      "id": "ibn-umm-tawil",
+      "name": "Ibn Umm al-Ṭawīl",
+      "aliases": "Ibn Umm Tawil",
+      "role": "Companion / associate",
+      "bio": "Remembered in Imāmī reports among the early adherents of Zayn al-ʿĀbidīn.",
+      "sources": [
+        "sajjad-students"
+      ],
+      "datesCE": "",
+      "status": "Traditional report",
+      "relatedBeats": []
+    },
+    {
+      "id": "zurara",
+      "name": "Zurāra ibn Aʿyan",
+      "aliases": "Zurara ibn Ayan",
+      "role": "Companion / associate",
+      "bio": "Influential Kufan jurist and transmitter associated with al-Bāqir and al-Ṣādiq.",
+      "sources": [
+        "jafari",
+        "jurists"
+      ],
+      "datesCE": "",
+      "status": "Traditional report",
+      "relatedBeats": []
+    },
+    {
+      "id": "muhammad-muslim",
+      "name": "Muḥammad ibn Muslim",
+      "aliases": "Muhammad ibn Muslim",
+      "role": "Companion / associate",
+      "bio": "Major transmitter of legal traditions in the early Imāmī circles.",
+      "sources": [
+        "jafari",
+        "jurists"
+      ],
+      "datesCE": "",
+      "status": "Traditional report",
+      "relatedBeats": []
+    },
+    {
+      "id": "burayd",
+      "name": "Burayd ibn Muʿāwiya al-ʿIjlī",
+      "aliases": "Burayd ibn Muawiya",
+      "role": "Companion / associate",
+      "bio": "Prominent transmitter named among al-Ṣādiq’s trusted adherents.",
+      "sources": [
+        "jafari"
+      ],
+      "datesCE": "",
+      "status": "Traditional report",
+      "relatedBeats": []
+    },
+    {
+      "id": "ahwal",
+      "name": "Muḥammad ibn ʿAlī al-Aḥwal",
+      "aliases": "Mumin al Taq; Shaytan al Taq",
+      "role": "Companion / associate",
+      "bio": "Theologian known as Muʾmin al-Ṭāq; part of al-Ṣādiq’s scholarly milieu.",
+      "sources": [
+        "jafari"
+      ],
+      "datesCE": "",
+      "status": "Traditional report",
+      "relatedBeats": []
+    },
+    {
+      "id": "aban",
+      "name": "Abān ibn Taghlib",
+      "aliases": "Aban ibn Taghlib",
+      "role": "Companion / associate",
+      "bio": "Qurʾan reader and transmitter associated with early Imāmī learning.",
+      "sources": [
+        "jurists"
+      ],
+      "datesCE": "",
+      "status": "Traditional report",
+      "relatedBeats": []
+    },
+    {
+      "id": "jabir-jufi",
+      "name": "Jābir ibn Yazīd al-Juʿfī",
+      "aliases": "Jabir Jufi",
+      "role": "Companion / associate",
+      "bio": "Kufan transmitter whose reports are associated with al-Bāqir.",
+      "sources": [
+        "e-baqir",
+        "jurists"
+      ],
+      "datesCE": "",
+      "status": "Traditional report",
+      "relatedBeats": []
+    },
+    {
+      "id": "jumayl",
+      "name": "Jumayl ibn Darrāj",
+      "aliases": "Jamil ibn Darraj",
+      "role": "Companion / associate",
+      "bio": "Early Imāmī jurist and transmitter of al-Ṣādiq’s teachings.",
+      "sources": [
+        "jurists"
+      ],
+      "datesCE": "",
+      "status": "Traditional report",
+      "relatedBeats": []
+    },
+    {
+      "id": "ali-yaqtin",
+      "name": "ʿAlī ibn Yaqṭīn",
+      "aliases": "Ali ibn Yaqtin",
+      "role": "Companion / associate",
+      "bio": "Abbasid official remembered in Imāmī tradition for his support of al-Kāẓim.",
+      "sources": [
+        "jawad-agents"
+      ],
+      "datesCE": "",
+      "status": "Traditional report",
+      "relatedBeats": []
+    },
+    {
+      "id": "ibn-umayr",
+      "name": "Muḥammad ibn Abī ʿUmayr",
+      "aliases": "Ibn Abi Umayr",
+      "role": "Companion / associate",
+      "bio": "Influential transmitter and collector of traditions in the later Imāmī legal network.",
+      "sources": [
+        "jurists"
+      ],
+      "datesCE": "",
+      "status": "Traditional report",
+      "relatedBeats": []
+    },
+    {
+      "id": "yunus",
+      "name": "Yūnus ibn ʿAbd al-Raḥmān",
+      "aliases": "Yunus ibn Abd al Rahman",
+      "role": "Companion / associate",
+      "bio": "Jurist and theologian associated especially with al-Riḍā’s circle.",
+      "sources": [
+        "jurists"
+      ],
+      "datesCE": "",
+      "status": "Traditional report",
+      "relatedBeats": []
+    },
+    {
+      "id": "safwan",
+      "name": "Ṣafwān ibn Yaḥyā",
+      "aliases": "Safwan ibn Yahya",
+      "role": "Companion / associate",
+      "bio": "Leading transmitter and jurist of the later Imāmī school.",
+      "sources": [
+        "jurists"
+      ],
+      "datesCE": "",
+      "status": "Traditional report",
+      "relatedBeats": []
+    },
+    {
+      "id": "bazanti",
+      "name": "Aḥmad ibn Muḥammad al-Bazanṭī",
+      "aliases": "Ahmad Bazanti; B zanti",
+      "role": "Companion / associate",
+      "bio": "Jurist and transmitter associated with al-Riḍā and al-Jawād.",
+      "sources": [
+        "jurists",
+        "jawad-agents"
+      ],
+      "datesCE": "",
+      "status": "Traditional report",
+      "relatedBeats": []
+    },
+    {
+      "id": "zakariyya",
+      "name": "Zakariyyā ibn Ādam",
+      "aliases": "Zakariya ibn Adam",
+      "role": "Companion / associate",
+      "bio": "Qummi transmitter and trusted representative in traditions about al-Riḍā and al-Jawād.",
+      "sources": [
+        "jawad-agents"
+      ],
+      "datesCE": "",
+      "status": "Traditional report",
+      "relatedBeats": []
+    },
+    {
+      "id": "ibn-bazi",
+      "name": "Muḥammad ibn Ismāʿīl ibn Bazīʿ",
+      "aliases": "Ibn Bazi",
+      "role": "Companion / associate",
+      "bio": "Court official and supporter linked to al-Kāẓim, al-Riḍā and al-Jawād.",
+      "sources": [
+        "jawad-agents"
+      ],
+      "datesCE": "",
+      "status": "Traditional report",
+      "relatedBeats": []
+    },
+    {
+      "id": "mahziyar",
+      "name": "ʿAlī ibn Mahziyār al-Ahwāzī",
+      "aliases": "Ali ibn Mahziyar",
+      "role": "Companion / associate",
+      "bio": "Jurist and regional agent associated with al-Jawād and later Imāmī networks.",
+      "sources": [
+        "jawad-agents",
+        "deputies"
+      ],
+      "datesCE": "",
+      "status": "Traditional report",
+      "relatedBeats": []
+    },
+    {
+      "id": "ahmad-ishaq",
+      "name": "Aḥmad ibn Isḥāq al-Qummī",
+      "aliases": "Ahmad ibn Ishaq",
+      "role": "Companion / associate",
+      "bio": "Representative of the Qummi community in the later Imāmī agency network.",
+      "sources": [
+        "jawad-agents",
+        "deputies"
+      ],
+      "datesCE": "",
+      "status": "Traditional report",
+      "relatedBeats": []
+    },
+    {
+      "id": "abd-azim",
+      "name": "ʿAbd al-ʿAẓīm al-Ḥasanī",
+      "aliases": "Abdul Azim Hasani",
+      "role": "Companion / associate",
+      "bio": "Alid transmitter closely associated with al-Hādī; his shrine is in Rayy.",
+      "sources": [
+        "abd-azim-study",
+        "hadi-companions"
+      ],
+      "datesCE": "",
+      "status": "Traditional report",
+      "relatedBeats": []
+    },
+    {
+      "id": "ibn-sikkit",
+      "name": "Ibn al-Sikkīt",
+      "aliases": "Ibn Sikkit",
+      "role": "Companion / associate",
+      "bio": "Arabic philologist remembered in Shiʿi accounts for loyalty to al-Hādī.",
+      "sources": [
+        "hadi-companions"
+      ],
+      "datesCE": "",
+      "status": "Traditional report",
+      "relatedBeats": []
+    },
+    {
+      "id": "hamadani",
+      "name": "Muḥammad al-Hamadānī",
+      "aliases": "Muhammad Hamadani",
+      "role": "Companion / associate",
+      "bio": "Regional agent linked to al-Hādī in historical accounts of the agency network.",
+      "sources": [
+        "deputies"
+      ],
+      "datesCE": "",
+      "status": "Traditional report",
+      "relatedBeats": []
+    },
+    {
+      "id": "muslim-aqil",
+      "name": "Muslim ibn ʿAqīl",
+      "aliases": "Muslim ibn Aqil",
+      "role": "Karbala associate",
+      "bio": "Cousin and envoy of Ḥusayn to Kufa; killed before the events at Karbala.",
+      "sources": [
+        "e-husayn",
+        "karbala-history"
+      ],
+      "datesCE": "d. 680",
+      "status": "Traditional report",
+      "relatedBeats": []
+    },
+    {
+      "id": "hani",
+      "name": "Hānī ibn ʿUrwa",
+      "aliases": "Hani ibn Urwa",
+      "role": "Karbala associate",
+      "bio": "Kufan notable who sheltered Muslim ibn ʿAqīl; killed before Karbala.",
+      "sources": [
+        "e-husayn",
+        "karbala-history"
+      ],
+      "datesCE": "d. 680",
+      "status": "Traditional report",
+      "relatedBeats": []
+    },
+    {
+      "id": "habib",
+      "name": "Ḥabīb ibn Muẓāhir",
+      "aliases": "Habib ibn Muzahir; Mazahir",
+      "role": "Karbala associate",
+      "bio": "Kufan supporter remembered among the prominent companions of Ḥusayn at Karbala.",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-history"
+      ],
+      "datesCE": "d. 680",
+      "status": "Traditional report",
+      "relatedBeats": []
+    },
+    {
+      "id": "muslim-awsaja",
+      "name": "Muslim ibn ʿAwsaja",
+      "aliases": "Muslim ibn Awsaja",
+      "role": "Karbala associate",
+      "bio": "Kufan companion remembered among the supporters who died at Karbala.",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-history"
+      ],
+      "datesCE": "d. 680",
+      "status": "Traditional report",
+      "relatedBeats": []
+    },
+    {
+      "id": "zuhayr",
+      "name": "Zuhayr ibn al-Qayn",
+      "aliases": "Zuhair ibn Qain",
+      "role": "Karbala associate",
+      "bio": "Companion of Ḥusayn remembered for joining his cause and dying at Karbala.",
+      "sources": [
+        "karbala-roster",
+        "karbala-history"
+      ],
+      "datesCE": "d. 680",
+      "status": "Traditional report",
+      "relatedBeats": []
+    },
+    {
+      "id": "hurr",
+      "name": "Al-Ḥurr ibn Yazīd al-Riyāḥī",
+      "aliases": "Hurr; Hur ibn Yazid",
+      "role": "Karbala associate",
+      "bio": "Remembered for changing allegiance to Ḥusayn and dying at Karbala.",
+      "sources": [
+        "karbala-roster",
+        "karbala-history"
+      ],
+      "datesCE": "d. 680",
+      "status": "Traditional report",
+      "relatedBeats": []
+    },
+    {
+      "id": "burayr",
+      "name": "Burayr ibn Khuḍayr",
+      "aliases": "Burair ibn Khudayr",
+      "role": "Karbala associate",
+      "bio": "Qurʾan reciter and supporter remembered in accounts of Karbala.",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-history"
+      ],
+      "datesCE": "d. 680",
+      "status": "Traditional report",
+      "relatedBeats": []
+    },
+    {
+      "id": "nafi",
+      "name": "Nāfiʿ ibn Hilāl",
+      "aliases": "Nafi ibn Hilal",
+      "role": "Karbala associate",
+      "bio": "Companion named in traditional accounts of the supporters at Karbala.",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-history"
+      ],
+      "datesCE": "d. 680",
+      "status": "Traditional report",
+      "relatedBeats": []
+    },
+    {
+      "id": "abis",
+      "name": "ʿĀbis ibn Abī Shabīb al-Shākirī",
+      "aliases": "Abis ibn Abi Shabib",
+      "role": "Karbala associate",
+      "bio": "Kufan supporter named among those who died with Ḥusayn.",
+      "sources": [
+        "karbala-roster",
+        "karbala-history"
+      ],
+      "datesCE": "d. 680",
+      "status": "Traditional report",
+      "relatedBeats": []
+    },
+    {
+      "id": "jawn",
+      "name": "Jawn ibn Ḥuwayy",
+      "aliases": "John; Jawn ibn Huwayy",
+      "role": "Karbala associate",
+      "bio": "Retainer remembered among the companions of Ḥusayn; details about his origins vary.",
+      "sources": [
+        "inloes",
+        "karbala-history"
+      ],
+      "datesCE": "d. 680",
+      "status": "Traditional report",
+      "relatedBeats": []
+    },
+    {
+      "id": "abu-thumama",
+      "name": "Abū Thumāma al-Ṣāʾidī",
+      "aliases": "Abu Thumama; Amr ibn Abdullah",
+      "role": "Karbala associate",
+      "bio": "Kufan supporter named in accounts of Karbala.",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-history"
+      ],
+      "datesCE": "d. 680",
+      "status": "Traditional report",
+      "relatedBeats": []
+    },
+    {
+      "id": "saad-hanafi",
+      "name": "Saʿīd ibn ʿAbd Allāh al-Ḥanafī",
+      "aliases": "Said ibn Abdullah Hanafi; Sa'd",
+      "role": "Karbala associate",
+      "bio": "Named among the supporters who died alongside Ḥusayn.",
+      "sources": [
+        "karbala-roster",
+        "karbala-history"
+      ],
+      "datesCE": "d. 680",
+      "status": "Traditional report",
+      "relatedBeats": []
+    },
+    {
+      "id": "hajjaj-masruq",
+      "name": "Ḥajjāj ibn Masrūq al-Juʿfī",
+      "aliases": "Hajjaj ibn Masruq",
+      "role": "Karbala associate",
+      "bio": "Companion named in traditional Karbala rosters.",
+      "sources": [
+        "karbala-roster",
+        "karbala-history"
+      ],
+      "datesCE": "d. 680",
+      "status": "Traditional report",
+      "relatedBeats": []
+    },
+    {
+      "id": "abdallah-umayr",
+      "name": "ʿAbd Allāh ibn ʿUmayr al-Kalbī",
+      "aliases": "Abdullah ibn Umayr Kalbi",
+      "role": "Karbala associate",
+      "bio": "Supporter remembered in accounts of Karbala; stories and names sometimes vary in devotional retellings.",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-history"
+      ],
+      "datesCE": "d. 680",
+      "status": "Traditional report",
+      "relatedBeats": []
+    },
+    {
+      "id": "awn-jafar",
+      "name": "ʿAwn ibn ʿAbd Allāh ibn Jaʿfar",
+      "aliases": "Awn ibn Abdullah",
+      "role": "Karbala associate",
+      "bio": "Member of the broader Hashimite family named among the Karbala dead; accounts of his mother vary.",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-history"
+      ],
+      "datesCE": "d. 680",
+      "status": "Traditional report",
+      "relatedBeats": []
+    },
+    {
+      "id": "muhammad-jafar",
+      "name": "Muḥammad ibn ʿAbd Allāh ibn Jaʿfar",
+      "aliases": "Muhammad ibn Abdullah ibn Jafar",
+      "role": "Karbala associate",
+      "bio": "Member of the broader Hashimite family named in Karbala rosters.",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-history"
+      ],
+      "datesCE": "d. 680",
+      "status": "Traditional report",
+      "relatedBeats": []
+    },
+    {
+      "id": "umm-wahb",
+      "name": "Umm Wahb",
+      "aliases": "Umm Wahab",
+      "role": "Karbala associate",
+      "bio": "Woman associated with ʿAbd Allāh ibn ʿUmayr in accounts of Karbala; identities in later retellings vary.",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-history"
+      ],
+      "datesCE": "",
+      "status": "Traditional report",
+      "relatedBeats": []
+    },
+    {
+      "id": "habbaba",
+      "name": "Ḥabbāba al-Wālibiyya",
+      "aliases": "Hababa Walibiyya",
+      "role": "Woman transmitter",
+      "bio": "Woman remembered in Imāmī reports of early Imams, including Zayn al-ʿĀbidīn and al-Bāqir. Reports about her lifespan contain legendary elements.",
+      "sources": [
+        "sajjad-students",
+        "e-baqir"
+      ],
+      "datesCE": "",
+      "status": "Traditional report",
+      "relatedBeats": []
+    },
+    {
+      "id": "umm-said-ahmasi",
+      "name": "Umm Saʿīd al-Aḥmasiyya",
+      "aliases": "Umm Said Ahmasiyya",
+      "role": "Woman transmitter",
+      "bio": "Transmitted teachings from al-Ṣādiq, including reports on visiting the grave of Ḥusayn. Her personal name and much of her biography are unknown.",
+      "sources": [
+        "women-umm-said"
+      ],
+      "datesCE": "",
+      "status": "Traditional report",
+      "relatedBeats": []
+    },
+    {
+      "id": "umm-khalid-abdi",
+      "name": "Umm Khālid",
+      "aliases": "Umm Khalid al Abdiyya",
+      "role": "Woman transmitter",
+      "bio": "Female transmitter associated with al-Ṣādiq in rijāl reports; some accounts describe Zaydi sympathies.",
+      "sources": [
+        "women-umm-khalid"
+      ],
+      "datesCE": "",
+      "status": "Traditional report",
+      "relatedBeats": []
+    },
+    {
+      "id": "hakima-jawad",
+      "name": "Ḥakīma bint Muḥammad al-Jawād",
+      "aliases": "Hakima Khatun; Hakimah",
+      "role": "Household figure",
+      "bio": "Daughter of al-Jawād and aunt of al-ʿAskarī; remembered in Twelver birth and occultation traditions concerning al-Mahdī.",
+      "sources": [
+        "hakima-tradition",
+        "hussain"
+      ],
+      "datesCE": "",
+      "status": "Traditional report",
+      "relatedBeats": []
+    },
+    {
+      "id": "kumayl",
+      "name": "Kumayl ibn Ziyād",
+      "bio": "Remembered as a close adherent of ʿAlī and transmitter in Shiʿi devotional tradition.",
+      "aliases": "Kumayl ibn Ziyad",
+      "sources": [
+        "ali-inner"
+      ],
+      "role": "Companion / associate",
+      "status": "Traditional report",
+      "relatedBeats": []
+    },
+    {
+      "id": "maytham",
+      "name": "Maytham al-Tammār",
+      "bio": "Kufan companion remembered for devotion to ʿAlī; died before Karbala.",
+      "aliases": "Meesam; Mitham Tammar",
+      "sources": [
+        "maytham-study"
+      ],
+      "role": "Companion / associate",
+      "status": "Traditional report",
+      "relatedBeats": []
+    },
+    {
+      "id": "rashid",
+      "name": "Rushayd al-Hajarī",
+      "bio": "Remembered in Shiʿi tradition among ʿAlī’s close adherents.",
+      "aliases": "Rashid Hujari; Rushayd",
+      "sources": [
+        "ali-inner"
+      ],
+      "role": "Companion / associate",
+      "status": "Traditional report",
+      "relatedBeats": []
+    },
+    {
+      "id": "jaber-ansari",
+      "name": "Jābir ibn ʿAbd Allāh al-Anṣārī",
+      "bio": "Companion of Muhammad remembered in early Shiʿi traditions; distinct from Jābir al-Juʿfī.",
+      "aliases": "Jabir ibn Abdullah Ansari",
+      "sources": [
+        "ali-inner"
+      ],
+      "role": "Companion / associate",
+      "status": "Traditional report",
+      "relatedBeats": []
+    },
+    {
+      "id": "abu-basir",
+      "name": "Abū Baṣīr Layth al-Murādī",
+      "bio": "Noted Imāmī jurist and transmitter. The kunya Abū Baṣīr was shared by more than one narrator.",
+      "aliases": "Abu Basir Layth ibn Bakhtari",
+      "sources": [
+        "jafari-baqir"
+      ],
+      "role": "Companion / associate",
+      "status": "Traditional report",
+      "relatedBeats": []
+    },
+    {
+      "id": "kumayt",
+      "name": "Al-Kumayt ibn Zayd",
+      "bio": "Poet associated with al-Bāqir’s cause and Alid political memory.",
+      "aliases": "Kumayt ibn Zayd",
+      "sources": [
+        "jafari-baqir"
+      ],
+      "role": "Companion / associate",
+      "status": "Traditional report",
+      "relatedBeats": []
+    },
+    {
+      "id": "mufaddal",
+      "name": "Al-Mufaḍḍal ibn ʿUmar",
+      "bio": "Transmitter linked to al-Ṣādiq and al-Kāẓim in Imāmī reports; assessments of his reliability and teachings differ.",
+      "aliases": "Mufaddal ibn Umar",
+      "sources": [
+        "tusi-emissaries"
+      ],
+      "role": "Companion / associate",
+      "status": "Traditional report",
+      "relatedBeats": []
+    },
+    {
+      "id": "umm-salama-prophet",
+      "name": "Umm Salama (Hind bint Abī Umayya)",
+      "aliases": "Umm Salamah; Hind bint Abi Umayya",
+      "role": "Woman transmitter",
+      "bio": "Wife of the Prophet and prolific hadith transmitter, remembered in accounts concerning the Prophet’s household and the status of Fāṭima, ʿAlī, Ḥasan and Ḥusayn.",
+      "status": "Well attested",
+      "sources": [
+        "umm-salama-study",
+        "e-fatima"
+      ],
+      "relatedBeats": []
     }
   ],
   "relationships": [
@@ -6045,6 +6898,16 @@ window.SHIA_ATLAS_DATA = {
         "e-concept-mahdi"
       ],
       "note": ""
+    },
+    {
+      "from": "jawad",
+      "to": "hakima-jawad",
+      "type": "parent",
+      "status": "Traditional report",
+      "note": "Daughter of al-Jawād in Twelver birth traditions.",
+      "sources": [
+        "hakima-tradition"
+      ]
     }
   ],
   "sources": [
@@ -6257,6 +7120,167 @@ window.SHIA_ATLAS_DATA = {
       "kind": "Traditional educational resource",
       "url": "https://al-islam.org/person/hisham-ibn-hakam",
       "note": "Introductory account of his theological role."
+    },
+    {
+      "id": "early-allies",
+      "title": "Early supporters of ʿAlī – History of Shiʿism",
+      "url": "https://al-islam.org/history-shiism-advent-islam-end-minor-occultation-ghulam-husayn-muharrami/lesson-8-shiah-among",
+      "kind": "Traditional / historical study",
+      "note": "Used for selected biographical and network associations; reports vary across sources."
+    },
+    {
+      "id": "ali-companions",
+      "title": "Al-Qurashi – Companions of ʿAlī",
+      "url": "https://al-islam.org/life-ali-ibn-abi-talib-baqir-sharif-al-qurashi/battle-camel",
+      "kind": "Traditional / historical study",
+      "note": "Used for selected biographical and network associations; reports vary across sources."
+    },
+    {
+      "id": "hasan-allies",
+      "title": "Radi Aal-Yasin – Sulh al-Hasan, Muʿawiya and the Shiʿa of ʿAlī",
+      "url": "https://al-islam.org/gu/sulh-al-hasan-shaykh-radi-aal-yasin/muawiya-and-shia-ali-peace-be-him",
+      "kind": "Traditional / historical study",
+      "note": "Used for selected biographical and network associations; reports vary across sources."
+    },
+    {
+      "id": "jafari",
+      "title": "S. H. M. Jafri – Origins and Early Development of Shiʿa Islam, doctrine of Imamate",
+      "url": "https://al-islam.org/origins-and-early-development-shia-islam-sayyid-husayn-muhammad-jafari/chapter-11-doctrine-imamate",
+      "kind": "Historical scholarship",
+      "note": "Used for selected biographical and network associations; reports vary across sources."
+    },
+    {
+      "id": "sajjad-students",
+      "title": "Al-Qurashi – School and companions of Zayn al-ʿĀbidīn",
+      "url": "https://al-islam.org/life-imam-zayn-al-abidin-baqir-sharif-al-qurashi/chapter12-his-school-his-students-and-his",
+      "kind": "Traditional / historical study",
+      "note": "Used for selected biographical and network associations; reports vary across sources."
+    },
+    {
+      "id": "e-baqir",
+      "title": "Encyclopaedia Iranica – al-Bāqer",
+      "url": "https://www.iranicaonline.org/articles/baqer-abu-jafar-mohammad/",
+      "kind": "Academic encyclopedia",
+      "note": "Used for selected biographical and network associations; reports vary across sources."
+    },
+    {
+      "id": "jurists",
+      "title": "Formation of the Jaʿfari Shiʿa School of Law",
+      "url": "https://al-islam.org/printpdf/book/export/html/42704",
+      "kind": "Historical study",
+      "note": "Used for selected biographical and network associations; reports vary across sources."
+    },
+    {
+      "id": "jawad-agents",
+      "title": "Socio-Political Measures of Imam al-Jawad – Message of Thaqalayn",
+      "url": "https://al-islam.org/message-thaqalayn/vol-17-no-4-winter-2017/socio-political-measures-imam-al-jawad-guide-shia/socio-political",
+      "kind": "Traditional / historical study",
+      "note": "Used for selected biographical and network associations; reports vary across sources."
+    },
+    {
+      "id": "abd-azim-study",
+      "title": "Jaʿfar Subhani – Sayyid ʿAbd al-ʿAzim al-Hasani",
+      "url": "https://al-islam.org/sayyid-abd-al-azim-al-hasani-jafar-subhani/sayyid-abd-al-azim-al-hasani",
+      "kind": "Traditional / historical study",
+      "note": "Used for selected biographical and network associations; reports vary across sources."
+    },
+    {
+      "id": "hadi-companions",
+      "title": "The Fourteen Luminaries – Imam al-Hadi",
+      "url": "https://al-islam.org/fourteen-luminaries-islam-ahmad-ahmadi-birjandi/twelfth-infallible-hadhrat-imam-ali-al-naqi-al-hadi",
+      "kind": "Traditional / historical study",
+      "note": "Used for selected biographical and network associations; reports vary across sources."
+    },
+    {
+      "id": "iranica-deputies",
+      "title": "Encyclopaedia Iranica – Deputies of Mahdi",
+      "url": "https://www.iranicaonline.org/articles/islam-in-iran-ix-the-deputies-of-mahdi/",
+      "kind": "Academic encyclopedia",
+      "note": "Used for selected biographical and network associations; reports vary across sources."
+    },
+    {
+      "id": "karbala-roster",
+      "title": "S. Saeed Akhtar Rizvi – The Martyrs of Karbala",
+      "url": "https://al-islam.org/imam-husayn-saviour-islam/martyrs-karbala",
+      "kind": "Traditional roster",
+      "note": "Used for selected biographical and network associations; reports vary across sources."
+    },
+    {
+      "id": "karbala-history",
+      "title": "Encyclopaedia Iranica – Karbala",
+      "url": "https://www.iranicaonline.org/articles/karbala/",
+      "kind": "Academic encyclopedia",
+      "note": "Used for selected biographical and network associations; reports vary across sources."
+    },
+    {
+      "id": "ashura-history",
+      "title": "Encyclopaedia Iranica – ʿĀšūrāʾ",
+      "url": "https://www.iranicaonline.org/articles/asura/",
+      "kind": "Academic encyclopedia",
+      "note": "Used for selected biographical and network associations; reports vary across sources."
+    },
+    {
+      "id": "karbala-chronicles",
+      "title": "Muhammadi Rayshahri – Chronicles of the Martyrdom of Imam Husayn",
+      "url": "https://alkarbala.org/team/uploads/Chronicles%20of%20the%20Martyrdom%20of%20Imam%20Husayn%20Muhammad%20Muhammadi%20Rayshahri.pdf",
+      "kind": "Source compilation",
+      "note": "Used for selected biographical and network associations; reports vary across sources."
+    },
+    {
+      "id": "women-umm-said",
+      "title": "Nahleh Gharavi Naeini – Umm Saʿid al-Ahmasiyya",
+      "url": "https://al-islam.org/sv/shiah-women-transmitters-hadith-nahleh-gharavi-naeini/36-umm-said-al-ahmasiyyah",
+      "kind": "Biographical study of women transmitters",
+      "note": "Used for selected biographical and network associations; reports vary across sources."
+    },
+    {
+      "id": "women-umm-khalid",
+      "title": "Nahleh Gharavi Naeini – Umm Khalid",
+      "url": "https://al-islam.org/sw/shiah-women-transmitters-hadith-nahleh-gharavi-naeini/32-umm-khalid",
+      "kind": "Biographical study of women transmitters",
+      "note": "Used for selected biographical and network associations; reports vary across sources."
+    },
+    {
+      "id": "hakima-tradition",
+      "title": "Mirza Husayn Nuri Tabarsi – Hakima in birth traditions",
+      "url": "https://al-islam.org/id/shooting-star-mirza-husayn-noori-tabarsi/chapter-1-brief-account-birth-some-circumstances-imam-during-lifetime-his-father",
+      "kind": "Traditional account",
+      "note": "Used for selected biographical and network associations; reports vary across sources."
+    },
+    {
+      "id": "jafari-baqir",
+      "title": "S. H. M. Jafri – Struggle for Legitimacy",
+      "url": "https://al-islam.org/origins-and-early-development-shia-islam-sayyid-husayn-muhammad-jafari/chapter-9-struggle-legitimacy",
+      "kind": "Historical / traditional study",
+      "note": "Source for selected associations."
+    },
+    {
+      "id": "ali-inner",
+      "title": "Sayyid Muhammad Baqir al-Hakim – Goals of Building the Virtuous Community",
+      "url": "https://al-islam.org/role-ahl-al-bayt-building-virtuous-community-book-one-goals-and-characteristics-sayyid-muhammad-4",
+      "kind": "Historical / traditional study",
+      "note": "Source for selected associations."
+    },
+    {
+      "id": "maytham-study",
+      "title": "Kamal al-Sayyid – Maytham al-Tammar",
+      "url": "https://al-islam.org/maytham-al-tammar-kamal-al-sayyid",
+      "kind": "Historical / traditional study",
+      "note": "Source for selected associations."
+    },
+    {
+      "id": "tusi-emissaries",
+      "title": "Shaykh al-Tusi – Reports of the Emissaries",
+      "url": "https://al-islam.org/sw/shaykh-al-tusis-book-occultation-shaykh-tusi/reports-emissaries-imam-during-period-occultation",
+      "kind": "Historical / traditional study",
+      "note": "Source for selected associations."
+    },
+    {
+      "id": "umm-salama-study",
+      "title": "Murtadha al-Askari – A Probe into the History of Hadith, Appendix",
+      "url": "https://al-islam.org/probe-history-hadith-sayyid-murtadha-al-askari/appendix",
+      "kind": "Hadith study",
+      "note": "Discusses reports attributed to Umm Salama in both Sunni and Shiʿi traditions."
     }
   ],
   "claims": [
@@ -6589,6 +7613,1859 @@ window.SHIA_ATLAS_DATA = {
       "id": "hyderabad_deccan_qutb_shahi",
       "title": "Golconda & Hyderabad: Qutb Shahi Deccani Shi‘ism",
       "date": "1518–1687 CE"
+    }
+  ],
+  "networks": [
+    {
+      "category": "companions",
+      "imam": "ali",
+      "person": "salman",
+      "role": "Supporter / associate",
+      "group": "",
+      "sources": [
+        "early-allies",
+        "ali-companions"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "ali",
+      "person": "abu-dharr",
+      "role": "Supporter / associate",
+      "group": "",
+      "sources": [
+        "early-allies",
+        "ali-companions"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "ali",
+      "person": "miqdad",
+      "role": "Supporter / associate",
+      "group": "",
+      "sources": [
+        "early-allies",
+        "ali-companions"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "ali",
+      "person": "ammar",
+      "role": "Supporter / associate",
+      "group": "",
+      "sources": [
+        "early-allies",
+        "ali-companions"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "ali",
+      "person": "malik-ashtar",
+      "role": "Supporter / associate",
+      "group": "",
+      "sources": [
+        "early-allies",
+        "ali-companions"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "ali",
+      "person": "qays",
+      "role": "Supporter / associate",
+      "group": "",
+      "sources": [
+        "early-allies",
+        "ali-companions"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "ali",
+      "person": "hujr",
+      "role": "Supporter / associate",
+      "group": "",
+      "sources": [
+        "early-allies",
+        "ali-companions"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "ali",
+      "person": "ibn-abbas",
+      "role": "Supporter / associate",
+      "group": "",
+      "sources": [
+        "early-allies",
+        "ali-companions"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "ali",
+      "person": "sahl-hunayf",
+      "role": "Supporter / associate",
+      "group": "",
+      "sources": [
+        "early-allies",
+        "ali-companions"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "ali",
+      "person": "utman-hunayf",
+      "role": "Supporter / associate",
+      "group": "",
+      "sources": [
+        "early-allies",
+        "ali-companions"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "ali",
+      "person": "amr-hamq",
+      "role": "Supporter / associate",
+      "group": "",
+      "sources": [
+        "early-allies",
+        "ali-companions"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "ali",
+      "person": "habib",
+      "role": "Supporter / associate",
+      "group": "",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-history"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "ali",
+      "person": "muslim-awsaja",
+      "role": "Supporter / associate",
+      "group": "",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-history"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "hasan",
+      "person": "qays",
+      "role": "Supporter / associate",
+      "group": "",
+      "sources": [
+        "early-allies",
+        "ali-companions"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "hasan",
+      "person": "hujr",
+      "role": "Supporter / associate",
+      "group": "",
+      "sources": [
+        "early-allies",
+        "ali-companions"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "hasan",
+      "person": "amr-hamq",
+      "role": "Supporter / associate",
+      "group": "",
+      "sources": [
+        "early-allies",
+        "ali-companions"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "husayn",
+      "person": "muslim-aqil",
+      "role": "Kufa support network",
+      "group": "",
+      "sources": [
+        "e-husayn",
+        "karbala-history"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "husayn",
+      "person": "hani",
+      "role": "Kufa support network",
+      "group": "",
+      "sources": [
+        "e-husayn",
+        "karbala-history"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "husayn",
+      "person": "habib",
+      "role": "Karbala companion",
+      "group": "",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-history"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "husayn",
+      "person": "muslim-awsaja",
+      "role": "Karbala companion",
+      "group": "",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-history"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "husayn",
+      "person": "zuhayr",
+      "role": "Karbala companion",
+      "group": "",
+      "sources": [
+        "karbala-roster",
+        "karbala-history"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "husayn",
+      "person": "hurr",
+      "role": "Karbala companion",
+      "group": "",
+      "sources": [
+        "karbala-roster",
+        "karbala-history"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "husayn",
+      "person": "burayr",
+      "role": "Karbala companion",
+      "group": "",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-history"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "husayn",
+      "person": "nafi",
+      "role": "Karbala companion",
+      "group": "",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-history"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "husayn",
+      "person": "abis",
+      "role": "Karbala companion",
+      "group": "",
+      "sources": [
+        "karbala-roster",
+        "karbala-history"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "husayn",
+      "person": "jawn",
+      "role": "Karbala companion",
+      "group": "",
+      "sources": [
+        "inloes",
+        "karbala-history"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "husayn",
+      "person": "abu-thumama",
+      "role": "Karbala companion",
+      "group": "",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-history"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "husayn",
+      "person": "saad-hanafi",
+      "role": "Karbala companion",
+      "group": "",
+      "sources": [
+        "karbala-roster",
+        "karbala-history"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "husayn",
+      "person": "hajjaj-masruq",
+      "role": "Karbala companion",
+      "group": "",
+      "sources": [
+        "karbala-roster",
+        "karbala-history"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "husayn",
+      "person": "abdallah-umayr",
+      "role": "Karbala companion",
+      "group": "",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-history"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "sajjad",
+      "person": "abu-hamza",
+      "role": "Companion / transmitter",
+      "group": "",
+      "sources": [
+        "sajjad-students",
+        "jurists"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "sajjad",
+      "person": "abu-khalid",
+      "role": "Companion / transmitter",
+      "group": "",
+      "sources": [
+        "sajjad-students"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "sajjad",
+      "person": "said-jubayr",
+      "role": "Companion / transmitter",
+      "group": "",
+      "sources": [
+        "sajjad-students"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "sajjad",
+      "person": "ibn-umm-tawil",
+      "role": "Companion / transmitter",
+      "group": "",
+      "sources": [
+        "sajjad-students"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "baqir",
+      "person": "zurara",
+      "role": "Companion / transmitter",
+      "group": "",
+      "sources": [
+        "jafari",
+        "jurists"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "baqir",
+      "person": "muhammad-muslim",
+      "role": "Companion / transmitter",
+      "group": "",
+      "sources": [
+        "jafari",
+        "jurists"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "baqir",
+      "person": "aban",
+      "role": "Companion / transmitter",
+      "group": "",
+      "sources": [
+        "jurists"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "baqir",
+      "person": "jabir-jufi",
+      "role": "Companion / transmitter",
+      "group": "",
+      "sources": [
+        "e-baqir",
+        "jurists"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "sadiq",
+      "person": "zurara",
+      "role": "Companion / transmitter",
+      "group": "",
+      "sources": [
+        "jafari",
+        "jurists"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "sadiq",
+      "person": "muhammad-muslim",
+      "role": "Companion / transmitter",
+      "group": "",
+      "sources": [
+        "jafari",
+        "jurists"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "sadiq",
+      "person": "burayd",
+      "role": "Companion / transmitter",
+      "group": "",
+      "sources": [
+        "jafari"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "sadiq",
+      "person": "ahwal",
+      "role": "Companion / transmitter",
+      "group": "",
+      "sources": [
+        "jafari"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "sadiq",
+      "person": "aban",
+      "role": "Companion / transmitter",
+      "group": "",
+      "sources": [
+        "jurists"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "sadiq",
+      "person": "jumayl",
+      "role": "Companion / transmitter",
+      "group": "",
+      "sources": [
+        "jurists"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "sadiq",
+      "person": "hisham",
+      "role": "Companion / transmitter",
+      "group": "",
+      "sources": [
+        "hisham",
+        "hisham-bio"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "sadiq",
+      "person": "abu-hamza",
+      "role": "Companion / transmitter",
+      "group": "",
+      "sources": [
+        "sajjad-students",
+        "jurists"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "sadiq",
+      "person": "umm-said-ahmasi",
+      "role": "Woman transmitter",
+      "group": "",
+      "sources": [
+        "women-umm-said"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "sadiq",
+      "person": "umm-khalid-abdi",
+      "role": "Woman transmitter",
+      "group": "",
+      "sources": [
+        "women-umm-khalid"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "kazim",
+      "person": "hisham",
+      "role": "Companion / transmitter",
+      "group": "",
+      "sources": [
+        "hisham",
+        "hisham-bio"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "kazim",
+      "person": "ali-yaqtin",
+      "role": "Companion / transmitter",
+      "group": "",
+      "sources": [
+        "jawad-agents"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "kazim",
+      "person": "ibn-umayr",
+      "role": "Companion / transmitter",
+      "group": "",
+      "sources": [
+        "jurists"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "kazim",
+      "person": "ibn-bazi",
+      "role": "Companion / transmitter",
+      "group": "",
+      "sources": [
+        "jawad-agents"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "rida",
+      "person": "yunus",
+      "role": "Companion / transmitter",
+      "group": "",
+      "sources": [
+        "jurists"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "rida",
+      "person": "safwan",
+      "role": "Companion / transmitter",
+      "group": "",
+      "sources": [
+        "jurists"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "rida",
+      "person": "bazanti",
+      "role": "Companion / transmitter",
+      "group": "",
+      "sources": [
+        "jurists",
+        "jawad-agents"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "rida",
+      "person": "zakariyya",
+      "role": "Companion / transmitter",
+      "group": "",
+      "sources": [
+        "jawad-agents"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "rida",
+      "person": "ibn-bazi",
+      "role": "Companion / transmitter",
+      "group": "",
+      "sources": [
+        "jawad-agents"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "rida",
+      "person": "ibn-umayr",
+      "role": "Companion / transmitter",
+      "group": "",
+      "sources": [
+        "jurists"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "jawad",
+      "person": "bazanti",
+      "role": "Companion / transmitter",
+      "group": "",
+      "sources": [
+        "jurists",
+        "jawad-agents"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "jawad",
+      "person": "zakariyya",
+      "role": "Companion / transmitter",
+      "group": "",
+      "sources": [
+        "jawad-agents"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "jawad",
+      "person": "ibn-bazi",
+      "role": "Companion / transmitter",
+      "group": "",
+      "sources": [
+        "jawad-agents"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "jawad",
+      "person": "mahziyar",
+      "role": "Regional agent / intermediary",
+      "group": "",
+      "sources": [
+        "jawad-agents",
+        "deputies"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "jawad",
+      "person": "ahmad-ishaq",
+      "role": "Regional agent / intermediary",
+      "group": "",
+      "sources": [
+        "jawad-agents",
+        "deputies"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "hadi",
+      "person": "abd-azim",
+      "role": "Companion / transmitter",
+      "group": "",
+      "sources": [
+        "abd-azim-study",
+        "hadi-companions"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "hadi",
+      "person": "ibn-sikkit",
+      "role": "Companion / transmitter",
+      "group": "",
+      "sources": [
+        "hadi-companions"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "hadi",
+      "person": "hamadani",
+      "role": "Regional agent / intermediary",
+      "group": "",
+      "sources": [
+        "deputies"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "hadi",
+      "person": "uthman-said",
+      "role": "Regional agent / intermediary",
+      "group": "",
+      "sources": [
+        "e-concept-mahdi",
+        "deputies"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "hadi",
+      "person": "mahziyar",
+      "role": "Regional agent / intermediary",
+      "group": "",
+      "sources": [
+        "jawad-agents",
+        "deputies"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "askari",
+      "person": "uthman-said",
+      "role": "Regional agent / intermediary",
+      "group": "",
+      "sources": [
+        "e-concept-mahdi",
+        "deputies"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "askari",
+      "person": "ahmad-ishaq",
+      "role": "Regional agent / intermediary",
+      "group": "",
+      "sources": [
+        "jawad-agents",
+        "deputies"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "mahdi",
+      "person": "uthman-said",
+      "role": "Special deputy (Twelver tradition)",
+      "group": "",
+      "sources": [
+        "e-concept-mahdi",
+        "deputies"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "mahdi",
+      "person": "muhammad-uthman",
+      "role": "Special deputy (Twelver tradition)",
+      "group": "",
+      "sources": [
+        "e-concept-mahdi",
+        "deputies"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "mahdi",
+      "person": "husayn-ruh",
+      "role": "Special deputy (Twelver tradition)",
+      "group": "",
+      "sources": [
+        "ruh",
+        "e-concept-mahdi"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "mahdi",
+      "person": "samari",
+      "role": "Special deputy (Twelver tradition)",
+      "group": "",
+      "sources": [
+        "e-concept-mahdi",
+        "deputies"
+      ]
+    },
+    {
+      "category": "women",
+      "imam": "ali",
+      "person": "fatima",
+      "role": "Spouse; Ahl al-Bayt",
+      "group": "",
+      "sources": [
+        "e-fatima",
+        "e-ali"
+      ]
+    },
+    {
+      "category": "women",
+      "imam": "ali",
+      "person": "fatima-asad",
+      "role": "Mother",
+      "group": "",
+      "sources": [
+        "inloes"
+      ]
+    },
+    {
+      "category": "women",
+      "imam": "ali",
+      "person": "asma-umays",
+      "role": "Spouse; early Muslim",
+      "group": "",
+      "sources": [
+        "irshad",
+        "roster"
+      ]
+    },
+    {
+      "category": "women",
+      "imam": "ali",
+      "person": "umm-banin",
+      "role": "Spouse",
+      "group": "",
+      "sources": [
+        "irshad",
+        "roster"
+      ]
+    },
+    {
+      "category": "women",
+      "imam": "ali",
+      "person": "zaynab",
+      "role": "Daughter",
+      "group": "",
+      "sources": [
+        "e-zaynab",
+        "e-fatima"
+      ]
+    },
+    {
+      "category": "women",
+      "imam": "ali",
+      "person": "umm-kulthum",
+      "role": "Daughter",
+      "group": "",
+      "sources": [
+        "e-fatima",
+        "irshad"
+      ]
+    },
+    {
+      "category": "women",
+      "imam": "hasan",
+      "person": "fatima",
+      "role": "Mother",
+      "group": "",
+      "sources": [
+        "e-fatima",
+        "e-ali"
+      ]
+    },
+    {
+      "category": "women",
+      "imam": "hasan",
+      "person": "zaynab",
+      "role": "Sister",
+      "group": "",
+      "sources": [
+        "e-zaynab",
+        "e-fatima"
+      ]
+    },
+    {
+      "category": "women",
+      "imam": "hasan",
+      "person": "umm-ishaq",
+      "role": "Spouse",
+      "group": "",
+      "sources": [
+        "irshad",
+        "roster"
+      ]
+    },
+    {
+      "category": "women",
+      "imam": "hasan",
+      "person": "umm-bashir",
+      "role": "Spouse",
+      "group": "",
+      "sources": [
+        "irshad",
+        "roster"
+      ]
+    },
+    {
+      "category": "women",
+      "imam": "hasan",
+      "person": "umm-abdallah",
+      "role": "Daughter; mother of al-Bāqir",
+      "group": "",
+      "sources": [
+        "irshad",
+        "roster"
+      ]
+    },
+    {
+      "category": "women",
+      "imam": "hasan",
+      "person": "jada",
+      "role": "Spouse; contested accounts",
+      "group": "",
+      "sources": [
+        "e-hasan"
+      ]
+    },
+    {
+      "category": "women",
+      "imam": "husayn",
+      "person": "fatima",
+      "role": "Mother",
+      "group": "",
+      "sources": [
+        "e-fatima",
+        "e-ali"
+      ]
+    },
+    {
+      "category": "women",
+      "imam": "husayn",
+      "person": "zaynab",
+      "role": "Sister; survivor",
+      "group": "",
+      "sources": [
+        "e-zaynab",
+        "e-fatima"
+      ]
+    },
+    {
+      "category": "women",
+      "imam": "husayn",
+      "person": "rabab",
+      "role": "Spouse",
+      "group": "",
+      "sources": [
+        "irshad",
+        "roster"
+      ]
+    },
+    {
+      "category": "women",
+      "imam": "husayn",
+      "person": "layla-murra",
+      "role": "Mother of ʿAlī al-Akbar",
+      "group": "",
+      "sources": [
+        "irshad",
+        "roster"
+      ]
+    },
+    {
+      "category": "women",
+      "imam": "husayn",
+      "person": "shahrbanu",
+      "role": "Reported mother of Zayn al-ʿĀbidīn",
+      "group": "",
+      "sources": [
+        "e-sajjad",
+        "e-shahrbanu"
+      ]
+    },
+    {
+      "category": "women",
+      "imam": "husayn",
+      "person": "sukayna",
+      "role": "Daughter; survivor",
+      "group": "",
+      "sources": [
+        "irshad",
+        "roster"
+      ]
+    },
+    {
+      "category": "women",
+      "imam": "husayn",
+      "person": "husayn-fatima",
+      "role": "Daughter; survivor",
+      "group": "",
+      "sources": [
+        "irshad",
+        "roster"
+      ]
+    },
+    {
+      "category": "women",
+      "imam": "husayn",
+      "person": "umm-wahb",
+      "role": "Karbala associate",
+      "group": "",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-history"
+      ]
+    },
+    {
+      "category": "women",
+      "imam": "sajjad",
+      "person": "shahrbanu",
+      "role": "Mother (name/origin disputed)",
+      "group": "",
+      "sources": [
+        "e-sajjad",
+        "e-shahrbanu"
+      ]
+    },
+    {
+      "category": "women",
+      "imam": "sajjad",
+      "person": "zaynab",
+      "role": "Aunt; Karbala survivor",
+      "group": "",
+      "sources": [
+        "e-zaynab",
+        "e-fatima"
+      ]
+    },
+    {
+      "category": "women",
+      "imam": "sajjad",
+      "person": "umm-abdallah",
+      "role": "Spouse; mother of al-Bāqir",
+      "group": "",
+      "sources": [
+        "irshad",
+        "roster"
+      ]
+    },
+    {
+      "category": "women",
+      "imam": "sajjad",
+      "person": "habbaba",
+      "role": "Reported transmitter",
+      "group": "",
+      "sources": [
+        "sajjad-students",
+        "e-baqir"
+      ]
+    },
+    {
+      "category": "women",
+      "imam": "baqir",
+      "person": "umm-abdallah",
+      "role": "Mother",
+      "group": "",
+      "sources": [
+        "irshad",
+        "roster"
+      ]
+    },
+    {
+      "category": "women",
+      "imam": "baqir",
+      "person": "umm-farwa",
+      "role": "Spouse; mother of al-Ṣādiq",
+      "group": "",
+      "sources": [
+        "irshad",
+        "roster"
+      ]
+    },
+    {
+      "category": "women",
+      "imam": "baqir",
+      "person": "umm-hakim",
+      "role": "Spouse / co-parent",
+      "group": "",
+      "sources": [
+        "irshad",
+        "roster"
+      ]
+    },
+    {
+      "category": "women",
+      "imam": "baqir",
+      "person": "habbaba",
+      "role": "Reported associate; legendary elements",
+      "group": "",
+      "sources": [
+        "sajjad-students",
+        "e-baqir"
+      ]
+    },
+    {
+      "category": "women",
+      "imam": "sadiq",
+      "person": "umm-farwa",
+      "role": "Mother",
+      "group": "",
+      "sources": [
+        "irshad",
+        "roster"
+      ]
+    },
+    {
+      "category": "women",
+      "imam": "sadiq",
+      "person": "hamida",
+      "role": "Mother of al-Kāẓim",
+      "group": "",
+      "sources": [
+        "inloes",
+        "irshad"
+      ]
+    },
+    {
+      "category": "women",
+      "imam": "sadiq",
+      "person": "umm-said-ahmasi",
+      "role": "Hadith transmitter",
+      "group": "",
+      "sources": [
+        "women-umm-said"
+      ]
+    },
+    {
+      "category": "women",
+      "imam": "sadiq",
+      "person": "umm-khalid-abdi",
+      "role": "Hadith transmitter",
+      "group": "",
+      "sources": [
+        "women-umm-khalid"
+      ]
+    },
+    {
+      "category": "women",
+      "imam": "kazim",
+      "person": "hamida",
+      "role": "Mother",
+      "group": "",
+      "sources": [
+        "inloes",
+        "irshad"
+      ]
+    },
+    {
+      "category": "women",
+      "imam": "kazim",
+      "person": "najma",
+      "role": "Mother of al-Riḍā",
+      "group": "",
+      "sources": [
+        "e-rida",
+        "inloes"
+      ]
+    },
+    {
+      "category": "women",
+      "imam": "kazim",
+      "person": "masuma",
+      "role": "Daughter; shrine in Qom",
+      "group": "",
+      "sources": [
+        "irshad",
+        "roster"
+      ]
+    },
+    {
+      "category": "women",
+      "imam": "rida",
+      "person": "najma",
+      "role": "Mother",
+      "group": "",
+      "sources": [
+        "e-rida",
+        "inloes"
+      ]
+    },
+    {
+      "category": "women",
+      "imam": "rida",
+      "person": "masuma",
+      "role": "Sister",
+      "group": "",
+      "sources": [
+        "irshad",
+        "roster"
+      ]
+    },
+    {
+      "category": "women",
+      "imam": "rida",
+      "person": "sabika",
+      "role": "Mother of al-Jawād",
+      "group": "",
+      "sources": [
+        "e-jawad",
+        "inloes"
+      ]
+    },
+    {
+      "category": "women",
+      "imam": "jawad",
+      "person": "sabika",
+      "role": "Mother",
+      "group": "",
+      "sources": [
+        "e-jawad",
+        "inloes"
+      ]
+    },
+    {
+      "category": "women",
+      "imam": "jawad",
+      "person": "umm-fadl",
+      "role": "Spouse",
+      "group": "",
+      "sources": [
+        "e-jawad"
+      ]
+    },
+    {
+      "category": "women",
+      "imam": "jawad",
+      "person": "sumana",
+      "role": "Mother of al-Hādī",
+      "group": "",
+      "sources": [
+        "inloes",
+        "e-hadi"
+      ]
+    },
+    {
+      "category": "women",
+      "imam": "jawad",
+      "person": "hakima-jawad",
+      "role": "Daughter; later household tradition",
+      "group": "",
+      "sources": [
+        "hakima-tradition",
+        "hussain"
+      ]
+    },
+    {
+      "category": "women",
+      "imam": "hadi",
+      "person": "sumana",
+      "role": "Mother",
+      "group": "",
+      "sources": [
+        "inloes",
+        "e-hadi"
+      ]
+    },
+    {
+      "category": "women",
+      "imam": "hadi",
+      "person": "hudayth",
+      "role": "Mother of al-ʿAskarī",
+      "group": "",
+      "sources": [
+        "e-askari",
+        "inloes"
+      ]
+    },
+    {
+      "category": "women",
+      "imam": "hadi",
+      "person": "hakima-jawad",
+      "role": "Sister",
+      "group": "",
+      "sources": [
+        "hakima-tradition",
+        "hussain"
+      ]
+    },
+    {
+      "category": "women",
+      "imam": "askari",
+      "person": "hudayth",
+      "role": "Mother",
+      "group": "",
+      "sources": [
+        "e-askari",
+        "inloes"
+      ]
+    },
+    {
+      "category": "women",
+      "imam": "askari",
+      "person": "narjis",
+      "role": "Reported mother of al-Mahdī",
+      "group": "",
+      "sources": [
+        "inloes",
+        "hussain"
+      ]
+    },
+    {
+      "category": "women",
+      "imam": "askari",
+      "person": "hakima-jawad",
+      "role": "Aunt; traditional witness",
+      "group": "",
+      "sources": [
+        "hakima-tradition",
+        "hussain"
+      ]
+    },
+    {
+      "category": "women",
+      "imam": "mahdi",
+      "person": "narjis",
+      "role": "Mother in Twelver tradition",
+      "group": "",
+      "sources": [
+        "inloes",
+        "hussain"
+      ]
+    },
+    {
+      "category": "women",
+      "imam": "mahdi",
+      "person": "hakima-jawad",
+      "role": "Traditional witness to birth",
+      "group": "",
+      "sources": [
+        "hakima-tradition",
+        "hussain"
+      ]
+    },
+    {
+      "category": "women",
+      "imam": "mahdi",
+      "person": "hudayth",
+      "role": "Paternal grandmother",
+      "group": "",
+      "sources": [
+        "e-askari",
+        "inloes"
+      ]
+    },
+    {
+      "category": "karbala",
+      "imam": "husayn",
+      "person": "husayn",
+      "role": "Imam",
+      "group": "Imam & household",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-roster"
+      ]
+    },
+    {
+      "category": "karbala",
+      "imam": "husayn",
+      "person": "abbas",
+      "role": "Named in Karbala accounts",
+      "group": "Imam & household",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-roster"
+      ]
+    },
+    {
+      "category": "karbala",
+      "imam": "husayn",
+      "person": "ali-karbala",
+      "role": "Named in Karbala accounts",
+      "group": "Imam & household",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-roster"
+      ]
+    },
+    {
+      "category": "karbala",
+      "imam": "husayn",
+      "person": "abdallah-infant",
+      "role": "Named in Karbala accounts",
+      "group": "Imam & household",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-roster"
+      ]
+    },
+    {
+      "category": "karbala",
+      "imam": "husayn",
+      "person": "ali-jafar",
+      "role": "Named in Karbala accounts",
+      "group": "Imam & household",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-roster"
+      ]
+    },
+    {
+      "category": "karbala",
+      "imam": "husayn",
+      "person": "ali-uthman",
+      "role": "Named in Karbala accounts",
+      "group": "Imam & household",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-roster"
+      ]
+    },
+    {
+      "category": "karbala",
+      "imam": "husayn",
+      "person": "ali-abdallah",
+      "role": "Named in Karbala accounts",
+      "group": "Imam & household",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-roster"
+      ]
+    },
+    {
+      "category": "karbala",
+      "imam": "husayn",
+      "person": "hasan-qasim",
+      "role": "Named in Karbala accounts",
+      "group": "Imam & household",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-roster"
+      ]
+    },
+    {
+      "category": "karbala",
+      "imam": "husayn",
+      "person": "hasan-abdallah",
+      "role": "Named in Karbala accounts",
+      "group": "Imam & household",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-roster"
+      ]
+    },
+    {
+      "category": "karbala",
+      "imam": "husayn",
+      "person": "hasan-hasan",
+      "role": "Wounded survivor in traditional accounts",
+      "group": "Women, children & survivors",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-roster"
+      ]
+    },
+    {
+      "category": "karbala",
+      "imam": "husayn",
+      "person": "awn-jafar",
+      "role": "Named in Karbala accounts",
+      "group": "Imam & household",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-roster"
+      ]
+    },
+    {
+      "category": "karbala",
+      "imam": "husayn",
+      "person": "muhammad-jafar",
+      "role": "Named in Karbala accounts",
+      "group": "Imam & household",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-roster"
+      ]
+    },
+    {
+      "category": "karbala",
+      "imam": "husayn",
+      "person": "habib",
+      "role": "Named in Karbala accounts",
+      "group": "Companions at Karbala",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-roster"
+      ]
+    },
+    {
+      "category": "karbala",
+      "imam": "husayn",
+      "person": "muslim-awsaja",
+      "role": "Named in Karbala accounts",
+      "group": "Companions at Karbala",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-roster"
+      ]
+    },
+    {
+      "category": "karbala",
+      "imam": "husayn",
+      "person": "zuhayr",
+      "role": "Named in Karbala accounts",
+      "group": "Companions at Karbala",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-roster"
+      ]
+    },
+    {
+      "category": "karbala",
+      "imam": "husayn",
+      "person": "hurr",
+      "role": "Named in Karbala accounts",
+      "group": "Companions at Karbala",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-roster"
+      ]
+    },
+    {
+      "category": "karbala",
+      "imam": "husayn",
+      "person": "burayr",
+      "role": "Named in Karbala accounts",
+      "group": "Companions at Karbala",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-roster"
+      ]
+    },
+    {
+      "category": "karbala",
+      "imam": "husayn",
+      "person": "nafi",
+      "role": "Named in Karbala accounts",
+      "group": "Companions at Karbala",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-roster"
+      ]
+    },
+    {
+      "category": "karbala",
+      "imam": "husayn",
+      "person": "abis",
+      "role": "Named in Karbala accounts",
+      "group": "Companions at Karbala",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-roster"
+      ]
+    },
+    {
+      "category": "karbala",
+      "imam": "husayn",
+      "person": "jawn",
+      "role": "Named in Karbala accounts",
+      "group": "Companions at Karbala",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-roster"
+      ]
+    },
+    {
+      "category": "karbala",
+      "imam": "husayn",
+      "person": "abu-thumama",
+      "role": "Named in Karbala accounts",
+      "group": "Companions at Karbala",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-roster"
+      ]
+    },
+    {
+      "category": "karbala",
+      "imam": "husayn",
+      "person": "saad-hanafi",
+      "role": "Named in Karbala accounts",
+      "group": "Companions at Karbala",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-roster"
+      ]
+    },
+    {
+      "category": "karbala",
+      "imam": "husayn",
+      "person": "hajjaj-masruq",
+      "role": "Named in Karbala accounts",
+      "group": "Companions at Karbala",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-roster"
+      ]
+    },
+    {
+      "category": "karbala",
+      "imam": "husayn",
+      "person": "abdallah-umayr",
+      "role": "Named in Karbala accounts",
+      "group": "Companions at Karbala",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-roster"
+      ]
+    },
+    {
+      "category": "karbala",
+      "imam": "husayn",
+      "person": "zaynab",
+      "role": "Survivor / household tradition",
+      "group": "Women, children & survivors",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-roster"
+      ]
+    },
+    {
+      "category": "karbala",
+      "imam": "husayn",
+      "person": "rabab",
+      "role": "Survivor / household tradition",
+      "group": "Women, children & survivors",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-roster"
+      ]
+    },
+    {
+      "category": "karbala",
+      "imam": "husayn",
+      "person": "sukayna",
+      "role": "Survivor / household tradition",
+      "group": "Women, children & survivors",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-roster"
+      ]
+    },
+    {
+      "category": "karbala",
+      "imam": "husayn",
+      "person": "husayn-fatima",
+      "role": "Survivor / household tradition",
+      "group": "Women, children & survivors",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-roster"
+      ]
+    },
+    {
+      "category": "karbala",
+      "imam": "husayn",
+      "person": "sajjad",
+      "role": "Survivor / household tradition",
+      "group": "Women, children & survivors",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-roster"
+      ]
+    },
+    {
+      "category": "karbala",
+      "imam": "husayn",
+      "person": "baqir",
+      "role": "Survivor / household tradition",
+      "group": "Women, children & survivors",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-roster"
+      ]
+    },
+    {
+      "category": "karbala",
+      "imam": "husayn",
+      "person": "umm-wahb",
+      "role": "Remembered in Karbala accounts",
+      "group": "Women, children & survivors",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-roster"
+      ]
+    },
+    {
+      "category": "karbala",
+      "imam": "husayn",
+      "person": "muslim-aqil",
+      "role": "Kufan support network",
+      "group": "Support network before Karbala",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-roster"
+      ]
+    },
+    {
+      "category": "karbala",
+      "imam": "husayn",
+      "person": "hani",
+      "role": "Kufan support network",
+      "group": "Support network before Karbala",
+      "sources": [
+        "karbala-chronicles",
+        "karbala-roster"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "ali",
+      "person": "kumayl",
+      "role": "Supporter / associate",
+      "group": "",
+      "sources": [
+        "ali-inner"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "ali",
+      "person": "maytham",
+      "role": "Supporter / associate",
+      "group": "",
+      "sources": [
+        "maytham-study"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "ali",
+      "person": "rashid",
+      "role": "Supporter / associate",
+      "group": "",
+      "sources": [
+        "ali-inner"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "ali",
+      "person": "jaber-ansari",
+      "role": "Supporter / associate",
+      "group": "",
+      "sources": [
+        "ali-inner"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "baqir",
+      "person": "abu-basir",
+      "role": "Companion / transmitter",
+      "group": "",
+      "sources": [
+        "jafari-baqir"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "sadiq",
+      "person": "abu-basir",
+      "role": "Companion / transmitter",
+      "group": "",
+      "sources": [
+        "jafari-baqir"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "baqir",
+      "person": "kumayt",
+      "role": "Poet / supporter",
+      "group": "",
+      "sources": [
+        "jafari-baqir"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "sadiq",
+      "person": "mufaddal",
+      "role": "Companion / transmitter",
+      "group": "",
+      "sources": [
+        "tusi-emissaries"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "kazim",
+      "person": "mufaddal",
+      "role": "Companion / transmitter",
+      "group": "",
+      "sources": [
+        "tusi-emissaries"
+      ]
+    },
+    {
+      "category": "companions",
+      "imam": "baqir",
+      "person": "abu-hamza",
+      "role": "Companion / transmitter",
+      "group": "",
+      "sources": [
+        "jafari-baqir"
+      ]
+    },
+    {
+      "category": "karbala",
+      "imam": "husayn",
+      "person": "maytham",
+      "role": "Earlier Alid supporter; died before Karbala",
+      "group": "Support network before Karbala",
+      "sources": [
+        "maytham-study"
+      ]
+    },
+    {
+      "category": "women",
+      "imam": "ali",
+      "person": "umm-salama-prophet",
+      "role": "Prophet’s wife; hadith transmitter",
+      "group": "",
+      "sources": [
+        "umm-salama-study"
+      ]
+    },
+    {
+      "category": "women",
+      "imam": "hasan",
+      "person": "umm-salama-prophet",
+      "role": "Prophet’s wife; hadith transmitter",
+      "group": "",
+      "sources": [
+        "umm-salama-study"
+      ]
+    },
+    {
+      "category": "women",
+      "imam": "husayn",
+      "person": "umm-salama-prophet",
+      "role": "Prophet’s wife; hadith transmitter",
+      "group": "",
+      "sources": [
+        "umm-salama-study"
+      ]
     }
   ]
 };
