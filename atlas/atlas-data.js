@@ -3591,12 +3591,12 @@ window.SHIA_ATLAS_DATA = {
       "id": "mufid",
       "name": "Shaykh al-Mufīd",
       "arabic": "",
-      "aliases": "",
+      "aliases": "Muhammad ibn Muhammad ibn Numan; Mofid",
       "role": "Historical figure",
       "datesCE": "948/949–1022",
       "datesAH": "c. 336/338–413 AH",
       "imamate": "",
-      "places": "",
+      "places": "Baghdad / Kāẓimayn",
       "burial": "",
       "politics": "",
       "legacy": "Imāmī theology and biography",
@@ -3604,11 +3604,17 @@ window.SHIA_ATLAS_DATA = {
       "status": "Well attested",
       "sources": [
         "mufid-study",
-        "irshad"
+        "irshad",
+        "s-hadith",
+        "s-freewill"
       ],
       "relatedBeats": [
         "buyid_baghdad_rationalists"
-      ]
+      ],
+      "scholarEra": "Formative & classical",
+      "scholarFields": "Theology; Jurisprudence; Hadith",
+      "scholarWorks": "Al-Irshād; Awāʾil al-maqālāt; Al-Muqniʿa",
+      "scholarYear": 1022
     },
     {
       "id": "salman",
@@ -3850,7 +3856,11 @@ window.SHIA_ATLAS_DATA = {
       ],
       "datesCE": "",
       "status": "Traditional report",
-      "relatedBeats": []
+      "relatedBeats": [],
+      "scholarEra": "Imams’ circles",
+      "scholarYear": 767,
+      "scholarFields": "Hadith; Jurisprudence",
+      "scholarWorks": "Early legal and hadith transmission"
     },
     {
       "id": "burayd",
@@ -3863,7 +3873,11 @@ window.SHIA_ATLAS_DATA = {
       ],
       "datesCE": "",
       "status": "Traditional report",
-      "relatedBeats": []
+      "relatedBeats": [],
+      "scholarEra": "Imams’ circles",
+      "scholarYear": 765,
+      "scholarFields": "Hadith; Jurisprudence",
+      "scholarWorks": "Early legal and hadith transmission"
     },
     {
       "id": "ahwal",
@@ -3876,7 +3890,11 @@ window.SHIA_ATLAS_DATA = {
       ],
       "datesCE": "",
       "status": "Traditional report",
-      "relatedBeats": []
+      "relatedBeats": [],
+      "scholarEra": "Imams’ circles",
+      "scholarYear": 775,
+      "scholarFields": "Theology",
+      "scholarWorks": "Early arguments on the Imamate"
     },
     {
       "id": "aban",
@@ -3946,7 +3964,11 @@ window.SHIA_ATLAS_DATA = {
       ],
       "datesCE": "",
       "status": "Traditional report",
-      "relatedBeats": []
+      "relatedBeats": [],
+      "scholarEra": "Imams’ circles",
+      "scholarYear": 832,
+      "scholarFields": "Hadith; Jurisprudence",
+      "scholarWorks": "Transmission and collection of Imami hadith"
     },
     {
       "id": "yunus",
@@ -3976,7 +3998,11 @@ window.SHIA_ATLAS_DATA = {
       ],
       "datesCE": "",
       "status": "Traditional report",
-      "relatedBeats": []
+      "relatedBeats": [],
+      "scholarEra": "Imams’ circles",
+      "scholarYear": 825,
+      "scholarFields": "Hadith; Jurisprudence",
+      "scholarWorks": "Transmission and legal scholarship"
     },
     {
       "id": "bazanti",
@@ -3990,7 +4016,11 @@ window.SHIA_ATLAS_DATA = {
       ],
       "datesCE": "",
       "status": "Traditional report",
-      "relatedBeats": []
+      "relatedBeats": [],
+      "scholarEra": "Imams’ circles",
+      "scholarYear": 835,
+      "scholarFields": "Hadith; Jurisprudence",
+      "scholarWorks": "Transmission of reports from al-Riḍā and al-Jawād"
     },
     {
       "id": "zakariyya",
@@ -4058,7 +4088,11 @@ window.SHIA_ATLAS_DATA = {
       ],
       "datesCE": "",
       "status": "Traditional report",
-      "relatedBeats": []
+      "relatedBeats": [],
+      "scholarEra": "Imams’ circles",
+      "scholarYear": 850,
+      "scholarFields": "Hadith",
+      "scholarWorks": "Imami religious transmission"
     },
     {
       "id": "ibn-sikkit",
@@ -4362,7 +4396,11 @@ window.SHIA_ATLAS_DATA = {
       ],
       "datesCE": "",
       "status": "Traditional report",
-      "relatedBeats": []
+      "relatedBeats": [],
+      "scholarEra": "Imams’ circles",
+      "scholarYear": 765,
+      "scholarFields": "Hadith",
+      "scholarWorks": "Transmission of reports associated with al-Ṣādiq"
     },
     {
       "id": "hakima-jawad",
@@ -4520,28 +4558,6 @@ window.SHIA_ATLAS_DATA = {
       "scholarFields": "Hadith; Jurisprudence; Theology",
       "scholarWorks": "Man lā yaḥḍuruhu al-faqīh; Kamāl al-dīn",
       "scholarYear": 991
-    },
-    {
-      "id": "sch-mufid",
-      "name": "Shaykh al-Mufīd",
-      "aliases": "Muhammad ibn Muhammad ibn Numan; Mofid",
-      "role": "Scholar",
-      "datesCE": "948–1022",
-      "datesAH": "",
-      "places": "Baghdad / Kāẓimayn",
-      "legacy": "Baghdad scholar who systematized Imami theology and law using reasoned argument alongside transmitted traditions.",
-      "bio": "Baghdad scholar who systematized Imami theology and law using reasoned argument alongside transmitted traditions.",
-      "status": "Well attested",
-      "sources": [
-        "mufid-study",
-        "s-hadith",
-        "s-freewill"
-      ],
-      "relatedBeats": [],
-      "scholarEra": "Formative & classical",
-      "scholarFields": "Theology; Jurisprudence; Hadith",
-      "scholarWorks": "Al-Irshād; Awāʾil al-maqālāt; Al-Muqniʿa",
-      "scholarYear": 1022
     },
     {
       "id": "sch-radi",
@@ -12074,7 +12090,7 @@ window.SHIA_ATLAS_DATA = {
       ]
     },
     {
-      "person": "sch-mufid",
+      "person": "mufid",
       "place": "baghdad",
       "kind": "Life / activity",
       "note": "Biographical association (study, teaching, residence or scholarly activity)",
