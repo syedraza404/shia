@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reference Atlas · From Occultation to Authority</title>
+<meta name="description" content="An interactive reference atlas of the Twelve Imams and their families, with genealogical sources, biographies and contested succession histories.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,600;6..72,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="atlas.css">
+<script defer src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+<script defer src="../data/fallback-data.js"></script><script defer src="atlas-data.js"></script><script defer src="atlas.js"></script>
+</head><body>
+<header class="top"><div class="head-inner"><a class="brand" href="../">From Occultation to Authority</a><nav class="main-nav" aria-label="Main website"><a href="../">Historical Narrative</a><a href="./" class="current" aria-current="page">Reference Atlas</a></nav></div></header>
+<main class="container">
+<section class="hero"><div><div class="kicker">REFERENCE ATLAS</div><h1>Household, lineage &amp; authority</h1><p>Explore the families of the Twelve Imams, their historical contexts and the competing traditions of succession.</p></div><div class="metrics" id="metrics"></div></section>
+<section class="atlas-control"><nav id="tabs" class="tabs" aria-label="Atlas views"><button data-view="tree">Family tree</button><button data-view="imams">Twelve Imams</button><button data-view="people">People</button><button data-view="table">Overview</button><button data-view="mujaddids">Mujaddids</button><button data-view="glossary">Glossary</button><button data-view="sources">Sources</button></nav>
+<div class="search-wrap"><label class="sr-only" for="search">Search atlas people</label><input id="search" type="search" placeholder="Find a person by name or title…" autocomplete="off"><div id="suggestions" class="suggestions" hidden></div></div></section>
+<section id="content" tabindex="-1" aria-live="off"><p class="loading">Loading reference atlas…</p></section>
+<footer><span>Reference Atlas · Historical and traditional sources are distinguished throughout.</span><a href="../">Return to the historical narrative →</a></footer>
+</main><noscript>This reference atlas uses JavaScript to display the interactive genealogy and profiles.</noscript></body></html>
