@@ -3,6 +3,7 @@
    ============================================================================ */
 
 (function () {
+  if (document.documentElement.classList.contains("network-mode")) return;
   const LENS_META = {
     chronology: { label: "Chronology", stage: "timeline" },
     epistemology: { label: "Epistemology", stage: "epistemic" },
