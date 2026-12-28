@@ -21,6 +21,11 @@
   <!-- Mobile-only upper visualization panel; desktop layout remains unchanged. -->
   <style>
     .mobile-stage-toggle { display: none; }
+    .atlas-entry { text-decoration: none; border: 1px solid var(--teal); white-space: nowrap; }
+    .atlas-entry:hover { background: var(--teal); color: #fff; }
+    .atlas-beat-links { margin-top: 12px; padding-top: 8px; border-top: 1px solid var(--border); display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: .72rem; color: var(--text-muted); }
+    .atlas-beat-links a { padding: 3px 8px; border: 1px solid var(--border-strong); border-radius: 999px; color: var(--teal); font-weight: 600; text-decoration: none; }
+    .atlas-beat-links a:hover { border-color: var(--teal); background: var(--teal-soft); }
 
     @media (max-width: 980px) {
       .header-top, .header-scrubber, .scrolly-shell { min-width: 0; }
@@ -136,6 +141,7 @@
         <div class="brand-sub">
           <span>A Multi-Lens Visual History of Twelver Shi‘i Thought</span>
           <span class="data-badge" id="dataStatusBadge" title="Active dataset source">Loading dataset…</span>
+          <a class="data-badge atlas-entry" href="./atlas/">Reference Atlas ↗</a>
         </div>
       </div>
 
@@ -176,6 +182,7 @@
         <p class="lead-copy">
           Twelver Shi‘i history can be read chronologically, epistemologically, sociologically, or geographically—and each lens highlights a different engine of transformation. Scroll through the cards below, or use the <strong>Lens Switcher</strong> above and the <strong>Pivot Ribbon</strong> inside any card to re-sort the story around that exact moment without losing your place.
         </p>
+        <p><a class="util-btn atlas-entry" href="./atlas/">Explore the Imams &amp; family tree ↗</a></p>
         <div class="intro-controls-hint">
           <span><strong>Scroll</strong> to advance visuals</span>
           <span>•</span>
@@ -328,6 +335,36 @@
       if ("ResizeObserver" in window) new ResizeObserver(updateHeaderHeight).observe(header);
       window.addEventListener("resize", updateHeaderHeight);
       updateHeaderHeight();
+    })();
+  </script>
+
+
+  <script>
+    // Reference links are added to selected narrative beats after each lens render.
+    (() => {
+      const links = {"farewell_legitimists_632":[{"id":"ali","name":"ʿAlī ibn Abī Ṭālib"},{"id":"hasan","name":"Ḥasan ibn ʿAlī"},{"id":"husayn","name":"Ḥusayn ibn ʿAlī"},{"id":"sajjad","name":"ʿAlī Zayn al-ʿĀbidīn"},{"id":"muhammad","name":"Prophet Muḥammad"},{"id":"fatima","name":"Fāṭima al-Zahrāʾ"},{"id":"zaynab","name":"Zaynab al-Kubrā"},{"id":"ibn-hanafiya","name":"Muḥammad ibn al-Ḥanafiyya"},{"id":"abbas","name":"ʿAbbās ibn ʿAlī"}],"sadiq_quietist_turn_765":[{"id":"sajjad","name":"ʿAlī Zayn al-ʿĀbidīn"},{"id":"baqir","name":"Muḥammad al-Bāqir"},{"id":"sadiq","name":"Jaʿfar al-Ṣādiq"},{"id":"zayd","name":"Zayd ibn ʿAlī"},{"id":"hisham","name":"Hishām ibn al-Ḥakam"}],"esoteric_imamology_four_ilm":[{"id":"baqir","name":"Muḥammad al-Bāqir"},{"id":"sadiq","name":"Jaʿfar al-Ṣādiq"},{"id":"hisham","name":"Hishām ibn al-Ḥakam"}],"multiple_communities_waqifa_799":[{"id":"sadiq","name":"Jaʿfar al-Ṣādiq"},{"id":"kazim","name":"Mūsā al-Kāẓim"},{"id":"rida","name":"ʿAlī al-Riḍā"},{"id":"jawad","name":"Muḥammad al-Jawād"},{"id":"hadi","name":"ʿAlī al-Hādī"},{"id":"askari","name":"Ḥasan al-ʿAskarī"},{"id":"ibn-hanafiya","name":"Muḥammad ibn al-Ḥanafiyya"},{"id":"zayd","name":"Zayd ibn ʿAlī"},{"id":"ismail","name":"Ismāʿīl ibn Jaʿfar"},{"id":"aftah","name":"ʿAbd Allāh al-Afṭaḥ"},{"id":"muhammad-ismail","name":"Muḥammad ibn Ismāʿīl"},{"id":"uthman-said","name":"ʿUthmān ibn Saʿīd al-ʿAmrī"},{"id":"muhammad-uthman","name":"Muḥammad ibn ʿUthmān al-ʿAmrī"},{"id":"husayn-ruh","name":"Ḥusayn ibn Rūḥ al-Nawbakhtī"},{"id":"samari","name":"ʿAlī ibn Muḥammad al-Samarrī"}],"occultation_hayra_874":[{"id":"hadi","name":"ʿAlī al-Hādī"},{"id":"askari","name":"Ḥasan al-ʿAskarī"},{"id":"mahdi","name":"Muḥammad al-Mahdī"},{"id":"uthman-said","name":"ʿUthmān ibn Saʿīd al-ʿAmrī"},{"id":"muhammad-uthman","name":"Muḥammad ibn ʿUthmān al-ʿAmrī"},{"id":"husayn-ruh","name":"Ḥusayn ibn Rūḥ al-Nawbakhtī"},{"id":"samari","name":"ʿAlī ibn Muḥammad al-Samarrī"}],"qum_traditionalists_silencing":[{"id":"masuma","name":"Fāṭima al-Maʿṣūma"}],"buyid_baghdad_rationalists":[{"id":"mufid","name":"Shaykh al-Mufīd"}]};
+      const stream = document.getElementById("narrativeStream");
+      function addAtlasLinks() {
+        for (const card of stream.querySelectorAll(".beat-card")) {
+          const people = links[card.dataset.beatId];
+          if (!people || card.querySelector(".atlas-beat-links")) continue;
+          const row = document.createElement("div");
+          row.className = "atlas-beat-links";
+          const label = document.createElement("strong");
+          label.textContent = "Reference Atlas:";
+          row.append(label);
+          for (const person of people) {
+            const a = document.createElement("a");
+            a.href = "./atlas/#view=profile&person=" + encodeURIComponent(person.id);
+            a.textContent = person.name + " ↗";
+            row.append(a);
+          }
+          card.append(row);
+        }
+      }
+      const observer = new MutationObserver(addAtlasLinks);
+      observer.observe(stream, {childList: true});
+      addAtlasLinks();
     })();
   </script>
 
