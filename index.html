@@ -167,6 +167,26 @@
     }
   </style>
 
+<style id="portfolio-menu-styles">
+  /* Compact, shared cross-site navigation; kept separate from application tabs. */
+  .portfolio-title-row{display:flex;align-items:center;justify-content:space-between;gap:10px;min-width:0}
+  .portfolio-title-row>.brand,.portfolio-title-row>.brand-title{min-width:0;overflow-wrap:break-word}
+  .portfolio-menu{position:relative;flex:0 0 auto;font:500 12px/1.4 system-ui,sans-serif;color:var(--portfolio-text);text-align:left}
+  .portfolio-menu>summary{display:flex;align-items:center;justify-content:center;gap:4px;list-style:none;white-space:nowrap;cursor:pointer;min-height:36px;padding:7px 10px;border:1px solid var(--portfolio-border);border-radius:7px;background:var(--portfolio-trigger);color:inherit}
+  .portfolio-menu>summary::-webkit-details-marker{display:none}
+  .portfolio-menu[open]>summary span{transform:rotate(180deg)}
+  .portfolio-menu-panel{display:grid;gap:4px;position:absolute;top:calc(100% + 6px);right:0;width:min(275px,calc(100vw - 28px));max-height:65dvh;overflow:auto;padding:8px;background:var(--portfolio-panel);border:1px solid var(--portfolio-border);border-radius:10px;box-shadow:0 10px 28px #0003;z-index:1000}
+  .portfolio-menu-panel a{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:42px;padding:9px 11px;font:600 13px/1.4 system-ui,sans-serif;color:inherit;text-decoration:none;border-radius:6px}
+  .portfolio-menu-panel a:hover,.portfolio-menu-panel a:focus-visible{background:var(--portfolio-hover)}
+  .portfolio-menu summary:focus-visible,.portfolio-menu-panel a:focus-visible{outline:2px solid var(--portfolio-focus);outline-offset:2px}
+
+  #narrativeApp .portfolio-menu{--portfolio-text:var(--text-main);--portfolio-panel:var(--bg-card);--portfolio-trigger:var(--bg-card);--portfolio-border:var(--border-strong);--portfolio-hover:var(--teal-soft);--portfolio-focus:var(--teal)}
+  #networkApp .portfolio-menu{--portfolio-text:var(--ink);--portfolio-panel:var(--card);--portfolio-trigger:var(--card);--portfolio-border:var(--strong);--portfolio-hover:var(--teal-soft);--portfolio-focus:var(--teal)}
+  #siteHeader:has(.portfolio-menu[open]){z-index:110}
+  #networkApp .top:has(.portfolio-menu[open]){z-index:40}
+  #networkApp .head-inner>.portfolio-title-row{flex:1 1 auto}
+  @media(max-width:850px){#networkApp .head-inner>.portfolio-title-row{flex:1 1 100%;width:100%}}
+</style>
 </head>
 <body>
 <div id="narrativeApp">
@@ -174,7 +194,7 @@
   <header class="site-header" id="siteHeader">
     <div class="header-top">
       <div class="brand-block">
-        <a href="#top" class="brand-title" id="brandHomeLink">From Occultation to Authority</a>
+        <div class="portfolio-title-row"><a href="#top" class="brand-title" id="brandHomeLink">From Occultation to Authority</a><details class="portfolio-menu"><summary>Menu <span aria-hidden="true">▾</span></summary><div class="portfolio-menu-panel" role="navigation" aria-label="Related websites"><a href="https://atlas.syedraza.com/" target="_blank" rel="noopener noreferrer">Networks of Knowledge <span aria-hidden="true">↗</span></a><a href="https://islam.syedraza.com/" target="_blank" rel="noopener noreferrer">The Constellations of Islam <span aria-hidden="true">↗</span></a><a href="https://syedraza.com/" target="_blank" rel="noopener noreferrer">Syed Raza <span aria-hidden="true">↗</span></a></div></details></div>
         <div class="brand-sub">
           <span>A Multi-Lens Visual History of Twelver Shi‘i Thought</span>
           <span class="data-badge" id="dataStatusBadge" title="Active dataset source">Loading dataset…</span>
@@ -322,7 +342,7 @@
 </div><!-- narrativeApp -->
 <div id="networkApp">
 
-<header class="top"><div class="head-inner"><a class="brand" href="./">From Occultation to Authority</a><nav class="main-nav" aria-label="Main website"><a href="./?section=narrative">Historical Narrative</a><a href="./?section=network" class="current" aria-current="page">Imam’s Network</a></nav></div></header>
+<header class="top"><div class="head-inner"><div class="portfolio-title-row"><a class="brand" href="./">From Occultation to Authority</a><details class="portfolio-menu"><summary>Menu <span aria-hidden="true">▾</span></summary><div class="portfolio-menu-panel" role="navigation" aria-label="Related websites"><a href="https://atlas.syedraza.com/" target="_blank" rel="noopener noreferrer">Networks of Knowledge <span aria-hidden="true">↗</span></a><a href="https://islam.syedraza.com/" target="_blank" rel="noopener noreferrer">The Constellations of Islam <span aria-hidden="true">↗</span></a><a href="https://syedraza.com/" target="_blank" rel="noopener noreferrer">Syed Raza <span aria-hidden="true">↗</span></a></div></details></div><nav class="main-nav" aria-label="Main website"><a href="./?section=narrative">Historical Narrative</a><a href="./?section=network" class="current" aria-current="page">Imam’s Network</a></nav></div></header>
 <main class="container">
 <section class="hero"><div><div class="kicker">IMAM’S NETWORK</div><h1>Household, lineage &amp; authority</h1><p>Explore the families, companions, women and scholarly networks of the Twelve Imams, including Karbala and the traditions of succession.</p></div><div class="metrics" id="metrics"></div></section>
 <section class="atlas-control"><nav id="tabs" class="tabs" aria-label="Atlas views"><button data-view="tree">Family tree</button><button data-view="imams">Twelve Imams</button><button data-view="people">People</button><button data-view="companions">Companions</button><button data-view="women">Women</button><button data-view="karbala">Karbala</button><button data-view="table">Overview</button><button data-view="scholars">Scholars</button><button data-view="mujaddids">Mujaddids</button><button data-view="map">Map</button><button data-view="glossary">Glossary</button><button data-view="sources">Sources</button></nav>
@@ -434,5 +454,23 @@
       document.head.append(dataScript);
     }
   </script>
+<script id="portfolio-menu-behavior">
+  (()=> {
+    const menus = [...document.querySelectorAll('.portfolio-menu')];
+    document.addEventListener('click', event => {
+      menus.forEach(menu => {
+        if (menu.open && (!menu.contains(event.target) || event.target.closest('.portfolio-menu-panel a'))) menu.open=false;
+      });
+    });
+    document.addEventListener('keydown', event => {
+      if(event.key !== 'Escape') return;
+      const open = menus.find(menu => menu.open);
+      if(open){open.open=false;open.querySelector('summary').focus();}
+    });
+    menus.forEach(menu => menu.addEventListener('toggle', () => {
+      if(menu.open) menus.filter(other => other!==menu).forEach(other=>other.open=false);
+    }));
+  })();
+</script>
 </body>
 </html>
