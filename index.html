@@ -12,7 +12,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet" />
 
   <link id="narrativeStyles" rel="stylesheet" href="css/styles.css" />
-  <link id="networkStyles" rel="stylesheet" href="atlas/atlas.css?v=geo3" media="not all" />
+  <link id="networkStyles" rel="stylesheet" href="atlas/atlas.css?v=scholars1" media="not all" />
   <script>
     // Both sections live at the root URL; the query selects the application.
     if (new URLSearchParams(location.search).get("section") === "network") {
@@ -325,7 +325,7 @@
 <header class="top"><div class="head-inner"><a class="brand" href="./">From Occultation to Authority</a><nav class="main-nav" aria-label="Main website"><a href="./?section=narrative">Historical Narrative</a><a href="./?section=network" class="current" aria-current="page">Imam’s Network</a></nav></div></header>
 <main class="container">
 <section class="hero"><div><div class="kicker">IMAM’S NETWORK</div><h1>Household, lineage &amp; authority</h1><p>Explore the families, companions, women and networks of the Twelve Imams, including Karbala and the traditions of succession.</p></div><div class="metrics" id="metrics"></div></section>
-<section class="atlas-control"><nav id="tabs" class="tabs" aria-label="Atlas views"><button data-view="tree">Family tree</button><button data-view="imams">Twelve Imams</button><button data-view="people">People</button><button data-view="companions">Companions</button><button data-view="women">Women</button><button data-view="karbala">Karbala</button><button data-view="table">Overview</button><button data-view="mujaddids">Mujaddids</button><button data-view="map">Map</button><button data-view="glossary">Glossary</button><button data-view="sources">Sources</button></nav>
+<section class="atlas-control"><nav id="tabs" class="tabs" aria-label="Atlas views"><button data-view="tree">Family tree</button><button data-view="imams">Twelve Imams</button><button data-view="people">People</button><button data-view="companions">Companions</button><button data-view="women">Women</button><button data-view="karbala">Karbala</button><button data-view="table">Overview</button><button data-view="scholars">Scholars</button><button data-view="mujaddids">Mujaddids</button><button data-view="map">Map</button><button data-view="glossary">Glossary</button><button data-view="sources">Sources</button></nav>
 <div class="search-wrap"><label class="sr-only" for="search">Search atlas people</label><input id="search" type="search" placeholder="Find a person by name or title…" autocomplete="off"><div id="suggestions" class="suggestions" hidden></div></div></section>
 <section id="content" tabindex="-1" aria-live="off"><p class="loading">Loading reference atlas…</p></section>
 <footer><span>Imam’s Network · Historical and traditional sources are distinguished throughout.</span><a href="./">Return to the historical narrative →</a></footer>
@@ -422,10 +422,10 @@
     // Load network code only for the network route, after the shared fallback data.
     if (document.documentElement.classList.contains("network-mode")) {
       const dataScript = document.createElement("script");
-      dataScript.src = "atlas/atlas-data.js?v=geo3";
+      dataScript.src = "atlas/atlas-data.js?v=scholars1";
       dataScript.onload = () => {
         const appScript = document.createElement("script");
-        appScript.src = "atlas/atlas.js?v=geo3";
+        appScript.src = "atlas/atlas.js?v=scholars1";
         document.head.append(appScript);
       };
       dataScript.onerror = () => {
