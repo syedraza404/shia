@@ -1,5 +1,5 @@
 window.SHIA_ATLAS_DATA = {
-  "edition": "Geographic network reference edition • December 2026",
+  "edition": "Scholarly & geographic network reference edition • December 2026",
   "people": [
     {
       "id": "ali",
@@ -3581,7 +3581,11 @@ window.SHIA_ATLAS_DATA = {
       "relatedBeats": [
         "esoteric_imamology_four_ilm",
         "sadiq_quietist_turn_765"
-      ]
+      ],
+      "scholarYear": 795,
+      "scholarFields": "Theology",
+      "scholarWorks": "Arguments on the Imamate and kalām",
+      "scholarEra": "Imams’ circles"
     },
     {
       "id": "mufid",
@@ -3828,7 +3832,11 @@ window.SHIA_ATLAS_DATA = {
       ],
       "datesCE": "",
       "status": "Traditional report",
-      "relatedBeats": []
+      "relatedBeats": [],
+      "scholarYear": 767,
+      "scholarFields": "Hadith; Jurisprudence",
+      "scholarWorks": "Early Imami jurisprudential traditions",
+      "scholarEra": "Imams’ circles"
     },
     {
       "id": "muhammad-muslim",
@@ -3881,7 +3889,11 @@ window.SHIA_ATLAS_DATA = {
       ],
       "datesCE": "",
       "status": "Traditional report",
-      "relatedBeats": []
+      "relatedBeats": [],
+      "scholarYear": 765,
+      "scholarFields": "Hadith; Qurʾan & literature",
+      "scholarWorks": "Qurʾanic readings and transmitted reports",
+      "scholarEra": "Imams’ circles"
     },
     {
       "id": "jabir-jufi",
@@ -3947,7 +3959,11 @@ window.SHIA_ATLAS_DATA = {
       ],
       "datesCE": "",
       "status": "Traditional report",
-      "relatedBeats": []
+      "relatedBeats": [],
+      "scholarYear": 823,
+      "scholarFields": "Hadith; Jurisprudence; Theology",
+      "scholarWorks": "Early Imami legal and theological traditions",
+      "scholarEra": "Imams’ circles"
     },
     {
       "id": "safwan",
@@ -4420,7 +4436,11 @@ window.SHIA_ATLAS_DATA = {
       ],
       "role": "Companion / associate",
       "status": "Traditional report",
-      "relatedBeats": []
+      "relatedBeats": [],
+      "scholarYear": 767,
+      "scholarFields": "Hadith; Jurisprudence",
+      "scholarWorks": "Early Imami jurisprudential traditions",
+      "scholarEra": "Imams’ circles"
     },
     {
       "id": "kumayt",
@@ -4458,6 +4478,921 @@ window.SHIA_ATLAS_DATA = {
         "e-fatima"
       ],
       "relatedBeats": []
+    },
+    {
+      "id": "sch-kulayni",
+      "name": "Muḥammad ibn Yaʿqūb al-Kulaynī",
+      "aliases": "Kulayni; Kulaini; Thiqat al-Islam",
+      "role": "Scholar",
+      "datesCE": "d. 941",
+      "datesAH": "",
+      "places": "Rayy; Baghdad / Kāẓimayn",
+      "legacy": "Collected Imami traditions into one of the Four Books, organizing teachings on belief, law and religious life.",
+      "bio": "Collected Imami traditions into one of the Four Books, organizing teachings on belief, law and religious life.",
+      "status": "Well attested",
+      "sources": [
+        "s-kulayni",
+        "s-hadith"
+      ],
+      "relatedBeats": [],
+      "scholarEra": "Formative & classical",
+      "scholarFields": "Hadith; Theology",
+      "scholarWorks": "Al-Kāfī",
+      "scholarYear": 941
+    },
+    {
+      "id": "sch-saduq",
+      "name": "Shaykh al-Ṣadūq (Ibn Bābawayh)",
+      "aliases": "Ibn Babawayh; Shaykh Saduq",
+      "role": "Scholar",
+      "datesCE": "c. 923–991",
+      "datesAH": "",
+      "places": "Qom; Rayy",
+      "legacy": "Leading Qom traditionist whose legal hadith collection became one of the Four Books; also wrote on the occultation.",
+      "bio": "Leading Qom traditionist whose legal hadith collection became one of the Four Books; also wrote on the occultation.",
+      "status": "Well attested",
+      "sources": [
+        "s-saduq",
+        "s-hadith"
+      ],
+      "relatedBeats": [],
+      "scholarEra": "Formative & classical",
+      "scholarFields": "Hadith; Jurisprudence; Theology",
+      "scholarWorks": "Man lā yaḥḍuruhu al-faqīh; Kamāl al-dīn",
+      "scholarYear": 991
+    },
+    {
+      "id": "sch-mufid",
+      "name": "Shaykh al-Mufīd",
+      "aliases": "Muhammad ibn Muhammad ibn Numan; Mofid",
+      "role": "Scholar",
+      "datesCE": "948–1022",
+      "datesAH": "",
+      "places": "Baghdad / Kāẓimayn",
+      "legacy": "Baghdad scholar who systematized Imami theology and law using reasoned argument alongside transmitted traditions.",
+      "bio": "Baghdad scholar who systematized Imami theology and law using reasoned argument alongside transmitted traditions.",
+      "status": "Well attested",
+      "sources": [
+        "mufid-study",
+        "s-hadith",
+        "s-freewill"
+      ],
+      "relatedBeats": [],
+      "scholarEra": "Formative & classical",
+      "scholarFields": "Theology; Jurisprudence; Hadith",
+      "scholarWorks": "Al-Irshād; Awāʾil al-maqālāt; Al-Muqniʿa",
+      "scholarYear": 1022
+    },
+    {
+      "id": "sch-radi",
+      "name": "Al-Sharīf al-Raḍī",
+      "aliases": "Sharif Radi; Sayyid Razi",
+      "role": "Scholar",
+      "datesCE": "970–1015",
+      "datesAH": "",
+      "places": "Baghdad / Kāẓimayn",
+      "legacy": "Literary scholar and compiler of the celebrated collection of sermons, letters and sayings attributed to Imam ʿAlī.",
+      "bio": "Literary scholar and compiler of the celebrated collection of sermons, letters and sayings attributed to Imam ʿAlī.",
+      "status": "Well attested",
+      "sources": [
+        "s-tusi",
+        "s-hadith"
+      ],
+      "relatedBeats": [],
+      "scholarEra": "Formative & classical",
+      "scholarFields": "Hadith; Qurʾan & literature",
+      "scholarWorks": "Nahj al-balāgha",
+      "scholarYear": 1015
+    },
+    {
+      "id": "sch-murtada",
+      "name": "Al-Sharīf al-Murtaḍā",
+      "aliases": "Sayyid Murtada; Alam al-Huda",
+      "role": "Scholar",
+      "datesCE": "965–1044",
+      "datesAH": "",
+      "places": "Baghdad / Kāẓimayn",
+      "legacy": "Prominent Baghdad theologian who elaborated rationalist doctrines and legal theory in the Imami school.",
+      "bio": "Prominent Baghdad theologian who elaborated rationalist doctrines and legal theory in the Imami school.",
+      "status": "Well attested",
+      "sources": [
+        "s-freewill",
+        "s-tusi"
+      ],
+      "relatedBeats": [],
+      "scholarEra": "Formative & classical",
+      "scholarFields": "Theology; Jurisprudence",
+      "scholarWorks": "Al-Dharīʿa ilā uṣūl al-sharīʿa; Al-Shāfī",
+      "scholarYear": 1044
+    },
+    {
+      "id": "sch-najashi",
+      "name": "Aḥmad ibn ʿAlī al-Najāshī",
+      "aliases": "Najashi; Ahmad al-Najashi",
+      "role": "Scholar",
+      "datesCE": "c. 982–1058",
+      "datesAH": "",
+      "places": "Baghdad / Kāẓimayn",
+      "legacy": "Compiled a foundational bibliographical and biographical reference for Imami authors and transmitters.",
+      "bio": "Compiled a foundational bibliographical and biographical reference for Imami authors and transmitters.",
+      "status": "Well attested",
+      "sources": [
+        "s-hadith"
+      ],
+      "relatedBeats": [],
+      "scholarEra": "Formative & classical",
+      "scholarFields": "Hadith",
+      "scholarWorks": "Rijāl al-Najāshī",
+      "scholarYear": 1058
+    },
+    {
+      "id": "sch-tusi",
+      "name": "Shaykh al-Ṭūsī",
+      "aliases": "Muhammad ibn al-Hasan al-Tusi; Shaykh al-Taifa",
+      "role": "Scholar",
+      "datesCE": "995–1067",
+      "datesAH": "",
+      "places": "Baghdad / Kāẓimayn; Najaf",
+      "legacy": "Compiled two of the Four Books and influential works of jurisprudence, Qurʾanic interpretation and occultation; associated with the development of Najaf as a center of learning.",
+      "bio": "Compiled two of the Four Books and influential works of jurisprudence, Qurʾanic interpretation and occultation; associated with the development of Najaf as a center of learning.",
+      "status": "Well attested",
+      "sources": [
+        "s-tusi",
+        "s-hadith"
+      ],
+      "relatedBeats": [],
+      "scholarEra": "Formative & classical",
+      "scholarFields": "Hadith; Jurisprudence; Theology; Qurʾan & literature",
+      "scholarWorks": "Tahdhīb al-aḥkām; Al-Istibṣār; Al-Tibyān",
+      "scholarYear": 1067
+    },
+    {
+      "id": "sch-idris",
+      "name": "Ibn Idrīs al-Ḥillī",
+      "aliases": "Ibn Idris Hilli",
+      "role": "Scholar",
+      "datesCE": "c. 1148–1202",
+      "datesAH": "",
+      "places": "Hilla",
+      "legacy": "Critiqued inherited legal positions and defended independent juristic reasoning, important for the development of the Hilla school.",
+      "bio": "Critiqued inherited legal positions and defended independent juristic reasoning, important for the development of the Hilla school.",
+      "status": "Well attested",
+      "sources": [
+        "s-akhbari",
+        "s-ijtihad"
+      ],
+      "relatedBeats": [],
+      "scholarEra": "Formative & classical",
+      "scholarFields": "Jurisprudence",
+      "scholarWorks": "Al-Sarāʾir",
+      "scholarYear": 1202
+    },
+    {
+      "id": "sch-muhaqqiq",
+      "name": "Al-Muḥaqqiq al-Ḥillī",
+      "aliases": "Najm al-Din Jafar; Muhaqqiq Hilli",
+      "role": "Scholar",
+      "datesCE": "1205–1277",
+      "datesAH": "",
+      "places": "Hilla",
+      "legacy": "Organized Imami law into an influential systematic manual that became central to subsequent commentary and teaching.",
+      "bio": "Organized Imami law into an influential systematic manual that became central to subsequent commentary and teaching.",
+      "status": "Well attested",
+      "sources": [
+        "s-muhaqqiq",
+        "s-ijtihad"
+      ],
+      "relatedBeats": [],
+      "scholarEra": "Formative & classical",
+      "scholarFields": "Jurisprudence",
+      "scholarWorks": "Sharāʾiʿ al-Islām",
+      "scholarYear": 1277
+    },
+    {
+      "id": "sch-nasir",
+      "name": "Naṣīr al-Dīn al-Ṭūsī",
+      "aliases": "Nasir al Din Tusi; Khwaja Nasir",
+      "role": "Scholar",
+      "datesCE": "1201–1274",
+      "datesAH": "",
+      "places": "Baghdad / Kāẓimayn",
+      "legacy": "Polymath whose work shaped later Imami scholastic theology and ethics; also made major contributions to mathematics and astronomy. His career included service with Nizari Ismaili rulers.",
+      "bio": "Polymath whose work shaped later Imami scholastic theology and ethics; also made major contributions to mathematics and astronomy. His career included service with Nizari Ismaili rulers.",
+      "status": "Well attested",
+      "sources": [
+        "s-nasir"
+      ],
+      "relatedBeats": [],
+      "scholarEra": "Formative & classical",
+      "scholarFields": "Theology; Philosophy",
+      "scholarWorks": "Tajrīd al-iʿtiqād; Akhlāq-i Nāṣirī",
+      "scholarYear": 1274
+    },
+    {
+      "id": "sch-allama",
+      "name": "ʿAllāma al-Ḥillī",
+      "aliases": "Hasan ibn Yusuf; Allama Hilli",
+      "role": "Scholar",
+      "datesCE": "1250–1325/26",
+      "datesAH": "",
+      "places": "Hilla",
+      "legacy": "Expanded systematic legal reasoning and theological argument; associated with the Ilkhanid court and the mature elaboration of ijtihād.",
+      "bio": "Expanded systematic legal reasoning and theological argument; associated with the Ilkhanid court and the mature elaboration of ijtihād.",
+      "status": "Well attested",
+      "sources": [
+        "s-allama",
+        "s-ijtihad"
+      ],
+      "relatedBeats": [],
+      "scholarEra": "Formative & classical",
+      "scholarFields": "Jurisprudence; Theology",
+      "scholarWorks": "Mukhtalaf al-Shīʿa; Minhāj al-karāma",
+      "scholarYear": 1325
+    },
+    {
+      "id": "sch-shahid1",
+      "name": "Al-Shahīd al-Awwal",
+      "aliases": "Muhammad ibn Makki; First Martyr",
+      "role": "Scholar",
+      "datesCE": "1334–1384",
+      "datesAH": "",
+      "places": "Jabal ʿAmil (region); Hilla; Damascus",
+      "legacy": "A jurist of Jabal ʿAmil whose concise legal manual became a standard text for later seminary study.",
+      "bio": "A jurist of Jabal ʿAmil whose concise legal manual became a standard text for later seminary study.",
+      "status": "Well attested",
+      "sources": [
+        "s-seminaries"
+      ],
+      "relatedBeats": [],
+      "scholarEra": "Medieval & Safavid",
+      "scholarFields": "Jurisprudence",
+      "scholarWorks": "Al-Lumʿa al-Dimashqiyya",
+      "scholarYear": 1384
+    },
+    {
+      "id": "sch-karaki",
+      "name": "Al-Muḥaqqiq al-Karakī",
+      "aliases": "Ali al-Karaki; Muhaqqiq al-Thani",
+      "role": "Scholar",
+      "datesCE": "1464–1533/34",
+      "datesAH": "",
+      "places": "Najaf",
+      "legacy": "Helped articulate the jurist’s authority within the emerging Safavid state, including debates on taxation and Friday prayer.",
+      "bio": "Helped articulate the jurist’s authority within the emerging Safavid state, including debates on taxation and Friday prayer.",
+      "status": "Well attested",
+      "sources": [
+        "s-karaki",
+        "s-political"
+      ],
+      "relatedBeats": [],
+      "scholarEra": "Medieval & Safavid",
+      "scholarFields": "Jurisprudence; Political thought",
+      "scholarWorks": "Jāmiʿ al-maqāṣid",
+      "scholarYear": 1533
+    },
+    {
+      "id": "sch-shahid2",
+      "name": "Al-Shahīd al-Thānī",
+      "aliases": "Zayn al-Din al-Amili; Second Martyr",
+      "role": "Scholar",
+      "datesCE": "1506–1558",
+      "datesAH": "",
+      "places": "Jabal ʿAmil (region)",
+      "legacy": "Wrote the influential commentary on the First Martyr’s Lumʿa and helped consolidate teaching across the transregional seminary tradition.",
+      "bio": "Wrote the influential commentary on the First Martyr’s Lumʿa and helped consolidate teaching across the transregional seminary tradition.",
+      "status": "Well attested",
+      "sources": [
+        "s-seminaries"
+      ],
+      "relatedBeats": [],
+      "scholarEra": "Medieval & Safavid",
+      "scholarFields": "Jurisprudence; Hadith",
+      "scholarWorks": "Al-Rawḍa al-bahiyya",
+      "scholarYear": 1558
+    },
+    {
+      "id": "sch-bahai",
+      "name": "Shaykh Bahāʾī",
+      "aliases": "Baha al Din al Amili; Sheikh Bahai",
+      "role": "Scholar",
+      "datesCE": "1547–1621",
+      "datesAH": "",
+      "places": "Isfahan; Mashhad / Tus region",
+      "legacy": "Safavid-era polymath known for religious law, literature, mathematics and spiritual writing.",
+      "bio": "Safavid-era polymath known for religious law, literature, mathematics and spiritual writing.",
+      "status": "Well attested",
+      "sources": [
+        "s-bahai"
+      ],
+      "relatedBeats": [],
+      "scholarEra": "Medieval & Safavid",
+      "scholarFields": "Jurisprudence; Philosophy; Qurʾan & literature",
+      "scholarWorks": "Jāmiʿ-i ʿAbbāsī; Khulāṣat al-ḥisāb",
+      "scholarYear": 1621
+    },
+    {
+      "id": "sch-astar",
+      "name": "Muḥammad Amīn al-Astarābādī",
+      "aliases": "Amin Astarabadi; Akhbari",
+      "role": "Scholar",
+      "datesCE": "d. c. 1624–1627",
+      "datesAH": "",
+      "places": "Mecca",
+      "legacy": "Formulated a renewed Akhbārī critique of juristic ijtihād, emphasizing knowledge transmitted from the Imams.",
+      "bio": "Formulated a renewed Akhbārī critique of juristic ijtihād, emphasizing knowledge transmitted from the Imams.",
+      "status": "Well attested",
+      "sources": [
+        "s-akhbari"
+      ],
+      "relatedBeats": [],
+      "scholarEra": "Medieval & Safavid",
+      "scholarFields": "Hadith; Jurisprudence",
+      "scholarWorks": "Al-Fawāʾid al-madaniyya",
+      "scholarYear": 1625
+    },
+    {
+      "id": "sch-damad",
+      "name": "Mīr Dāmād",
+      "aliases": "Mir Damad; Muhammad Baqir Astarabadi",
+      "role": "Scholar",
+      "datesCE": "d. 1631",
+      "datesAH": "",
+      "places": "Isfahan; Mashhad / Tus region",
+      "legacy": "Major Safavid philosopher associated with the Isfahan school and influential discussions of time, eternity and creation.",
+      "bio": "Major Safavid philosopher associated with the Isfahan school and influential discussions of time, eternity and creation.",
+      "status": "Well attested",
+      "sources": [
+        "s-mirdamad",
+        "s-safavid"
+      ],
+      "relatedBeats": [],
+      "scholarEra": "Medieval & Safavid",
+      "scholarFields": "Philosophy; Theology",
+      "scholarWorks": "Al-Qabasāt",
+      "scholarYear": 1631
+    },
+    {
+      "id": "sch-sadra",
+      "name": "Mullā Ṣadrā",
+      "aliases": "Sadr al-Din Shirazi; Molla Sadra",
+      "role": "Scholar",
+      "datesCE": "1571/72–c. 1640",
+      "datesAH": "",
+      "places": "Isfahan",
+      "legacy": "Developed transcendent philosophy around the primacy of existence and substantial motion, combining rational argument with scripture and mystical insight.",
+      "bio": "Developed transcendent philosophy around the primacy of existence and substantial motion, combining rational argument with scripture and mystical insight.",
+      "status": "Well attested",
+      "sources": [
+        "s-sadra"
+      ],
+      "relatedBeats": [],
+      "scholarEra": "Medieval & Safavid",
+      "scholarFields": "Philosophy; Theology; Qurʾan & literature",
+      "scholarWorks": "Al-Asfār al-arbaʿa",
+      "scholarYear": 1640
+    },
+    {
+      "id": "sch-majlesi1",
+      "name": "Muḥammad Taqī al-Majlisī",
+      "aliases": "Majlisi I; Majlesi",
+      "role": "Scholar",
+      "datesCE": "1594/95–1659/60",
+      "datesAH": "",
+      "places": "Isfahan",
+      "legacy": "Safavid hadith specialist known for commentaries and for his role in the scholarly lineage of the Majlisī family.",
+      "bio": "Safavid hadith specialist known for commentaries and for his role in the scholarly lineage of the Majlisī family.",
+      "status": "Well attested",
+      "sources": [
+        "s-majlesi1"
+      ],
+      "relatedBeats": [],
+      "scholarEra": "Medieval & Safavid",
+      "scholarFields": "Hadith; Jurisprudence",
+      "scholarWorks": "Rawḍat al-muttaqīn",
+      "scholarYear": 1660
+    },
+    {
+      "id": "sch-fayd",
+      "name": "Fayḍ al-Kāshānī",
+      "aliases": "Muhsin Fayd Kashani; Fayz",
+      "role": "Scholar",
+      "datesCE": "1598/99–1679",
+      "datesAH": "",
+      "places": "Isfahan",
+      "legacy": "Combined hadith compilation, Qurʾanic exegesis, ethics and mystical philosophy in a large body of writing.",
+      "bio": "Combined hadith compilation, Qurʾanic exegesis, ethics and mystical philosophy in a large body of writing.",
+      "status": "Well attested",
+      "sources": [
+        "s-fayd"
+      ],
+      "relatedBeats": [],
+      "scholarEra": "Medieval & Safavid",
+      "scholarFields": "Hadith; Philosophy; Qurʾan & literature",
+      "scholarWorks": "Al-Wāfī; Al-Ṣāfī",
+      "scholarYear": 1679
+    },
+    {
+      "id": "sch-hurr",
+      "name": "Al-Ḥurr al-ʿĀmilī",
+      "aliases": "Hurr Amili; Hurr al Amili",
+      "role": "Scholar",
+      "datesCE": "1624–1693",
+      "datesAH": "",
+      "places": "",
+      "legacy": "Compiled a major legal hadith collection arranged by jurisprudential topics; it remains widely consulted by jurists.",
+      "bio": "Compiled a major legal hadith collection arranged by jurisprudential topics; it remains widely consulted by jurists.",
+      "status": "Well attested",
+      "sources": [
+        "s-hurr",
+        "s-hadith"
+      ],
+      "relatedBeats": [],
+      "scholarEra": "Medieval & Safavid",
+      "scholarFields": "Hadith; Jurisprudence",
+      "scholarWorks": "Wasāʾil al-Shīʿa",
+      "scholarYear": 1693
+    },
+    {
+      "id": "sch-majlesi2",
+      "name": "Muḥammad Bāqir al-Majlisī",
+      "aliases": "Majlisi II; Allama Majlisi",
+      "role": "Scholar",
+      "datesCE": "1627–1699/1700",
+      "datesAH": "",
+      "places": "Isfahan",
+      "legacy": "Produced a vast encyclopedia of Imami traditions and exercised significant religious authority in late Safavid Isfahan.",
+      "bio": "Produced a vast encyclopedia of Imami traditions and exercised significant religious authority in late Safavid Isfahan.",
+      "status": "Well attested",
+      "sources": [
+        "s-majlesi2"
+      ],
+      "relatedBeats": [],
+      "scholarEra": "Medieval & Safavid",
+      "scholarFields": "Hadith; Theology",
+      "scholarWorks": "Biḥār al-anwār",
+      "scholarYear": 1699
+    },
+    {
+      "id": "sch-bahrani",
+      "name": "Yūsuf al-Baḥrānī",
+      "aliases": "Yusuf Bahrani; Sahib al-Hadaiq",
+      "role": "Scholar",
+      "datesCE": "1695/96–1772",
+      "datesAH": "",
+      "places": "Karbala",
+      "legacy": "Prominent Akhbārī jurist whose extensive legal work discusses hadith-based rulings and differences among jurists.",
+      "bio": "Prominent Akhbārī jurist whose extensive legal work discusses hadith-based rulings and differences among jurists.",
+      "status": "Well attested",
+      "sources": [
+        "s-bahrani",
+        "s-akhbari"
+      ],
+      "relatedBeats": [],
+      "scholarEra": "Akhbārī–Uṣūlī & Qajar",
+      "scholarFields": "Hadith; Jurisprudence",
+      "scholarWorks": "Al-Ḥadāʾiq al-nāḍira",
+      "scholarYear": 1772
+    },
+    {
+      "id": "sch-behbahani",
+      "name": "Waḥīd al-Behbahānī",
+      "aliases": "Wahid Behbahani; Muhammad Baqir",
+      "role": "Scholar",
+      "datesCE": "1704–1791/92",
+      "datesAH": "",
+      "places": "Isfahan; Karbala",
+      "legacy": "Led a major Uṣūlī intellectual revival in Karbala, contesting Akhbārī arguments over legal authority and method.",
+      "bio": "Led a major Uṣūlī intellectual revival in Karbala, contesting Akhbārī arguments over legal authority and method.",
+      "status": "Well attested",
+      "sources": [
+        "s-behbahani",
+        "s-ijtihad"
+      ],
+      "relatedBeats": [],
+      "scholarEra": "Akhbārī–Uṣūlī & Qajar",
+      "scholarFields": "Jurisprudence; Theology",
+      "scholarWorks": "Al-Fawāʾid al-ḥāʾiriyya",
+      "scholarYear": 1791
+    },
+    {
+      "id": "sch-dildar",
+      "name": "Sayyid Dildār ʿAlī Naṣīrābādī",
+      "aliases": "Dildar Ali; Ghufran Maab; Nasirabadi",
+      "role": "Scholar",
+      "datesCE": "1753–1820",
+      "datesAH": "",
+      "places": "Lucknow / Awadh; Karbala; Najaf",
+      "legacy": "Pioneering Uṣūlī authority in Awadh who linked North Indian Shiʿi scholarship to Iraqi centers of learning.",
+      "bio": "Pioneering Uṣūlī authority in Awadh who linked North Indian Shiʿi scholarship to Iraqi centers of learning.",
+      "status": "Well attested",
+      "sources": [
+        "s-dildar"
+      ],
+      "relatedBeats": [],
+      "scholarEra": "Akhbārī–Uṣūlī & Qajar",
+      "scholarFields": "Theology; Jurisprudence",
+      "scholarWorks": "ʿImād al-Islām",
+      "scholarYear": 1820
+    },
+    {
+      "id": "sch-najafi",
+      "name": "Muḥammad Ḥasan al-Najafī",
+      "aliases": "Sahib al-Jawahir; Muhammad Hasan Najafi",
+      "role": "Scholar",
+      "datesCE": "d. 1850",
+      "datesAH": "",
+      "places": "Najaf",
+      "legacy": "Author of a major encyclopedic commentary on Sharāʾiʿ al-Islām and an important authority in nineteenth-century Najaf.",
+      "bio": "Author of a major encyclopedic commentary on Sharāʾiʿ al-Islām and an important authority in nineteenth-century Najaf.",
+      "status": "Well attested",
+      "sources": [
+        "s-ansari"
+      ],
+      "relatedBeats": [],
+      "scholarEra": "Akhbārī–Uṣūlī & Qajar",
+      "scholarFields": "Jurisprudence",
+      "scholarWorks": "Jawāhir al-kalām",
+      "scholarYear": 1850
+    },
+    {
+      "id": "sch-ansari",
+      "name": "Shaykh Murtaḍā al-Anṣārī",
+      "aliases": "Morteza Ansari; Mortaza Ansari",
+      "role": "Scholar",
+      "datesCE": "1799–1864",
+      "datesAH": "",
+      "places": "Karbala; Najaf",
+      "legacy": "Reshaped legal theory and commercial law; his works became central to advanced seminary curricula and the consolidation of marjaʿiyya.",
+      "bio": "Reshaped legal theory and commercial law; his works became central to advanced seminary curricula and the consolidation of marjaʿiyya.",
+      "status": "Well attested",
+      "sources": [
+        "s-ansari"
+      ],
+      "relatedBeats": [],
+      "scholarEra": "Akhbārī–Uṣūlī & Qajar",
+      "scholarFields": "Jurisprudence",
+      "scholarWorks": "Al-Makāsib; Farāʾid al-uṣūl",
+      "scholarYear": 1864
+    },
+    {
+      "id": "sch-hamid",
+      "name": "Mīr Ḥāmid Ḥusayn",
+      "aliases": "Mir Hamid Husain; Hindi; Lucknow",
+      "role": "Scholar",
+      "datesCE": "1830–1888",
+      "datesAH": "",
+      "places": "Lucknow / Awadh",
+      "legacy": "Lucknow scholar known for extensive arguments and hadith scholarship on the Imamate.",
+      "bio": "Lucknow scholar known for extensive arguments and hadith scholarship on the Imamate.",
+      "status": "Well attested",
+      "sources": [
+        "s-hamid"
+      ],
+      "relatedBeats": [],
+      "scholarEra": "Akhbārī–Uṣūlī & Qajar",
+      "scholarFields": "Theology; Hadith",
+      "scholarWorks": "ʿAbaqāt al-anwār",
+      "scholarYear": 1888
+    },
+    {
+      "id": "sch-shirazi",
+      "name": "Mīrzā Ḥasan al-Shīrāzī",
+      "aliases": "Mirza Hasan Shirazi; Mirza Shirazi",
+      "role": "Scholar",
+      "datesCE": "1815–1895",
+      "datesAH": "",
+      "places": "Samarra; Najaf",
+      "legacy": "Marjaʿ associated with Samarra and the tobacco protest, an important episode in transregional clerical authority.",
+      "bio": "Marjaʿ associated with Samarra and the tobacco protest, an important episode in transregional clerical authority.",
+      "status": "Well attested",
+      "sources": [
+        "s-shirazi"
+      ],
+      "relatedBeats": [],
+      "scholarEra": "Akhbārī–Uṣūlī & Qajar",
+      "scholarFields": "Jurisprudence; Political thought",
+      "scholarWorks": "Tobacco ruling (1891)",
+      "scholarYear": 1895
+    },
+    {
+      "id": "sch-naini",
+      "name": "Muḥammad Ḥusayn al-Nāʾīnī",
+      "aliases": "Naini; Na'ini",
+      "role": "Scholar",
+      "datesCE": "1860–1936",
+      "datesAH": "",
+      "places": "Najaf",
+      "legacy": "Developed a Shiʿi legal argument for constitutional restraints on arbitrary government during the occultation.",
+      "bio": "Developed a Shiʿi legal argument for constitutional restraints on arbitrary government during the occultation.",
+      "status": "Well attested",
+      "sources": [
+        "s-naini",
+        "s-tabatabai"
+      ],
+      "relatedBeats": [],
+      "scholarEra": "Modern & contemporary",
+      "scholarFields": "Jurisprudence; Political thought",
+      "scholarWorks": "Tanbīh al-umma wa-tanzīh al-milla",
+      "scholarYear": 1936
+    },
+    {
+      "id": "sch-muhsinamin",
+      "name": "Sayyid Muḥsin al-Amīn",
+      "aliases": "Muhsin Amin; Mohsen Amin",
+      "role": "Scholar",
+      "datesCE": "1867–1952",
+      "datesAH": "",
+      "places": "Damascus",
+      "legacy": "Compiled a monumental dictionary of Shiʿi notables and contributed to reform debates in the Levant.",
+      "bio": "Compiled a monumental dictionary of Shiʿi notables and contributed to reform debates in the Levant.",
+      "status": "Well attested",
+      "sources": [
+        "s-amini"
+      ],
+      "relatedBeats": [],
+      "scholarEra": "Modern & contemporary",
+      "scholarFields": "Hadith; Qurʾan & literature; Political thought",
+      "scholarWorks": "Aʿyān al-Shīʿa",
+      "scholarYear": 1952
+    },
+    {
+      "id": "sch-borujerdi",
+      "name": "Sayyid Ḥusayn al-Burūjirdī",
+      "aliases": "Borujerdi; Burujirdi",
+      "role": "Scholar",
+      "datesCE": "1875–1961",
+      "datesAH": "",
+      "places": "Qom",
+      "legacy": "Major mid-twentieth-century marjaʿ associated with the consolidation of Qom’s seminary and a renewed study of the legal-hadith corpus.",
+      "bio": "Major mid-twentieth-century marjaʿ associated with the consolidation of Qom’s seminary and a renewed study of the legal-hadith corpus.",
+      "status": "Well attested",
+      "sources": [
+        "s-borujerdi",
+        "s-sistani"
+      ],
+      "relatedBeats": [],
+      "scholarEra": "Modern & contemporary",
+      "scholarFields": "Hadith; Jurisprudence",
+      "scholarWorks": "Jāmiʿ aḥādīth al-Shīʿa (project)",
+      "scholarYear": 1961
+    },
+    {
+      "id": "sch-amin",
+      "name": "Bānu Nuṣrat Amīn",
+      "aliases": "Banu Amin; Nusrat Begum Amin; Lady Amin",
+      "role": "Scholar",
+      "datesCE": "late 19th century–1983 (birth year varies by source)",
+      "datesAH": "",
+      "places": "Isfahan",
+      "legacy": "Isfahan-based woman mujtahida and Qurʾan commentator who wrote on spiritual and ethical life and supported women’s religious education.",
+      "bio": "Isfahan-based woman mujtahida and Qurʾan commentator who wrote on spiritual and ethical life and supported women’s religious education.",
+      "status": "Well attested",
+      "sources": [
+        "s-amin"
+      ],
+      "relatedBeats": [],
+      "scholarEra": "Modern & contemporary",
+      "scholarFields": "Jurisprudence; Qurʾan & literature; Philosophy",
+      "scholarWorks": "Makhzan al-ʿirfān",
+      "scholarYear": 1983
+    },
+    {
+      "id": "sch-khoei",
+      "name": "Sayyid Abū al-Qāsim al-Khūʾī",
+      "aliases": "Khoei; Khu'i; Khui",
+      "role": "Scholar",
+      "datesCE": "1899–1992",
+      "datesAH": "",
+      "places": "Najaf",
+      "legacy": "Influential Najaf marjaʿ and teacher whose works on narrator criticism, law, and Qurʾanic studies shaped subsequent generations.",
+      "bio": "Influential Najaf marjaʿ and teacher whose works on narrator criticism, law, and Qurʾanic studies shaped subsequent generations.",
+      "status": "Well attested",
+      "sources": [
+        "s-khoei"
+      ],
+      "relatedBeats": [],
+      "scholarEra": "Modern & contemporary",
+      "scholarFields": "Jurisprudence; Hadith; Qurʾan & literature",
+      "scholarWorks": "Muʿjam rijāl al-ḥadīth; Al-Bayān",
+      "scholarYear": 1992
+    },
+    {
+      "id": "sch-khomeini",
+      "name": "Rūḥullāh Khomeinī",
+      "aliases": "Ruhollah Khomeini; Imam Khomeini",
+      "role": "Scholar",
+      "datesCE": "1902–1989",
+      "datesAH": "",
+      "places": "Qom; Najaf; Tehran",
+      "legacy": "Jurist and philosopher who advanced a far-reaching conception of guardianship of the jurist and led the 1979 Iranian Revolution.",
+      "bio": "Jurist and philosopher who advanced a far-reaching conception of guardianship of the jurist and led the 1979 Iranian Revolution.",
+      "status": "Well attested",
+      "sources": [
+        "s-khomeini"
+      ],
+      "relatedBeats": [],
+      "scholarEra": "Modern & contemporary",
+      "scholarFields": "Jurisprudence; Philosophy; Political thought",
+      "scholarWorks": "Ḥukūmat-i Islāmī; Taḥrīr al-wasīla",
+      "scholarYear": 1989
+    },
+    {
+      "id": "sch-tabatabai",
+      "name": "ʿAllāma Muḥammad Ḥusayn Ṭabāṭabāʾī",
+      "aliases": "Tabatabai; Allameh Tabataba'i",
+      "role": "Scholar",
+      "datesCE": "1903–1981",
+      "datesAH": "",
+      "places": "Najaf; Qom",
+      "legacy": "Philosopher and exegete known for systematic interpretation of the Qurʾan through its own passages and for reviving philosophical teaching in Qom.",
+      "bio": "Philosopher and exegete known for systematic interpretation of the Qurʾan through its own passages and for reviving philosophical teaching in Qom.",
+      "status": "Well attested",
+      "sources": [
+        "s-tabatabai"
+      ],
+      "relatedBeats": [],
+      "scholarEra": "Modern & contemporary",
+      "scholarFields": "Philosophy; Qurʾan & literature",
+      "scholarWorks": "Al-Mīzān fī tafsīr al-Qurʾān",
+      "scholarYear": 1981
+    },
+    {
+      "id": "sch-mutahhari",
+      "name": "Murtaḍā Muṭahharī",
+      "aliases": "Murtadha Mutahhari; Morteza Motahari",
+      "role": "Scholar",
+      "datesCE": "1919–1979",
+      "datesAH": "",
+      "places": "Qom",
+      "legacy": "Developed accessible philosophical and theological arguments addressing modern social, ethical and intellectual questions.",
+      "bio": "Developed accessible philosophical and theological arguments addressing modern social, ethical and intellectual questions.",
+      "status": "Well attested",
+      "sources": [
+        "s-mutahhari"
+      ],
+      "relatedBeats": [],
+      "scholarEra": "Modern & contemporary",
+      "scholarFields": "Philosophy; Theology; Political thought",
+      "scholarWorks": "ʿAdl-i ilāhī (Divine Justice)",
+      "scholarYear": 1979
+    },
+    {
+      "id": "sch-sadr",
+      "name": "Sayyid Muḥammad Bāqir al-Ṣadr",
+      "aliases": "Muhammad Baqir Sadr; Baqer al Sadr",
+      "role": "Scholar",
+      "datesCE": "1935–1980",
+      "datesAH": "",
+      "places": "Baghdad / Kāẓimayn; Najaf",
+      "legacy": "Najaf thinker who developed Islamic economic and philosophical arguments alongside influential work in legal theory and political thought.",
+      "bio": "Najaf thinker who developed Islamic economic and philosophical arguments alongside influential work in legal theory and political thought.",
+      "status": "Well attested",
+      "sources": [
+        "s-sadr",
+        "s-naini"
+      ],
+      "relatedBeats": [],
+      "scholarEra": "Modern & contemporary",
+      "scholarFields": "Jurisprudence; Philosophy; Political thought",
+      "scholarWorks": "Iqtiṣādunā; Falsafatunā; Durūs fī ʿilm al-uṣūl",
+      "scholarYear": 1980
+    },
+    {
+      "id": "sch-bint",
+      "name": "Āmina al-Ṣadr (Bint al-Hudā)",
+      "aliases": "Bint al Huda; Amina Sadr",
+      "role": "Scholar",
+      "datesCE": "1937–1980",
+      "datesAH": "",
+      "places": "Najaf",
+      "legacy": "Writer, educator and organizer who advanced Shiʿi religious education and public moral discourse, particularly among women in Iraq.",
+      "bio": "Writer, educator and organizer who advanced Shiʿi religious education and public moral discourse, particularly among women in Iraq.",
+      "status": "Well attested",
+      "sources": [
+        "s-sadr"
+      ],
+      "relatedBeats": [],
+      "scholarEra": "Modern & contemporary",
+      "scholarFields": "Qurʾan & literature; Political thought",
+      "scholarWorks": "Religious educational essays and fiction",
+      "scholarYear": 1980
+    },
+    {
+      "id": "sch-sistani",
+      "name": "Sayyid ʿAlī al-Sīstānī",
+      "aliases": "Ali Sistani; Ayatollah Sistani",
+      "role": "Scholar",
+      "datesCE": "b. 1930",
+      "datesAH": "",
+      "places": "Mashhad / Tus region; Qom; Najaf",
+      "legacy": "Najaf marjaʿ trained in Mashhad, Qom and Najaf, whose jurisprudence and public interventions are influential in contemporary Iraqi Shiʿism.",
+      "bio": "Najaf marjaʿ trained in Mashhad, Qom and Najaf, whose jurisprudence and public interventions are influential in contemporary Iraqi Shiʿism.",
+      "status": "Well attested",
+      "sources": [
+        "s-sistani"
+      ],
+      "relatedBeats": [],
+      "scholarEra": "Modern & contemporary",
+      "scholarFields": "Jurisprudence; Political thought",
+      "scholarWorks": "Islamic Laws; works in uṣūl al-fiqh",
+      "scholarYear": 2000
+    },
+    {
+      "id": "sch-tabarsi",
+      "name": "Abū ʿAlī al-Ṭabrisī",
+      "aliases": "Tabarsi; Tabresi; Fadl ibn Hasan",
+      "role": "Scholar",
+      "datesCE": "d. 1153",
+      "places": "",
+      "bio": "Authored a major systematic Imami Qurʾanic commentary, drawing on earlier exegetical traditions including those of al-Ṭūsī.",
+      "legacy": "Authored a major systematic Imami Qurʾanic commentary, drawing on earlier exegetical traditions including those of al-Ṭūsī.",
+      "status": "Well attested",
+      "sources": [
+        "s-tafsir"
+      ],
+      "relatedBeats": [],
+      "scholarEra": "Formative & classical",
+      "scholarFields": "Qurʾan & literature; Theology",
+      "scholarWorks": "Majmaʿ al-bayān",
+      "scholarYear": 1153
+    },
+    {
+      "id": "sch-kashif",
+      "name": "Jaʿfar Kāshif al-Ghiṭāʾ",
+      "aliases": "Kashif al Ghita; Shaykh Jafar",
+      "role": "Scholar",
+      "datesCE": "d. 1812",
+      "places": "Najaf",
+      "bio": "Influential Najaf jurist and teacher who extended Uṣūlī jurisprudence and articulated aspects of clerical public authority.",
+      "legacy": "Influential Najaf jurist and teacher who extended Uṣūlī jurisprudence and articulated aspects of clerical public authority.",
+      "status": "Well attested",
+      "sources": [
+        "s-kashif",
+        "s-political"
+      ],
+      "relatedBeats": [],
+      "scholarEra": "Akhbārī–Uṣūlī & Qajar",
+      "scholarFields": "Jurisprudence; Political thought",
+      "scholarWorks": "Kashf al-ghiṭāʾ",
+      "scholarYear": 1812
+    },
+    {
+      "id": "sch-naraqi",
+      "name": "Aḥmad al-Narāqī",
+      "aliases": "Ahmad Naraqi; Molla Ahmad Naraqi",
+      "role": "Scholar",
+      "datesCE": "d. 1829/30",
+      "places": "",
+      "bio": "Jurist and ethicist whose discussions of the jurist’s guardianship became important for later political-legal arguments.",
+      "legacy": "Jurist and ethicist whose discussions of the jurist’s guardianship became important for later political-legal arguments.",
+      "status": "Well attested",
+      "sources": [
+        "s-political",
+        "s-ansari"
+      ],
+      "relatedBeats": [],
+      "scholarEra": "Akhbārī–Uṣūlī & Qajar",
+      "scholarFields": "Jurisprudence; Political thought; Philosophy",
+      "scholarWorks": "ʿAwāʾid al-ayyām; Miʿrāj al-saʿāda",
+      "scholarYear": 1830
+    },
+    {
+      "id": "sch-khurasani",
+      "name": "Ākhūnd Muḥammad Kāẓim al-Khurāsānī",
+      "aliases": "Akhund Khorasani; Akhund Khurasani",
+      "role": "Scholar",
+      "datesCE": "1839–1911",
+      "places": "Najaf",
+      "bio": "Advanced legal theory through a standard seminary text and supported the constitutional movement during the late Qajar period.",
+      "legacy": "Advanced legal theory through a standard seminary text and supported the constitutional movement during the late Qajar period.",
+      "status": "Well attested",
+      "sources": [
+        "s-khurasani"
+      ],
+      "relatedBeats": [],
+      "scholarEra": "Akhbārī–Uṣūlī & Qajar",
+      "scholarFields": "Jurisprudence; Political thought",
+      "scholarWorks": "Kifāyat al-uṣūl",
+      "scholarYear": 1911
+    },
+    {
+      "id": "sch-kashif2",
+      "name": "Muḥammad Ḥusayn Kāshif al-Ghiṭāʾ",
+      "aliases": "Muhammad Husayn Kashif al Ghita",
+      "role": "Scholar",
+      "datesCE": "1877–1954",
+      "places": "Najaf",
+      "bio": "Najaf scholar who addressed modern communal questions, defending Shiʿi thought and advocating Sunni–Shiʿi rapprochement.",
+      "legacy": "Najaf scholar who addressed modern communal questions, defending Shiʿi thought and advocating Sunni–Shiʿi rapprochement.",
+      "status": "Well attested",
+      "sources": [
+        "s-kashif2"
+      ],
+      "relatedBeats": [],
+      "scholarEra": "Modern & contemporary",
+      "scholarFields": "Theology; Jurisprudence; Political thought",
+      "scholarWorks": "Aṣl al-Shīʿa wa-uṣūluhā",
+      "scholarYear": 1954
     }
   ],
   "relationships": [
@@ -7323,6 +8258,293 @@ window.SHIA_ATLAS_DATA = {
       "url": "https://whc.unesco.org/en/list/886/maps/",
       "kind": "Geographic reference",
       "note": "Historical geographic context and selected person-place associations."
+    },
+    {
+      "id": "s-hadith",
+      "title": "Encyclopaedia Iranica — Hadith in Shiʿism",
+      "url": "https://www.iranicaonline.org/articles/hadith-ii/",
+      "kind": "Academic reference",
+      "note": ""
+    },
+    {
+      "id": "s-kulayni",
+      "title": "Encyclopaedia Iranica — Kolayni",
+      "url": "https://www.iranicaonline.org/articles/kolayni/",
+      "kind": "Academic reference",
+      "note": ""
+    },
+    {
+      "id": "s-saduq",
+      "title": "Encyclopaedia Iranica — Ebn Bābawayh",
+      "url": "https://www.iranicaonline.org/articles/ebn-babawayh-2/",
+      "kind": "Academic reference",
+      "note": ""
+    },
+    {
+      "id": "s-tusi",
+      "title": "I. K. A. Howard — Great Shiʿi Works: Tahdhīb and Istibṣār",
+      "url": "https://al-islam.org/al-serat/vol-2-1976/great-shii-works-tahdhib-al-ahkam-and-al-istibsar-al-tusi-ian-keith-anderson/great",
+      "kind": "Academic reference",
+      "note": ""
+    },
+    {
+      "id": "s-freewill",
+      "title": "Encyclopaedia Iranica — Free will in Twelver Shiʿism",
+      "url": "https://www.iranicaonline.org/articles/free-will/free-will-i-in-twelver-shiism/",
+      "kind": "Academic reference",
+      "note": ""
+    },
+    {
+      "id": "s-nasir",
+      "title": "Encyclopaedia Iranica — Naṣīr al-Dīn Ṭūsī",
+      "url": "https://www.iranicaonline.org/articles/tusi-nasir-al-din/",
+      "kind": "Academic reference",
+      "note": ""
+    },
+    {
+      "id": "s-muhaqqiq",
+      "title": "Encyclopaedia Iranica — Muḥaqqiq al-Ḥillī",
+      "url": "https://www.iranicaonline.org/articles/helli-najm-al-din-abul-qasem-jafar/",
+      "kind": "Academic reference",
+      "note": ""
+    },
+    {
+      "id": "s-allama",
+      "title": "Encyclopaedia Iranica — ʿAllāma al-Ḥillī",
+      "url": "https://www.iranicaonline.org/articles/helli-hasan-b-yusof-b-motahhar/",
+      "kind": "Academic reference",
+      "note": ""
+    },
+    {
+      "id": "s-ijtihad",
+      "title": "Encyclopaedia Iranica — Ijtihād",
+      "url": "https://www.iranicaonline.org/articles/ejtehad/",
+      "kind": "Academic reference",
+      "note": ""
+    },
+    {
+      "id": "s-seminaries",
+      "title": "A Glimpse at the Major Shiʿa Seminaries, Part 3",
+      "url": "https://al-islam.org/message-thaqalayn/vol-14-no-3-autumn-2013/glimpse-major-shia-seminaries-part-3-khoshkhu/glimpse",
+      "kind": "Academic reference",
+      "note": ""
+    },
+    {
+      "id": "s-karaki",
+      "title": "Encyclopaedia Iranica — Karaki",
+      "url": "https://www.iranicaonline.org/articles/karaki/",
+      "kind": "Academic reference",
+      "note": ""
+    },
+    {
+      "id": "s-safavid",
+      "title": "Encyclopaedia Iranica — Shiʿism in Iran since the Safavids",
+      "url": "https://www.iranicaonline.org/articles/iran-ix1-religions-in-iran/iran-ix2-islam-in-iran/iran-ix23-shiism-in-iran-since-the-safavids/",
+      "kind": "Academic reference",
+      "note": ""
+    },
+    {
+      "id": "s-bahai",
+      "title": "Encyclopaedia Iranica — Bahāʾ al-Dīn ʿĀmilī",
+      "url": "https://www.iranicaonline.org/articles/%CA%BFameli-baha%CA%BE-al-din/",
+      "kind": "Academic reference",
+      "note": ""
+    },
+    {
+      "id": "s-mirdamad",
+      "title": "Encyclopaedia Iranica — Mīr Dāmād",
+      "url": "https://www.iranicaonline.org/articles/damad-mir-e-sayyed-mohammad-baqer-b/",
+      "kind": "Academic reference",
+      "note": ""
+    },
+    {
+      "id": "s-sadra",
+      "title": "Encyclopaedia Iranica — Mollā Ṣadrā",
+      "url": "https://www.iranicaonline.org/articles/molla-sadra-sirazi/",
+      "kind": "Academic reference",
+      "note": ""
+    },
+    {
+      "id": "s-fayd",
+      "title": "Encyclopaedia Iranica — Fayż Kāšānī",
+      "url": "https://www.iranicaonline.org/articles/fayz-e-kasani/",
+      "kind": "Academic reference",
+      "note": ""
+    },
+    {
+      "id": "s-akhbari",
+      "title": "Encyclopaedia Iranica — Akhbāriyya",
+      "url": "https://www.iranicaonline.org/articles/akbariya/",
+      "kind": "Academic reference",
+      "note": ""
+    },
+    {
+      "id": "s-majlesi1",
+      "title": "Encyclopaedia Iranica — Muḥammad Taqī Majlisī",
+      "url": "https://www.iranicaonline.org/articles/majlesi-molla-mohammad-taqi-b-maqsud-ali-esfahani/",
+      "kind": "Academic reference",
+      "note": ""
+    },
+    {
+      "id": "s-majlesi2",
+      "title": "Encyclopaedia Iranica — Muḥammad Bāqir Majlisī",
+      "url": "https://www.iranicaonline.org/articles/majlesi-mohammad-baqer/",
+      "kind": "Academic reference",
+      "note": ""
+    },
+    {
+      "id": "s-hurr",
+      "title": "Al-Shia — A Glance at Wasāʾil al-Shīʿa",
+      "url": "https://en.al-shia.org/wasail-al-shia/",
+      "kind": "Traditional reference",
+      "note": ""
+    },
+    {
+      "id": "s-bahrani",
+      "title": "Encyclopaedia Iranica — Yūsuf al-Baḥrānī",
+      "url": "https://www.iranicaonline.org/articles/bahrani-yusof-b/",
+      "kind": "Academic reference",
+      "note": ""
+    },
+    {
+      "id": "s-behbahani",
+      "title": "Encyclopaedia Iranica — Waḥīd Behbahānī",
+      "url": "https://www.iranicaonline.org/articles/behbahani-aqa-sayyed-mohmmad-baqer/",
+      "kind": "Academic reference",
+      "note": ""
+    },
+    {
+      "id": "s-ansari",
+      "title": "Encyclopaedia Iranica — Murtaḍā Anṣārī",
+      "url": "https://www.iranicaonline.org/articles/ansari-shaikh-mortaza-b/",
+      "kind": "Academic reference",
+      "note": ""
+    },
+    {
+      "id": "s-shirazi",
+      "title": "Encyclopaedia Iranica — Mīrzā Ḥasan Shīrāzī",
+      "url": "https://www.iranicaonline.org/articles/hasan-sirazi-mirza-mohammad/",
+      "kind": "Academic reference",
+      "note": ""
+    },
+    {
+      "id": "s-amini",
+      "title": "Encyclopaedia Iranica — Aʿyān al-Shīʿa",
+      "url": "https://www.iranicaonline.org/articles/ayan-al-sia/",
+      "kind": "Academic reference",
+      "note": ""
+    },
+    {
+      "id": "s-amin",
+      "title": "Shiʿite Qurʾan commentators — Banu Amin",
+      "url": "https://al-islam.org/sw/mahdi-quran-according-shiite-quran-commentators-toussi-n-vasram/chapter-2-shiite-commentators",
+      "kind": "Traditional reference",
+      "note": ""
+    },
+    {
+      "id": "s-dildar",
+      "title": "The Fuqaha — Dildar Ali and South Asian jurists",
+      "url": "https://rafed.net/english/article/53625",
+      "kind": "Traditional reference",
+      "note": ""
+    },
+    {
+      "id": "s-hamid",
+      "title": "Abaqāt al-anwār — Author biography",
+      "url": "https://alabaqat.com/biography.html",
+      "kind": "Traditional reference",
+      "note": ""
+    },
+    {
+      "id": "s-naini",
+      "title": "Journal of the Royal Asiatic Society — Divine Sovereignty and Clerical Authority",
+      "url": "https://www.cambridge.org/core/journals/journal-of-the-royal-asiatic-society/article/divine-sovereignty-and-clerical-authority-in-early-shii-islamism-baqir-alsadr-193580-and-taqi-almudarrisi-b-1945-on-the-islamic-state/42A9D7FA6285A82E1EDA54F9CF470022",
+      "kind": "Academic reference",
+      "note": ""
+    },
+    {
+      "id": "s-tabatabai",
+      "title": "Al-Mīzān — biographical foreword",
+      "url": "https://al-islam.org/ur/al-mizan-exegesis-quran-volume-1-sayyid-muhammad-husayn-tabatabai/foreword",
+      "kind": "Traditional reference",
+      "note": ""
+    },
+    {
+      "id": "s-mutahhari",
+      "title": "Divine Justice — about the author",
+      "url": "https://al-islam.org/divine-justice-murtadha-mutahhari/about-author",
+      "kind": "Traditional reference",
+      "note": ""
+    },
+    {
+      "id": "s-khomeini",
+      "title": "Encyclopaedia Iranica — Khomeini",
+      "url": "https://www.iranicaonline.org/articles/khomeini/",
+      "kind": "Academic reference",
+      "note": ""
+    },
+    {
+      "id": "s-khoei",
+      "title": "Al-Bayān — translator’s introduction",
+      "url": "https://al-islam.org/al-bayan-fi-tafsir-al-quran-prolegomena-quran-sayyid-abu-al-qasim-al-khoei/translators-introduction",
+      "kind": "Academic reference",
+      "note": ""
+    },
+    {
+      "id": "s-sadr",
+      "title": "A Tribute to the Sadr Martyrs — biography",
+      "url": "https://al-islam.org/tribute-sadr-martyrs/brief-biography-sayyid-muhammad-baqir-al-sadr",
+      "kind": "Traditional reference",
+      "note": ""
+    },
+    {
+      "id": "s-sistani",
+      "title": "Office of Sayyid Ali al-Sistani — Biography",
+      "url": "https://www.sistani.org/english/data/2/",
+      "kind": "Official biography",
+      "note": ""
+    },
+    {
+      "id": "s-borujerdi",
+      "title": "Encyclopaedia Iranica — Iranian clerical succession and Borujerdi",
+      "url": "https://www.iranicaonline.org/articles/jamiyat-e-motalefa-i/",
+      "kind": "Academic reference",
+      "note": ""
+    },
+    {
+      "id": "s-political",
+      "title": "Encyclopaedia Iranica — roots of political Shiʿisms",
+      "url": "https://www.iranicaonline.org/articles/islam-in-iran-x-the-roots-of-political-shiisms/",
+      "kind": "Academic reference",
+      "note": ""
+    },
+    {
+      "id": "s-tafsir",
+      "title": "Encyclopaedia Iranica — Exegesis in Shiʿism",
+      "url": "https://www.iranicaonline.org/articles/exegesis-ii/",
+      "kind": "Academic reference",
+      "note": ""
+    },
+    {
+      "id": "s-kashif",
+      "title": "Encyclopaedia Iranica — Jaʿfar Kāšef al-Ḡeṭāʾ",
+      "url": "https://www.iranicaonline.org/articles/kasef_al_geta_jafar/",
+      "kind": "Academic reference",
+      "note": ""
+    },
+    {
+      "id": "s-khurasani",
+      "title": "Encyclopaedia Iranica — Āḵūnd Ḵorāsānī",
+      "url": "https://www.iranicaonline.org/articles/akund-molla-mohammad-kazem-korasani/",
+      "kind": "Academic reference",
+      "note": ""
+    },
+    {
+      "id": "s-kashif2",
+      "title": "Encyclopaedia Iranica — Moḥammad Ḥosayn Kāšef al-Ḡeṭāʾ",
+      "url": "https://www.iranicaonline.org/articles/kasef_al_geta_moh/",
+      "kind": "Academic reference",
+      "note": ""
     }
   ],
   "claims": [
@@ -9643,6 +10865,13 @@ window.SHIA_ATLAS_DATA = {
       "country": "Iran",
       "lat": 35.6892,
       "lon": 51.389
+    },
+    {
+      "id": "lucknow",
+      "name": "Lucknow / Awadh",
+      "country": "India",
+      "lat": 26.8467,
+      "lon": 80.9462
     }
   ],
   "personPlaces": [
@@ -10798,6 +12027,630 @@ window.SHIA_ATLAS_DATA = {
       "status": "Traditional report",
       "sources": [
         "abd-azim-study"
+      ]
+    },
+    {
+      "person": "sch-kulayni",
+      "place": "rayy",
+      "kind": "Life / activity",
+      "note": "Biographical association (study, teaching, residence or scholarly activity)",
+      "status": "Well attested",
+      "sources": [
+        "s-kulayni",
+        "s-hadith"
+      ]
+    },
+    {
+      "person": "sch-kulayni",
+      "place": "baghdad",
+      "kind": "Life / activity",
+      "note": "Biographical association (study, teaching, residence or scholarly activity)",
+      "status": "Well attested",
+      "sources": [
+        "s-kulayni",
+        "s-hadith"
+      ]
+    },
+    {
+      "person": "sch-saduq",
+      "place": "qum",
+      "kind": "Life / activity",
+      "note": "Biographical association (study, teaching, residence or scholarly activity)",
+      "status": "Well attested",
+      "sources": [
+        "s-saduq",
+        "s-hadith"
+      ]
+    },
+    {
+      "person": "sch-saduq",
+      "place": "rayy",
+      "kind": "Life / activity",
+      "note": "Biographical association (study, teaching, residence or scholarly activity)",
+      "status": "Well attested",
+      "sources": [
+        "s-saduq",
+        "s-hadith"
+      ]
+    },
+    {
+      "person": "sch-mufid",
+      "place": "baghdad",
+      "kind": "Life / activity",
+      "note": "Biographical association (study, teaching, residence or scholarly activity)",
+      "status": "Well attested",
+      "sources": [
+        "mufid-study",
+        "s-hadith",
+        "s-freewill"
+      ]
+    },
+    {
+      "person": "sch-radi",
+      "place": "baghdad",
+      "kind": "Life / activity",
+      "note": "Biographical association (study, teaching, residence or scholarly activity)",
+      "status": "Well attested",
+      "sources": [
+        "s-tusi",
+        "s-hadith"
+      ]
+    },
+    {
+      "person": "sch-murtada",
+      "place": "baghdad",
+      "kind": "Life / activity",
+      "note": "Biographical association (study, teaching, residence or scholarly activity)",
+      "status": "Well attested",
+      "sources": [
+        "s-freewill",
+        "s-tusi"
+      ]
+    },
+    {
+      "person": "sch-najashi",
+      "place": "baghdad",
+      "kind": "Life / activity",
+      "note": "Biographical association (study, teaching, residence or scholarly activity)",
+      "status": "Well attested",
+      "sources": [
+        "s-hadith"
+      ]
+    },
+    {
+      "person": "sch-tusi",
+      "place": "baghdad",
+      "kind": "Life / activity",
+      "note": "Biographical association (study, teaching, residence or scholarly activity)",
+      "status": "Well attested",
+      "sources": [
+        "s-tusi",
+        "s-hadith"
+      ]
+    },
+    {
+      "person": "sch-tusi",
+      "place": "najaf",
+      "kind": "Life / activity",
+      "note": "Biographical association (study, teaching, residence or scholarly activity)",
+      "status": "Well attested",
+      "sources": [
+        "s-tusi",
+        "s-hadith"
+      ]
+    },
+    {
+      "person": "sch-idris",
+      "place": "hilla",
+      "kind": "Life / activity",
+      "note": "Biographical association (study, teaching, residence or scholarly activity)",
+      "status": "Well attested",
+      "sources": [
+        "s-akhbari",
+        "s-ijtihad"
+      ]
+    },
+    {
+      "person": "sch-muhaqqiq",
+      "place": "hilla",
+      "kind": "Life / activity",
+      "note": "Biographical association (study, teaching, residence or scholarly activity)",
+      "status": "Well attested",
+      "sources": [
+        "s-muhaqqiq",
+        "s-ijtihad"
+      ]
+    },
+    {
+      "person": "sch-nasir",
+      "place": "baghdad",
+      "kind": "Life / activity",
+      "note": "Biographical association (study, teaching, residence or scholarly activity)",
+      "status": "Well attested",
+      "sources": [
+        "s-nasir"
+      ]
+    },
+    {
+      "person": "sch-allama",
+      "place": "hilla",
+      "kind": "Life / activity",
+      "note": "Biographical association (study, teaching, residence or scholarly activity)",
+      "status": "Well attested",
+      "sources": [
+        "s-allama",
+        "s-ijtihad"
+      ]
+    },
+    {
+      "person": "sch-shahid1",
+      "place": "jabal_amil",
+      "kind": "Life / activity",
+      "note": "Biographical association (study, teaching, residence or scholarly activity)",
+      "status": "Well attested",
+      "sources": [
+        "s-seminaries"
+      ]
+    },
+    {
+      "person": "sch-shahid1",
+      "place": "hilla",
+      "kind": "Life / activity",
+      "note": "Biographical association (study, teaching, residence or scholarly activity)",
+      "status": "Well attested",
+      "sources": [
+        "s-seminaries"
+      ]
+    },
+    {
+      "person": "sch-shahid1",
+      "place": "damascus",
+      "kind": "Life / activity",
+      "note": "Biographical association (study, teaching, residence or scholarly activity)",
+      "status": "Well attested",
+      "sources": [
+        "s-seminaries"
+      ]
+    },
+    {
+      "person": "sch-karaki",
+      "place": "najaf",
+      "kind": "Life / activity",
+      "note": "Biographical association (study, teaching, residence or scholarly activity)",
+      "status": "Well attested",
+      "sources": [
+        "s-karaki",
+        "s-political"
+      ]
+    },
+    {
+      "person": "sch-shahid2",
+      "place": "jabal_amil",
+      "kind": "Life / activity",
+      "note": "Biographical association (study, teaching, residence or scholarly activity)",
+      "status": "Well attested",
+      "sources": [
+        "s-seminaries"
+      ]
+    },
+    {
+      "person": "sch-bahai",
+      "place": "isfahan",
+      "kind": "Life / activity",
+      "note": "Biographical association (study, teaching, residence or scholarly activity)",
+      "status": "Well attested",
+      "sources": [
+        "s-bahai"
+      ]
+    },
+    {
+      "person": "sch-bahai",
+      "place": "mashhad",
+      "kind": "Life / activity",
+      "note": "Biographical association (study, teaching, residence or scholarly activity)",
+      "status": "Well attested",
+      "sources": [
+        "s-bahai"
+      ]
+    },
+    {
+      "person": "sch-astar",
+      "place": "mecca",
+      "kind": "Life / activity",
+      "note": "Biographical association (study, teaching, residence or scholarly activity)",
+      "status": "Well attested",
+      "sources": [
+        "s-akhbari"
+      ]
+    },
+    {
+      "person": "sch-damad",
+      "place": "isfahan",
+      "kind": "Life / activity",
+      "note": "Biographical association (study, teaching, residence or scholarly activity)",
+      "status": "Well attested",
+      "sources": [
+        "s-mirdamad",
+        "s-safavid"
+      ]
+    },
+    {
+      "person": "sch-damad",
+      "place": "mashhad",
+      "kind": "Life / activity",
+      "note": "Biographical association (study, teaching, residence or scholarly activity)",
+      "status": "Well attested",
+      "sources": [
+        "s-mirdamad",
+        "s-safavid"
+      ]
+    },
+    {
+      "person": "sch-sadra",
+      "place": "isfahan",
+      "kind": "Life / activity",
+      "note": "Biographical association (study, teaching, residence or scholarly activity)",
+      "status": "Well attested",
+      "sources": [
+        "s-sadra"
+      ]
+    },
+    {
+      "person": "sch-majlesi1",
+      "place": "isfahan",
+      "kind": "Life / activity",
+      "note": "Biographical association (study, teaching, residence or scholarly activity)",
+      "status": "Well attested",
+      "sources": [
+        "s-majlesi1"
+      ]
+    },
+    {
+      "person": "sch-fayd",
+      "place": "isfahan",
+      "kind": "Life / activity",
+      "note": "Biographical association (study, teaching, residence or scholarly activity)",
+      "status": "Well attested",
+      "sources": [
+        "s-fayd"
+      ]
+    },
+    {
+      "person": "sch-majlesi2",
+      "place": "isfahan",
+      "kind": "Life / activity",
+      "note": "Biographical association (study, teaching, residence or scholarly activity)",
+      "status": "Well attested",
+      "sources": [
+        "s-majlesi2"
+      ]
+    },
+    {
+      "person": "sch-bahrani",
+      "place": "karbala",
+      "kind": "Life / activity",
+      "note": "Biographical association (study, teaching, residence or scholarly activity)",
+      "status": "Well attested",
+      "sources": [
+        "s-bahrani",
+        "s-akhbari"
+      ]
+    },
+    {
+      "person": "sch-behbahani",
+      "place": "isfahan",
+      "kind": "Life / activity",
+      "note": "Biographical association (study, teaching, residence or scholarly activity)",
+      "status": "Well attested",
+      "sources": [
+        "s-behbahani",
+        "s-ijtihad"
+      ]
+    },
+    {
+      "person": "sch-behbahani",
+      "place": "karbala",
+      "kind": "Life / activity",
+      "note": "Biographical association (study, teaching, residence or scholarly activity)",
+      "status": "Well attested",
+      "sources": [
+        "s-behbahani",
+        "s-ijtihad"
+      ]
+    },
+    {
+      "person": "sch-dildar",
+      "place": "lucknow",
+      "kind": "Life / activity",
+      "note": "Biographical association (study, teaching, residence or scholarly activity)",
+      "status": "Well attested",
+      "sources": [
+        "s-dildar"
+      ]
+    },
+    {
+      "person": "sch-dildar",
+      "place": "karbala",
+      "kind": "Life / activity",
+      "note": "Biographical association (study, teaching, residence or scholarly activity)",
+      "status": "Well attested",
+      "sources": [
+        "s-dildar"
+      ]
+    },
+    {
+      "person": "sch-dildar",
+      "place": "najaf",
+      "kind": "Life / activity",
+      "note": "Biographical association (study, teaching, residence or scholarly activity)",
+      "status": "Well attested",
+      "sources": [
+        "s-dildar"
+      ]
+    },
+    {
+      "person": "sch-najafi",
+      "place": "najaf",
+      "kind": "Life / activity",
+      "note": "Biographical association (study, teaching, residence or scholarly activity)",
+      "status": "Well attested",
+      "sources": [
+        "s-ansari"
+      ]
+    },
+    {
+      "person": "sch-ansari",
+      "place": "karbala",
+      "kind": "Life / activity",
+      "note": "Biographical association (study, teaching, residence or scholarly activity)",
+      "status": "Well attested",
+      "sources": [
+        "s-ansari"
+      ]
+    },
+    {
+      "person": "sch-ansari",
+      "place": "najaf",
+      "kind": "Life / activity",
+      "note": "Biographical association (study, teaching, residence or scholarly activity)",
+      "status": "Well attested",
+      "sources": [
+        "s-ansari"
+      ]
+    },
+    {
+      "person": "sch-hamid",
+      "place": "lucknow",
+      "kind": "Life / activity",
+      "note": "Biographical association (study, teaching, residence or scholarly activity)",
+      "status": "Well attested",
+      "sources": [
+        "s-hamid"
+      ]
+    },
+    {
+      "person": "sch-shirazi",
+      "place": "samarra",
+      "kind": "Life / activity",
+      "note": "Biographical association (study, teaching, residence or scholarly activity)",
+      "status": "Well attested",
+      "sources": [
+        "s-shirazi"
+      ]
+    },
+    {
+      "person": "sch-shirazi",
+      "place": "najaf",
+      "kind": "Life / activity",
+      "note": "Biographical association (study, teaching, residence or scholarly activity)",
+      "status": "Well attested",
+      "sources": [
+        "s-shirazi"
+      ]
+    },
+    {
+      "person": "sch-naini",
+      "place": "najaf",
+      "kind": "Life / activity",
+      "note": "Biographical association (study, teaching, residence or scholarly activity)",
+      "status": "Well attested",
+      "sources": [
+        "s-naini",
+        "s-tabatabai"
+      ]
+    },
+    {
+      "person": "sch-muhsinamin",
+      "place": "damascus",
+      "kind": "Life / activity",
+      "note": "Biographical association (study, teaching, residence or scholarly activity)",
+      "status": "Well attested",
+      "sources": [
+        "s-amini"
+      ]
+    },
+    {
+      "person": "sch-borujerdi",
+      "place": "qum",
+      "kind": "Life / activity",
+      "note": "Biographical association (study, teaching, residence or scholarly activity)",
+      "status": "Well attested",
+      "sources": [
+        "s-borujerdi",
+        "s-sistani"
+      ]
+    },
+    {
+      "person": "sch-amin",
+      "place": "isfahan",
+      "kind": "Life / activity",
+      "note": "Biographical association (study, teaching, residence or scholarly activity)",
+      "status": "Well attested",
+      "sources": [
+        "s-amin"
+      ]
+    },
+    {
+      "person": "sch-khoei",
+      "place": "najaf",
+      "kind": "Life / activity",
+      "note": "Biographical association (study, teaching, residence or scholarly activity)",
+      "status": "Well attested",
+      "sources": [
+        "s-khoei"
+      ]
+    },
+    {
+      "person": "sch-khomeini",
+      "place": "qum",
+      "kind": "Life / activity",
+      "note": "Biographical association (study, teaching, residence or scholarly activity)",
+      "status": "Well attested",
+      "sources": [
+        "s-khomeini"
+      ]
+    },
+    {
+      "person": "sch-khomeini",
+      "place": "najaf",
+      "kind": "Life / activity",
+      "note": "Biographical association (study, teaching, residence or scholarly activity)",
+      "status": "Well attested",
+      "sources": [
+        "s-khomeini"
+      ]
+    },
+    {
+      "person": "sch-khomeini",
+      "place": "tehran",
+      "kind": "Life / activity",
+      "note": "Biographical association (study, teaching, residence or scholarly activity)",
+      "status": "Well attested",
+      "sources": [
+        "s-khomeini"
+      ]
+    },
+    {
+      "person": "sch-tabatabai",
+      "place": "najaf",
+      "kind": "Life / activity",
+      "note": "Biographical association (study, teaching, residence or scholarly activity)",
+      "status": "Well attested",
+      "sources": [
+        "s-tabatabai"
+      ]
+    },
+    {
+      "person": "sch-tabatabai",
+      "place": "qum",
+      "kind": "Life / activity",
+      "note": "Biographical association (study, teaching, residence or scholarly activity)",
+      "status": "Well attested",
+      "sources": [
+        "s-tabatabai"
+      ]
+    },
+    {
+      "person": "sch-mutahhari",
+      "place": "qum",
+      "kind": "Life / activity",
+      "note": "Biographical association (study, teaching, residence or scholarly activity)",
+      "status": "Well attested",
+      "sources": [
+        "s-mutahhari"
+      ]
+    },
+    {
+      "person": "sch-sadr",
+      "place": "baghdad",
+      "kind": "Life / activity",
+      "note": "Biographical association (study, teaching, residence or scholarly activity)",
+      "status": "Well attested",
+      "sources": [
+        "s-sadr",
+        "s-naini"
+      ]
+    },
+    {
+      "person": "sch-sadr",
+      "place": "najaf",
+      "kind": "Life / activity",
+      "note": "Biographical association (study, teaching, residence or scholarly activity)",
+      "status": "Well attested",
+      "sources": [
+        "s-sadr",
+        "s-naini"
+      ]
+    },
+    {
+      "person": "sch-bint",
+      "place": "najaf",
+      "kind": "Life / activity",
+      "note": "Biographical association (study, teaching, residence or scholarly activity)",
+      "status": "Well attested",
+      "sources": [
+        "s-sadr"
+      ]
+    },
+    {
+      "person": "sch-sistani",
+      "place": "mashhad",
+      "kind": "Life / activity",
+      "note": "Biographical association (study, teaching, residence or scholarly activity)",
+      "status": "Well attested",
+      "sources": [
+        "s-sistani"
+      ]
+    },
+    {
+      "person": "sch-sistani",
+      "place": "qum",
+      "kind": "Life / activity",
+      "note": "Biographical association (study, teaching, residence or scholarly activity)",
+      "status": "Well attested",
+      "sources": [
+        "s-sistani"
+      ]
+    },
+    {
+      "person": "sch-sistani",
+      "place": "najaf",
+      "kind": "Life / activity",
+      "note": "Biographical association (study, teaching, residence or scholarly activity)",
+      "status": "Well attested",
+      "sources": [
+        "s-sistani"
+      ]
+    },
+    {
+      "person": "sch-kashif",
+      "place": "najaf",
+      "kind": "Life / activity",
+      "note": "Biographical association (scholarly activity)",
+      "status": "Well attested",
+      "sources": [
+        "s-kashif",
+        "s-political"
+      ]
+    },
+    {
+      "person": "sch-khurasani",
+      "place": "najaf",
+      "kind": "Life / activity",
+      "note": "Biographical association (scholarly activity)",
+      "status": "Well attested",
+      "sources": [
+        "s-khurasani"
+      ]
+    },
+    {
+      "person": "sch-kashif2",
+      "place": "najaf",
+      "kind": "Life / activity",
+      "note": "Biographical association (scholarly activity)",
+      "status": "Well attested",
+      "sources": [
+        "s-kashif2"
       ]
     }
   ]
