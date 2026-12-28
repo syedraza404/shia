@@ -17,6 +17,98 @@
   <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+
+  <!-- Mobile-only visual drawer; desktop layout remains unchanged. -->
+  <style>
+    .mobile-stage-toggle { display: none; }
+
+    @media (max-width: 980px) {
+      .header-top, .header-scrubber, .scrolly-shell { min-width: 0; }
+      .brand-block, .brand-sub, .scrubber-track-wrap { min-width: 0; }
+      .brand-block { max-width: 100%; }
+      .brand-sub { flex-wrap: wrap; }
+      .lens-switcher { max-width: 100%; min-width: 0; overflow-x: auto; }
+      .lens-pill { flex-shrink: 0; white-space: nowrap; }
+      .scrubber-meta { flex-shrink: 0; }
+
+      .scrolly-shell { grid-template-columns: minmax(0, 1fr); }
+      .narrative-col { min-width: 0; overflow-wrap: anywhere; }
+      .stage-col {
+        display: none;
+        position: fixed;
+        top: auto;
+        left: 12px;
+        right: 12px;
+        bottom: calc(66px + env(safe-area-inset-bottom, 0px));
+        z-index: 95;
+        min-width: 0;
+      }
+      body.mobile-stage-open .stage-col { display: block; }
+      .stage-card {
+        height: min(400px, 60vh);
+        height: min(400px, 60dvh);
+        min-height: 0;
+        max-height: none;
+      }
+      .stage-card.is-fullscreen {
+        position: fixed;
+        inset: 8px 8px calc(66px + env(safe-area-inset-bottom, 0px));
+        height: auto;
+        min-height: 0;
+      }
+      .stage-toolbar {
+        flex-wrap: wrap;
+        gap: 5px;
+        padding: 7px 9px;
+      }
+      .stage-tabs {
+        max-width: 100%;
+        min-width: 0;
+        flex: 1 1 auto;
+        justify-content: space-between;
+        overflow-x: auto;
+      }
+      .stage-tab { flex-shrink: 0; padding: 5px 8px; white-space: nowrap; }
+      .stage-toolbar-right { margin-left: auto; }
+      .sync-pill { overflow-wrap: anywhere; }
+      .stage-body { min-width: 0; padding: 8px; overflow-y: auto; }
+      .stage-primary { min-width: 0; min-height: 165px; padding: 8px; }
+      .stage-secondary { min-width: 0; }
+      .viz-header { flex-wrap: wrap; }
+      .map-scope-btns { flex-wrap: wrap; }
+      .viz-svg-wrap { min-width: 0; }
+
+      .mobile-stage-toggle {
+        position: fixed;
+        right: max(12px, env(safe-area-inset-right, 0px));
+        bottom: calc(12px + env(safe-area-inset-bottom, 0px));
+        z-index: 100;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        min-height: 44px;
+        padding: 10px 15px;
+        border: 1px solid var(--teal-hover);
+        border-radius: 999px;
+        background: var(--teal);
+        color: #fff;
+        font: 600 0.85rem var(--font-sans);
+        box-shadow: 0 4px 15px rgba(31, 38, 42, .22);
+        cursor: pointer;
+      }
+      .mobile-stage-toggle:focus-visible { outline: 3px solid var(--ochre); outline-offset: 3px; }
+      .mobile-stage-toggle svg { flex-shrink: 0; }
+      .mobile-stage-toggle[aria-expanded="true"] .stage-toggle-chevron { transform: rotate(180deg); }
+    }
+    @media (max-width: 600px) {
+      .lens-switcher { flex: 1 1 100%; justify-content: space-between; }
+      .lens-pill { padding-inline: 6px; }
+      .header-scrubber { gap: 8px; }
+      .scrubber-meta { font-size: .65rem; }
+      .scrolly-shell { padding-inline: 12px; }
+    }
+  </style>
+
 </head>
 <body>
   <!-- Persistent Two-Tier Header -->
@@ -117,6 +209,19 @@
     </aside>
   </main>
 
+
+  <!-- Mobile-only visualization toggle, always reachable while reading. -->
+  <button class="mobile-stage-toggle" id="mobileStageToggle" type="button"
+          aria-controls="stageCol" aria-expanded="false">
+    <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+      <path d="M4 19V5m0 14h16M8 15l4-5 4 3 4-7" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    <span id="mobileStageToggleLabel">Show visualizations</span>
+    <svg class="stage-toggle-chevron" viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+      <path d="m5 12 5-5 5 5" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </button>
+
   <!-- Floating SVG Tooltip -->
   <div class="viz-tooltip" id="vizTooltip" role="tooltip" aria-hidden="true"></div>
 
@@ -155,5 +260,58 @@
   <script src="data/fallback-data.js"></script>
   <script src="js/visuals.js"></script>
   <script src="js/app.js"></script>
+
+  <script>
+    // The visual engine continues updating its existing DOM while the drawer is hidden.
+    (() => {
+      const mobile = window.matchMedia("(max-width: 980px)");
+      const toggle = document.getElementById("mobileStageToggle");
+      const label = document.getElementById("mobileStageToggleLabel");
+      const card = document.getElementById("stageCard");
+      const header = document.getElementById("siteHeader");
+      const tooltip = document.getElementById("vizTooltip");
+
+      function setOpen(open) {
+        document.body.classList.toggle("mobile-stage-open", open);
+        toggle.setAttribute("aria-expanded", String(open));
+        label.textContent = open ? "Hide visualizations" : "Show visualizations";
+        if (!open) {
+          card.classList.remove("is-fullscreen");
+          tooltip.classList.remove("visible");
+          tooltip.setAttribute("aria-hidden", "true");
+        }
+      }
+
+      function updateHeaderHeight() {
+        if (mobile.matches) {
+          document.documentElement.style.setProperty("--header-h", header.offsetHeight + "px");
+        } else {
+          document.documentElement.style.removeProperty("--header-h");
+        }
+      }
+
+      toggle.addEventListener("click", () => {
+        setOpen(toggle.getAttribute("aria-expanded") !== "true");
+      });
+
+      document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape" && mobile.matches &&
+            toggle.getAttribute("aria-expanded") === "true" &&
+            !card.classList.contains("is-fullscreen")) {
+          setOpen(false);
+          toggle.focus();
+        }
+      });
+
+      mobile.addEventListener("change", () => {
+        setOpen(false);
+        updateHeaderHeight();
+      });
+      if ("ResizeObserver" in window) new ResizeObserver(updateHeaderHeight).observe(header);
+      window.addEventListener("resize", updateHeaderHeight);
+      updateHeaderHeight();
+    })();
+  </script>
+
 </body>
 </html>
