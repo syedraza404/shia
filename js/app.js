@@ -116,13 +116,14 @@
     };
   }
 
-  function syncHash() {
+  let psRestoring=false,psPivot=false;
+  function syncHash(push=false) {
     if (!state.activeBeatId) return;
     const target = `#lens=${encodeURIComponent(state.activeLens)}&beat=${encodeURIComponent(
       state.activeBeatId
     )}`;
     if (window.location.hash !== target) {
-      history.replaceState(null, "", target);
+      if(!psRestoring)history[push||psPivot?"pushState":"replaceState"](null, "", target);
     }
   }
 
@@ -347,7 +348,7 @@
           <span class="beat-status-tag"><span class="beat-status-dot"></span><span>Narrative Beat</span></span>
           <span class="beat-date-pill">${esc(beat.display_date)}</span>
         </div>
-        <h3 class="beat-title">${esc(beat.title)}</h3>
+        <h3 class="beat-title">${esc(beat.title)}</h3><button type="button" class="ps-narrative-copy" data-copy-beat="${esc(beat.beat_id)}" style="border:1px solid currentColor;background:transparent;color:inherit;padding:5px 9px;border-radius:5px;font-size:12px;cursor:pointer">Copy link</button>
         <p class="beat-prose">${esc(beat.core_narrative)}</p>
         <div class="lens-callout">
           <span class="lens-callout-star">✦</span>
@@ -372,7 +373,7 @@
     state.activeLens = targetLens;
     state.stageOverride = false;
     state.stageMode = LENS_META[targetLens].stage;
-    renderLensView({ anchorBeatId: anchor, smooth: false, flash: true });
+    psPivot=true;try{renderLensView({ anchorBeatId: anchor, smooth: false, flash: true });}finally{psPivot=false;}
   }
 
   function lockScrollBriefly(ms = 650) {
@@ -444,7 +445,8 @@
       }
     });
 
-    syncHash();
+    syncHash(scrollCard);
+    document.title=beat.title+" | Shia Islam: Knowledge, Authority, and Power";
   }
 
   function setupScrollObserver() {
@@ -548,7 +550,7 @@
           <div class="modal-item-title">${esc(g.term)}</div>
           <span class="modal-item-cat">${esc(g.category)}</span>
         </div>
-        <p class="modal-item-body">${esc(g.concise_definition)}</p>
+        <p class="modal-item-body">${esc(g.concise_definition)}</p><button type="button" data-copy-term="${esc(g.term)}" style="border:1px solid currentColor;background:transparent;color:inherit;border-radius:5px;padding:5px 9px">Copy link</button>
       </div>
     `
       )
@@ -696,8 +698,15 @@
       }
     });
 
+    const initial=new URLSearchParams(location.hash.slice(1));
     renderAllModals();
-    renderLensView({ anchorBeatId: hash.beat, smooth: false, flash: false });
+    psRestoring=initial.has("term")||initial.has("modal");try{renderLensView({ anchorBeatId: hash.beat, smooth: false, flash: false });}finally{psRestoring=false;}
+    function restoreLink(){const h=readHashParams(),p=new URLSearchParams(location.hash.slice(1)); psRestoring=true;try{closeAllModals();state.activeLens=h.lens||'sociology';state.stageMode=LENS_META[state.activeLens].stage;state.stageOverride=false;renderLensView({anchorBeatId:h.beat,smooth:false,flash:false});if(p.has('term'))openGlossaryModal(p.get('term'));if(p.get('modal')==='mujaddids')openModal('mujaddidsModal')}finally{psRestoring=false}}
+    window.addEventListener('popstate',restoreLink);
+    window.addEventListener('hashchange',restoreLink);
+    const copyUrl=(url,b)=>{const done=()=>{b.textContent='Copied!';setTimeout(()=>{if(b.isConnected)b.textContent='Copy link'},1200)};if(navigator.clipboard)navigator.clipboard.writeText(url).then(done,()=>prompt('Copy link:',url));else prompt('Copy link:',url)};
+    document.addEventListener('click',e=>{const b=e.target.closest('[data-copy-beat],[data-copy-term]');if(!b)return;if(b.dataset.copyTerm){const p=new URLSearchParams({lens:state.activeLens,beat:state.activeBeatId,term:b.dataset.copyTerm});history.pushState(null,'','#'+p);copyUrl(location.href,b)}else{setActiveBeat(b.dataset.copyBeat,{scrollCard:true,smooth:false});copyUrl(location.href,b)}});
+    if(initial.has('term'))openGlossaryModal(initial.get('term'));if(initial.get('modal')==='mujaddids')openModal('mujaddidsModal');
   }
 
   document.addEventListener("DOMContentLoaded", init);

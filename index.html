@@ -369,7 +369,7 @@
   <!-- Fallback Data + App Scripts -->
   <script src="data/fallback-data.js"></script>
   <script src="js/visuals.js"></script>
-  <script src="js/app.js?v=e48bf0c"></script>
+  <script src="js/app.js?v=20261230-deeplinks"></script>
 
   <script>
     // The visual engine continues updating its existing DOM while the drawer is hidden.
@@ -459,7 +459,7 @@
       dataScript.src = "atlas/atlas-data.js?v=scholars2";
       dataScript.onload = () => {
         const appScript = document.createElement("script");
-        appScript.src = "atlas/atlas.js?v=scholars2";
+        appScript.src = "atlas/atlas.js?v=20261230-deeplinks";
         document.head.append(appScript);
       };
       dataScript.onerror = () => {
